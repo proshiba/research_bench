@@ -6,8 +6,8 @@
   "cache": {
     "abuseipdb": {
       "dir": "data/ioc/.cache/abuseipdb",
-      "records": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "records": 1,
+      "sha256": "d0490632283864f9e1866b0b136786c8233a78624857694b5f2f08f10e0fa6d1"
     },
     "virustotal": {
       "dir": "data/ioc/.cache/vt",
@@ -17,27 +17,27 @@
         "ip_addresses": 1,
         "urls": 1
       },
-      "records": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "records": 3,
+      "sha256": "42650cfeacf9c9089d25d00a9ff6b068c6d3afa4e34cb459cb1494c4d74f2883"
     }
   },
   "counts": {
-    "abuseipdb": 7918,
+    "abuseipdb": 7919,
     "derived_aliases": 295,
     "derived_certs": 8770,
     "derived_entities": 636,
     "derived_iocs": 12885,
-    "derived_links": 30813,
+    "derived_links": 30815,
     "derived_verdicts": 165,
     "shared_certs": 234,
-    "vt": 32940
+    "vt": 32943
   },
   "coverage": {
     "abuseipdb": {
       "by_stage": {
         "1": {
-          "done": 1113,
-          "target": 1113
+          "done": 1114,
+          "target": 1114
         },
         "2": {
           "done": 773,
@@ -48,17 +48,17 @@
           "target": 6031
         }
       },
-      "done": 7918,
+      "done": 7919,
       "ratio": 1,
-      "target": 7917
+      "target": 7918
     },
-    "newest_fetch": null,
-    "oldest_fetch": null,
+    "newest_fetch": "2026-11-29",
+    "oldest_fetch": "2026-11-29",
     "virustotal": {
       "by_stage": {
         "1": {
-          "done": 7580,
-          "target": 7580
+          "done": 7583,
+          "target": 7583
         },
         "2": {
           "done": 773,
@@ -81,10 +81,10 @@
           "target": 1912
         }
       },
-      "done": 32940,
-      "known": 28679,
+      "done": 32943,
+      "known": 28682,
       "ratio": 1,
-      "target": 32939,
+      "target": 32942,
       "unknown": 4261
     }
   },

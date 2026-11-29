@@ -37632,7 +37632,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.1,
+      "ratio": 0.077,
       "shared": 1,
       "source": "malware:Agent Tesla",
       "strength": 2,
@@ -37728,7 +37728,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.042,
+      "ratio": 0.037,
       "shared": 1,
       "source": "malware:Agent Tesla",
       "strength": 2,
@@ -39092,7 +39092,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.042,
+      "ratio": 0.037,
       "shared": 1,
       "source": "malware:AnonyMousKIT",
       "strength": 1,
@@ -46901,7 +46901,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.042,
+      "ratio": 0.037,
       "shared": 1,
       "source": "malware:DonutLoader",
       "strength": 2,
@@ -49822,7 +49822,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.083,
+      "ratio": 0.074,
       "shared": 2,
       "source": "malware:Formbook",
       "strength": 3,
@@ -50520,19 +50520,20 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.1,
-      "shared": 1,
+      "ratio": 0.769,
+      "shared": 10,
       "source": "malware:GuLoader",
-      "strength": 2,
+      "strength": 11,
       "target": "malware:Remcos",
       "via": [
-        "family"
-      ],
-      "weak_only": true
+        "family",
+        "filename",
+        "ioc"
+      ]
     },
     {
       "kind": "malware",
-      "ratio": 1,
+      "ratio": 0.769,
       "shared": 10,
       "source": "malware:GuLoader",
       "strength": 18,
@@ -50655,7 +50656,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.042,
+      "ratio": 0.037,
       "shared": 1,
       "source": "malware:Gunra",
       "strength": 1,
@@ -60802,7 +60803,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-11-28T00:03:46.319Z",
+  "generated_from": "2026-11-29T00:03:38.626Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -64118,7 +64119,7 @@
     },
     {
       "id": "malware:GuLoader",
-      "ioc_count": 10,
+      "ioc_count": 13,
       "kind": "malware",
       "name": "GuLoader"
     },
@@ -65012,7 +65013,7 @@
     },
     {
       "id": "malware:Remcos",
-      "ioc_count": 24,
+      "ioc_count": 27,
       "kind": "malware",
       "name": "Remcos"
     },
