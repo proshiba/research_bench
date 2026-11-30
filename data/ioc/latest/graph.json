@@ -34262,6 +34262,18 @@
       "shared": 1,
       "source": "malware:10FXRAT",
       "strength": 1,
+      "target": "malware:PythonRAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.048,
+      "shared": 1,
+      "source": "malware:10FXRAT",
+      "strength": 1,
       "target": "malware:ScreenConnect",
       "via": [
         "jarm"
@@ -44360,6 +44372,18 @@
       "source": "malware:ClientHub",
       "strength": 2,
       "target": "malware:PolinRider",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.091,
+      "shared": 1,
+      "source": "malware:ClipBanker",
+      "strength": 2,
+      "target": "malware:PythonRAT",
       "via": [
         "family"
       ],
@@ -54984,6 +55008,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "malware:Mistic",
+      "strength": 1,
+      "target": "malware:PythonRAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.085,
       "shared": 4,
       "source": "malware:Mistic",
@@ -57733,6 +57769,18 @@
       "ratio": 0.05,
       "shared": 1,
       "source": "malware:PoeLLM",
+      "strength": 1,
+      "target": "malware:PythonRAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.05,
+      "shared": 1,
+      "source": "malware:PoeLLM",
       "strength": 3,
       "target": "malware:Remus Stealer",
       "via": [
@@ -57789,6 +57837,18 @@
         "ioc",
         "vhash"
       ]
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.333,
+      "shared": 1,
+      "source": "malware:PoisonX RAT",
+      "strength": 1,
+      "target": "malware:PythonRAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
     },
     {
       "kind": "malware",
@@ -58458,6 +58518,30 @@
       "ratio": 0.037,
       "shared": 1,
       "source": "malware:PurpleFox",
+      "strength": 1,
+      "target": "malware:XMRig",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.071,
+      "shared": 1,
+      "source": "malware:PythonRAT",
+      "strength": 1,
+      "target": "malware:Webworm",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "malware:PythonRAT",
       "strength": 1,
       "target": "malware:XMRig",
       "via": [
@@ -60803,7 +60887,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-11-29T00:03:38.626Z",
+  "generated_from": "2026-11-30T00:03:22.504Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -63710,6 +63794,12 @@
       "name": "ClientHub"
     },
     {
+      "id": "malware:ClipBanker",
+      "ioc_count": 11,
+      "kind": "malware",
+      "name": "ClipBanker"
+    },
+    {
       "id": "malware:CloudSorcerer",
       "ioc_count": 15,
       "kind": "malware",
@@ -64946,6 +65036,12 @@
       "name": "PurpleFox"
     },
     {
+      "id": "malware:PythonRAT",
+      "ioc_count": 22,
+      "kind": "malware",
+      "name": "PythonRAT"
+    },
+    {
       "id": "malware:QUICAgent",
       "ioc_count": 16,
       "kind": "malware",
@@ -65745,5 +65841,5 @@
     }
   ],
   "schema": 1,
-  "week": "2026-W48"
+  "week": "2026-W49"
 }
