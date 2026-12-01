@@ -1595,6 +1595,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "actor:APT28",
+      "strength": 1,
+      "target": "actor:TrojanPony",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.067,
       "shared": 4,
       "source": "actor:APT28",
@@ -2972,6 +2984,18 @@
       "via": [
         "family",
         "filename",
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "actor:APT29",
+      "strength": 1,
+      "target": "actor:TrojanPony",
+      "via": [
         "jarm"
       ],
       "weak_only": true
@@ -9620,6 +9644,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "actor:BITTER",
+      "strength": 1,
+      "target": "actor:TrojanPony",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.007,
       "shared": 2,
       "source": "actor:BITTER",
@@ -15393,6 +15429,18 @@
       "target": "actor:Transparent Tribe",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.167,
+      "shared": 1,
+      "source": "actor:DeadLock",
+      "strength": 1,
+      "target": "actor:TrojanPony",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -22524,6 +22572,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "actor:Inception",
+      "strength": 3,
+      "target": "actor:TrojanPony",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.024,
       "shared": 1,
       "source": "actor:Inception",
@@ -24864,6 +24924,18 @@
       "via": [
         "family",
         "filename",
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "actor:Lazarus",
+      "strength": 1,
+      "target": "actor:TrojanPony",
+      "via": [
         "jarm"
       ],
       "weak_only": true
@@ -30146,6 +30218,17 @@
       "target": "actor:Webworm",
       "via": [
         "vhash"
+      ]
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "actor:TrojanPony",
+      "strength": 5,
+      "target": "actor:XaocMail ClickFix campaign",
+      "via": [
+        "asn"
       ]
     },
     {
@@ -44912,6 +44995,18 @@
       "ratio": 0.091,
       "shared": 1,
       "source": "malware:Coruna",
+      "strength": 3,
+      "target": "malware:MopsStealer",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.091,
+      "shared": 1,
+      "source": "malware:Coruna",
       "strength": 1,
       "target": "malware:SUNBURST",
       "via": [
@@ -46570,6 +46665,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.063,
+      "shared": 1,
+      "source": "malware:DarkSword",
+      "strength": 1,
+      "target": "malware:MopsStealer",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.091,
       "shared": 1,
       "source": "malware:DarkVigil",
@@ -46649,6 +46756,18 @@
       "target": "malware:SUNBURST",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.167,
+      "shared": 1,
+      "source": "malware:DeadLock",
+      "strength": 1,
+      "target": "malware:MopsStealer",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -55186,6 +55305,17 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.167,
+      "shared": 1,
+      "source": "malware:MopsStealer",
+      "strength": 5,
+      "target": "malware:XaocMail",
+      "via": [
+        "asn"
+      ]
+    },
+    {
+      "kind": "malware",
       "ratio": 1,
       "shared": 1,
       "source": "malware:Moyu",
@@ -60887,7 +61017,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-11-30T00:03:22.504Z",
+  "generated_from": "2026-12-01T00:03:46.599Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -62106,6 +62236,12 @@
       "ioc_count": 510,
       "kind": "actor",
       "name": "Transparent Tribe"
+    },
+    {
+      "id": "actor:TrojanPony",
+      "ioc_count": 19,
+      "kind": "actor",
+      "name": "TrojanPony"
     },
     {
       "id": "actor:Turla",
@@ -64626,6 +64762,12 @@
       "ioc_count": 8,
       "kind": "malware",
       "name": "MonikerLoader"
+    },
+    {
+      "id": "malware:MopsStealer",
+      "ioc_count": 19,
+      "kind": "malware",
+      "name": "MopsStealer"
     },
     {
       "id": "malware:Moyu",

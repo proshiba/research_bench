@@ -1,8 +1,8 @@
 {
   "by_kind": {
     "その他": 56,
-    "侵入（範囲広い）": 30,
-    "脆弱性狙い": 94,
+    "侵入（範囲広い）": 31,
+    "脆弱性狙い": 96,
     "認証狙い": 46,
     "走査のみ": 48
   },
@@ -284,6 +284,18 @@
     {
       "actors": [],
       "ips": 2,
+      "isp": "PT Ikubaru Indonesia",
+      "jp_reports": 2,
+      "kinds": [
+        "侵入（範囲広い）",
+        "脆弱性狙い"
+      ],
+      "net": "103.235.74.0/24",
+      "tor": 0
+    },
+    {
+      "actors": [],
+      "ips": 2,
       "isp": "VPN Consumer Singapore, Republic of Singapore",
       "jp_reports": 2,
       "kinds": [
@@ -299,36 +311,36 @@
     "IoT 狙い": 1,
     "SQL インジェクション": 15,
     "SSH": 59,
-    "Web アプリ攻撃": 90,
-    "Web スパム": 33,
+    "Web アプリ攻撃": 92,
+    "Web スパム": 34,
     "オープンプロキシ": 60,
     "フィッシング": 5,
     "ポートスキャン": 174,
     "メールスパム": 9,
-    "不正ボット": 55,
-    "侵入": 69,
-    "総当たり": 103,
+    "不正ボット": 56,
+    "侵入": 70,
+    "総当たり": 104,
     "詐欺注文": 1,
     "踏み台": 3
   },
-  "jp_reported": 274,
+  "jp_reported": 277,
   "jp_reported_with_actor": 74,
   "jp_reporter_distribution": {
-    "1": 148,
-    "2": 49,
+    "1": 150,
+    "2": 50,
     "3": 21,
     "4": 12,
     "5+": 44
   },
   "marks": {
-    "hosting": 254,
+    "hosting": 257,
     "sample": 0,
     "tor": 8,
     "whitelisted": 2
   },
   "measured": {
     "never_fetched": 1,
-    "reported_ips": 1935,
+    "reported_ips": 1944,
     "unmeasured": 0
   },
   "rows": [
@@ -4308,6 +4320,41 @@
     {
       "actors": [],
       "articles": [
+        "article:20261201#1"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "US",
+      "hosting": true,
+      "ioc": "ioc.ipv4|157.245.122.230",
+      "ip": "157.245.122.230",
+      "isp": "DigitalOcean, LLC",
+      "jp_categories": [
+        "Web アプリ攻撃",
+        "Web スパム",
+        "不正ボット",
+        "総当たり"
+      ],
+      "jp_last": "2026-11-18",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "脆弱性狙い",
+      "malware": [],
+      "reporters": 57,
+      "reports": 92,
+      "roles": [],
+      "score": 100,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261117#8"
       ],
       "auth": [
@@ -6211,6 +6258,36 @@
     {
       "actors": [],
       "articles": [
+        "article:20261201#1"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "ID",
+      "hosting": true,
+      "ioc": "ioc.ipv4|103.235.74.72",
+      "ip": "103.235.74.72",
+      "isp": "PT Ikubaru Indonesia",
+      "jp_categories": [
+        "Web アプリ攻撃"
+      ],
+      "jp_last": "2026-10-08",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "脆弱性狙い",
+      "malware": [],
+      "reporters": 32,
+      "reports": 42,
+      "roles": [],
+      "score": 47,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261010#0"
       ],
       "auth": [],
@@ -6965,6 +7042,36 @@
       "strict": [
         "Web アプリ攻撃"
       ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261201#1"
+      ],
+      "auth": [],
+      "broad": [
+        "侵入"
+      ],
+      "country": "ID",
+      "hosting": true,
+      "ioc": "ioc.ipv4|103.235.74.71",
+      "ip": "103.235.74.71",
+      "isp": "PT Ikubaru Indonesia",
+      "jp_categories": [
+        "侵入"
+      ],
+      "jp_last": "2026-10-22",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "侵入（範囲広い）",
+      "malware": [],
+      "reporters": 25,
+      "reports": 38,
+      "roles": [],
+      "score": 40,
+      "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
     },
     {
@@ -9216,7 +9323,7 @@
   "top_countries": [
     [
       "US",
-      71
+      72
     ],
     [
       "NL",
@@ -9247,11 +9354,11 @@
       9
     ],
     [
-      "CN",
-      4
+      "ID",
+      6
     ],
     [
-      "ID",
+      "CN",
       4
     ],
     [
@@ -9270,7 +9377,7 @@
     ],
     [
       "DigitalOcean, LLC",
-      10
+      11
     ],
     [
       "OMEGATECH",
