@@ -1,10 +1,10 @@
 {
   "by_kind": {
     "その他": 56,
-    "侵入（範囲広い）": 31,
-    "脆弱性狙い": 96,
-    "認証狙い": 46,
-    "走査のみ": 48
+    "侵入（範囲広い）": 36,
+    "脆弱性狙い": 99,
+    "認証狙い": 53,
+    "走査のみ": 57
   },
   "clustered_24": [
     {
@@ -24,14 +24,29 @@
     },
     {
       "actors": [],
-      "ips": 2,
+      "ips": 4,
       "isp": "TechTies Inc.",
-      "jp_reports": 352,
+      "jp_reports": 484,
       "kinds": [
         "侵入（範囲広い）",
-        "認証狙い"
+        "認証狙い",
+        "走査のみ"
       ],
       "net": "45.153.34.0/24",
+      "tor": 0
+    },
+    {
+      "actors": [],
+      "ips": 12,
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_reports": 202,
+      "kinds": [
+        "侵入（範囲広い）",
+        "脆弱性狙い",
+        "認証狙い",
+        "走査のみ"
+      ],
+      "net": "176.65.139.0/24",
       "tor": 0
     },
     {
@@ -47,15 +62,14 @@
     },
     {
       "actors": [],
-      "ips": 3,
-      "isp": "Storm Industries LLC",
-      "jp_reports": 72,
+      "ips": 2,
+      "isp": "DEDIK SERVICES LIMITED",
+      "jp_reports": 148,
       "kinds": [
         "侵入（範囲広い）",
-        "認証狙い",
         "走査のみ"
       ],
-      "net": "176.65.139.0/24",
+      "net": "192.109.200.0/24",
       "tor": 0
     },
     {
@@ -83,6 +97,17 @@
       "tor": 0
     },
     {
+      "actors": [],
+      "ips": 2,
+      "isp": "Virtualine Technologies",
+      "jp_reports": 34,
+      "kinds": [
+        "侵入（範囲広い）"
+      ],
+      "net": "130.12.180.0/24",
+      "tor": 0
+    },
+    {
       "actors": [
         "GTG-50020",
         "vectra"
@@ -100,6 +125,19 @@
     },
     {
       "actors": [],
+      "ips": 3,
+      "isp": "Storm Industries LLC",
+      "jp_reports": 32,
+      "kinds": [
+        "侵入（範囲広い）",
+        "認証狙い",
+        "走査のみ"
+      ],
+      "net": "94.154.43.0/24",
+      "tor": 0
+    },
+    {
+      "actors": [],
       "ips": 4,
       "isp": "Lumanex",
       "jp_reports": 31,
@@ -108,18 +146,6 @@
         "走査のみ"
       ],
       "net": "152.89.170.0/24",
-      "tor": 0
-    },
-    {
-      "actors": [],
-      "ips": 2,
-      "isp": "Storm Industries LLC",
-      "jp_reports": 30,
-      "kinds": [
-        "侵入（範囲広い）",
-        "認証狙い"
-      ],
-      "net": "94.154.43.0/24",
       "tor": 0
     },
     {
@@ -309,38 +335,38 @@
   "jp_categories": {
     "DDoS": 10,
     "IoT 狙い": 1,
-    "SQL インジェクション": 15,
-    "SSH": 59,
-    "Web アプリ攻撃": 92,
-    "Web スパム": 34,
-    "オープンプロキシ": 60,
+    "SQL インジェクション": 16,
+    "SSH": 70,
+    "Web アプリ攻撃": 95,
+    "Web スパム": 35,
+    "オープンプロキシ": 62,
     "フィッシング": 5,
-    "ポートスキャン": 174,
+    "ポートスキャン": 198,
     "メールスパム": 9,
-    "不正ボット": 56,
-    "侵入": 70,
-    "総当たり": 104,
+    "不正ボット": 58,
+    "侵入": 76,
+    "総当たり": 117,
     "詐欺注文": 1,
     "踏み台": 3
   },
-  "jp_reported": 277,
+  "jp_reported": 301,
   "jp_reported_with_actor": 74,
   "jp_reporter_distribution": {
-    "1": 150,
-    "2": 50,
+    "1": 156,
+    "2": 55,
     "3": 21,
-    "4": 12,
-    "5+": 44
+    "4": 18,
+    "5+": 51
   },
   "marks": {
-    "hosting": 257,
+    "hosting": 281,
     "sample": 0,
     "tor": 8,
     "whitelisted": 2
   },
   "measured": {
     "never_fetched": 1,
-    "reported_ips": 1944,
+    "reported_ips": 1992,
     "unmeasured": 0
   },
   "rows": [
@@ -3313,6 +3339,47 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.36",
+      "ip": "176.65.139.36",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "SQL インジェクション",
+        "Web アプリ攻撃",
+        "ポートスキャン",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-06-26",
+      "jp_reporters": 7,
+      "jp_reports": 49,
+      "jp_substantive": 49,
+      "kind": "脆弱性狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 335,
+      "reports": 3655,
+      "roles": [],
+      "score": 12,
+      "strict": [
+        "SQL インジェクション",
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20260904#5"
       ],
       "auth": [
@@ -3343,6 +3410,44 @@
       "reports": 3389,
       "roles": [],
       "score": 100,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|36.255.97.23",
+      "ip": "36.255.97.23",
+      "isp": "Cyber Security PH",
+      "jp_categories": [
+        "Web アプリ攻撃",
+        "Web スパム",
+        "ポートスキャン",
+        "不正ボット",
+        "総当たり"
+      ],
+      "jp_last": "2026-10-25",
+      "jp_reporters": 7,
+      "jp_reports": 34,
+      "jp_substantive": 34,
+      "kind": "脆弱性狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 294,
+      "reports": 1074,
+      "roles": [],
+      "score": 94,
       "strict": [
         "Web アプリ攻撃"
       ],
@@ -4355,6 +4460,39 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#0"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "CZ",
+      "hosting": true,
+      "ioc": "ioc.ipv4|185.87.121.140",
+      "ip": "185.87.121.140",
+      "isp": "Host24 Digital Services Ltd",
+      "jp_categories": [
+        "Web アプリ攻撃",
+        "オープンプロキシ",
+        "ポートスキャン",
+        "不正ボット"
+      ],
+      "jp_last": "2026-11-10",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "脆弱性狙い",
+      "malware": [],
+      "reporters": 70,
+      "reports": 121,
+      "roles": [],
+      "score": 100,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261117#8"
       ],
       "auth": [
@@ -4593,6 +4731,44 @@
         "host"
       ],
       "score": 32,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "NL",
+      "hosting": true,
+      "ioc": "ioc.ipv4|45.153.34.195",
+      "ip": "45.153.34.195",
+      "isp": "TechTies Inc.",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-07-10",
+      "jp_reporters": 26,
+      "jp_reports": 130,
+      "jp_substantive": 128,
+      "kind": "侵入（範囲広い）",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 980,
+      "reports": 4453,
+      "roles": [],
+      "score": 19,
       "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
     },
@@ -4853,6 +5029,77 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "NL",
+      "hosting": true,
+      "ioc": "ioc.ipv4|130.12.180.80",
+      "ip": "130.12.180.80",
+      "isp": "Virtualine Technologies",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-02-05",
+      "jp_reporters": 5,
+      "jp_reports": 27,
+      "jp_substantive": 27,
+      "kind": "侵入（範囲広い）",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 234,
+      "reports": 1497,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [
+        "侵入"
+      ],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.7",
+      "ip": "176.65.139.7",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "ポートスキャン",
+        "侵入"
+      ],
+      "jp_last": "2026-05-11",
+      "jp_reporters": 5,
+      "jp_reports": 26,
+      "jp_substantive": 20,
+      "kind": "侵入（範囲広い）",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 318,
+      "reports": 1153,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20260430#13"
       ],
       "auth": [
@@ -4884,6 +5131,82 @@
       ],
       "reporters": 252,
       "reports": 824,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "NL",
+      "hosting": true,
+      "ioc": "ioc.ipv4|130.12.180.85",
+      "ip": "130.12.180.85",
+      "isp": "Virtualine Technologies",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-02-15",
+      "jp_reporters": 4,
+      "jp_reports": 7,
+      "jp_substantive": 7,
+      "kind": "侵入（範囲広い）",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 156,
+      "reports": 428,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.196",
+      "ip": "176.65.139.196",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-08-11",
+      "jp_reporters": 4,
+      "jp_reports": 4,
+      "jp_substantive": 4,
+      "kind": "侵入（範囲広い）",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 195,
+      "reports": 446,
       "roles": [],
       "score": 0,
       "strict": [],
@@ -5319,6 +5642,76 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.67",
+      "ip": "176.65.139.67",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "総当たり"
+      ],
+      "jp_last": "2026-04-29",
+      "jp_reporters": 6,
+      "jp_reports": 12,
+      "jp_substantive": 12,
+      "kind": "認証狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 313,
+      "reports": 635,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.121",
+      "ip": "176.65.139.121",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "総当たり"
+      ],
+      "jp_last": "2026-05-21",
+      "jp_reporters": 6,
+      "jp_reports": 11,
+      "jp_substantive": 11,
+      "kind": "認証狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 375,
+      "reports": 961,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261117#8"
       ],
       "auth": [
@@ -5422,6 +5815,76 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.61",
+      "ip": "176.65.139.61",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "総当たり"
+      ],
+      "jp_last": "2026-05-28",
+      "jp_reporters": 4,
+      "jp_reports": 12,
+      "jp_substantive": 12,
+      "kind": "認証狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 228,
+      "reports": 945,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.161",
+      "ip": "176.65.139.161",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "総当たり"
+      ],
+      "jp_last": "2026-05-22",
+      "jp_reporters": 4,
+      "jp_reports": 9,
+      "jp_substantive": 9,
+      "kind": "認証狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 146,
+      "reports": 354,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20260815#7"
       ],
       "auth": [
@@ -5451,6 +5914,77 @@
       "reports": 178,
       "roles": [],
       "score": 1,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.45",
+      "ip": "176.65.139.45",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "総当たり"
+      ],
+      "jp_last": "2026-04-30",
+      "jp_reporters": 4,
+      "jp_reports": 6,
+      "jp_substantive": 6,
+      "kind": "認証狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 153,
+      "reports": 390,
+      "roles": [],
+      "score": 39,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "SG",
+      "hosting": true,
+      "ioc": "ioc.ipv4|165.22.247.105",
+      "ip": "165.22.247.105",
+      "isp": "DigitalOcean, LLC",
+      "jp_categories": [
+        "SSH",
+        "オープンプロキシ",
+        "ポートスキャン",
+        "総当たり"
+      ],
+      "jp_last": "2026-05-01",
+      "jp_reporters": 4,
+      "jp_reports": 5,
+      "jp_substantive": 5,
+      "kind": "認証狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 111,
+      "reports": 221,
+      "roles": [],
+      "score": 0,
       "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
     },
@@ -5674,6 +6208,41 @@
       "reports": 1710,
       "roles": [],
       "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [
+        "SSH",
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "RO",
+      "hosting": true,
+      "ioc": "ioc.ipv4|140.233.190.82",
+      "ip": "140.233.190.82",
+      "isp": "Internet Magnate (Pty) Ltd",
+      "jp_categories": [
+        "SSH",
+        "ポートスキャン",
+        "総当たり"
+      ],
+      "jp_last": "2026-02-22",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "認証狙い",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 220,
+      "reports": 412,
+      "roles": [],
+      "score": 9,
       "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
     },
@@ -6111,6 +6680,36 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "NL",
+      "hosting": true,
+      "ioc": "ioc.ipv4|45.156.87.176",
+      "ip": "45.156.87.176",
+      "isp": "TechTies Inc.",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-02-25",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 88,
+      "reports": 115,
+      "roles": [],
+      "score": 100,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261117#8"
       ],
       "auth": [],
@@ -6134,6 +6733,36 @@
       "reports": 82,
       "roles": [],
       "score": 55,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|64.89.161.81",
+      "ip": "64.89.161.81",
+      "isp": "Blatant Technologies, LLC",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-02-04",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 24,
+      "reports": 28,
+      "roles": [],
+      "score": 0,
       "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
     },
@@ -6191,6 +6820,36 @@
       "reports": 2,
       "roles": [],
       "score": 12,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "NL",
+      "hosting": true,
+      "ioc": "ioc.ipv4|94.154.43.88",
+      "ip": "94.154.43.88",
+      "isp": "",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-07-22",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 146,
+      "reports": 321,
+      "roles": [],
+      "score": 47,
       "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
     },
@@ -7890,6 +8549,36 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "NL",
+      "hosting": true,
+      "ioc": "ioc.ipv4|45.153.34.77",
+      "ip": "45.153.34.77",
+      "isp": "TechTies Inc.",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-02-08",
+      "jp_reporters": 1,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 70,
+      "reports": 210,
+      "roles": [],
+      "score": 96,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20260801#7"
       ],
       "auth": [],
@@ -8545,6 +9234,36 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.139.51",
+      "ip": "176.65.139.51",
+      "isp": "ZeXoTeK IT-Services GmbH",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-03-10",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 23,
+      "reports": 32,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261117#0"
       ],
       "auth": [],
@@ -8656,6 +9375,36 @@
       "reports": 5,
       "roles": [],
       "score": 17,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "NL",
+      "hosting": true,
+      "ioc": "ioc.ipv4|192.109.200.199",
+      "ip": "192.109.200.199",
+      "isp": "DEDIK SERVICES LIMITED",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-03-23",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 52,
+      "reports": 104,
+      "roles": [],
+      "score": 0,
       "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
     },
@@ -8976,6 +9725,36 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "FR",
+      "hosting": true,
+      "ioc": "ioc.ipv4|31.77.227.119",
+      "ip": "31.77.227.119",
+      "isp": "ROCKET & MARINICA LTD",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-08-22",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 42,
+      "reports": 63,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20260502#7"
       ],
       "auth": [],
@@ -9177,6 +9956,36 @@
     {
       "actors": [],
       "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "HK",
+      "hosting": true,
+      "ioc": "ioc.ipv4|82.26.74.181",
+      "ip": "82.26.74.181",
+      "isp": "Internet Utilities Europe and Asia Limited",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-02-18",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 28,
+      "reports": 54,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261111#3"
       ],
       "auth": [],
@@ -9317,6 +10126,36 @@
       "score": 100,
       "strict": [],
       "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261203#9"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "DE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|94.26.106.236",
+      "ip": "94.26.106.236",
+      "isp": "TechTies Inc.",
+      "jp_categories": [
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-06-12",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "走査のみ",
+      "malware": [
+        "FlyLegit"
+      ],
+      "reporters": 78,
+      "reports": 121,
+      "roles": [],
+      "score": 0,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
     }
   ],
   "tool": "jp-reports",
@@ -9327,23 +10166,23 @@
     ],
     [
       "NL",
-      42
+      49
+    ],
+    [
+      "DE",
+      35
     ],
     [
       "LT",
       34
     ],
     [
-      "DE",
-      23
-    ],
-    [
       "HK",
-      23
+      24
     ],
     [
       "FR",
-      11
+      12
     ],
     [
       "JP",
@@ -9351,7 +10190,7 @@
     ],
     [
       "SG",
-      9
+      10
     ],
     [
       "ID",
@@ -9377,7 +10216,7 @@
     ],
     [
       "DigitalOcean, LLC",
-      11
+      12
     ],
     [
       "OMEGATECH",
@@ -9388,7 +10227,15 @@
       9
     ],
     [
+      "ZeXoTeK IT-Services GmbH",
+      9
+    ],
+    [
       "Contabo GmbH",
+      8
+    ],
+    [
+      "TechTies Inc.",
       8
     ],
     [
@@ -9409,14 +10256,6 @@
     ],
     [
       "Lumanex",
-      4
-    ],
-    [
-      "Netsec Limited",
-      4
-    ],
-    [
-      "Prefixx, Inc.",
       4
     ]
   ]
