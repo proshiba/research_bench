@@ -12057,8 +12057,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.005,
-      "shared": 1,
+      "ratio": 0.009,
+      "shared": 2,
       "source": "actor:Candiru",
       "strength": 3,
       "target": "actor:Tortoiseshell",
@@ -20328,8 +20328,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.006,
-      "shared": 1,
+      "ratio": 0.012,
+      "shared": 2,
       "source": "actor:Gamaredon",
       "strength": 3,
       "target": "actor:REF9334",
@@ -31067,6 +31067,18 @@
     },
     {
       "kind": "campaign",
+      "ratio": 0.083,
+      "shared": 1,
+      "source": "campaign:Browser Extension and Google Play Abuse",
+      "strength": 1,
+      "target": "campaign:Midnight Blizzard Signed RDP Spearphishing Campaign",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "campaign",
       "ratio": 0.25,
       "shared": 3,
       "source": "campaign:Browser Extension and Google Play Abuse",
@@ -31992,6 +32004,18 @@
       "target": "case:case:87f18bd70353e44aa74d3c2fda27a2ae5dd6e7d238c3d875f6240283bc909ba6",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "case",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "case:case:2f629fe23ca77f503da68de0825c9b8a957f795b0f0cd16eec5acbb555520109",
+      "strength": 1,
+      "target": "case:case:e55412555b4699c6d3ce2ac60df81eb1ee0d5aa412a303555c8f64037d5633d0",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -34308,6 +34332,18 @@
       "shared": 1,
       "source": "malware:10FXRAT",
       "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.048,
+      "shared": 1,
+      "source": "malware:10FXRAT",
+      "strength": 1,
       "target": "malware:Mistic",
       "via": [
         "jarm"
@@ -34735,18 +34771,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.067,
-      "shared": 1,
-      "source": "malware:ABCNexus",
-      "strength": 2,
-      "target": "malware:Hirudo",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.2,
       "shared": 1,
       "source": "malware:ABCNexus",
@@ -34771,32 +34795,19 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.167,
-      "shared": 2,
+      "ratio": 0.083,
+      "shared": 1,
       "source": "malware:ABCNexus",
-      "strength": 10,
+      "strength": 8,
       "target": "malware:Linkfog",
       "via": [
-        "family",
         "ioc"
       ]
     },
     {
       "kind": "malware",
-      "ratio": 0.167,
+      "ratio": 0.067,
       "shared": 1,
-      "source": "malware:ABCNexus",
-      "strength": 2,
-      "target": "malware:Manic",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.133,
-      "shared": 2,
       "source": "malware:ABCNexus",
       "strength": 2,
       "target": "malware:Midnight Mimosa",
@@ -34817,30 +34828,6 @@
         "filename",
         "ioc"
       ]
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.067,
-      "shared": 1,
-      "source": "malware:ABCNexus",
-      "strength": 2,
-      "target": "malware:ToxicPanda",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.067,
-      "shared": 1,
-      "source": "malware:ABCNexus",
-      "strength": 2,
-      "target": "malware:XCPE",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
     },
     {
       "kind": "malware",
@@ -36432,6 +36419,18 @@
       "shared": 1,
       "source": "malware:AMOS helper",
       "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.05,
+      "shared": 1,
+      "source": "malware:AMOS helper",
+      "strength": 1,
       "target": "malware:Gunra",
       "via": [
         "jarm"
@@ -37727,6 +37726,19 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.032,
+      "shared": 2,
+      "source": "malware:Agent Tesla",
+      "strength": 4,
+      "target": "malware:GreedyRat",
+      "via": [
+        "jarm",
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.077,
       "shared": 1,
       "source": "malware:Agent Tesla",
@@ -38958,13 +38970,12 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.071,
-      "shared": 2,
+      "ratio": 0.036,
+      "shared": 1,
       "source": "malware:AnonyMousKIT",
-      "strength": 4,
+      "strength": 3,
       "target": "malware:Formbook",
       "via": [
-        "jarm",
         "registered"
       ],
       "weak_only": true
@@ -38978,18 +38989,6 @@
       "target": "malware:Ghost",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.036,
-      "shared": 1,
-      "source": "malware:AnonyMousKIT",
-      "strength": 1,
-      "target": "malware:Gunra",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -39014,30 +39013,6 @@
       "target": "malware:Infostealer",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:AnonyMousKIT",
-      "strength": 1,
-      "target": "malware:JADEPUFFER",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.2,
-      "shared": 1,
-      "source": "malware:AnonyMousKIT",
-      "strength": 1,
-      "target": "malware:Jaguar",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -39163,6 +39138,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:AnonyMousKIT",
+      "strength": 3,
+      "target": "malware:PavokwiLoader HVNC",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.036,
       "shared": 1,
       "source": "malware:AnonyMousKIT",
@@ -39182,18 +39169,6 @@
       "target": "malware:PromptMink",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.037,
-      "shared": 1,
-      "source": "malware:AnonyMousKIT",
-      "strength": 1,
-      "target": "malware:Remcos",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -39271,18 +39246,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:AnonyMousKIT",
-      "strength": 1,
-      "target": "malware:SystemBC",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.125,
       "shared": 1,
       "source": "malware:AnonyMousKIT",
@@ -39326,18 +39289,6 @@
       "target": "malware:npm-supply-chain",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.071,
-      "shared": 1,
-      "source": "malware:AnonyMousKIT",
-      "strength": 1,
-      "target": "malware:xlabs_v1",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -39410,6 +39361,19 @@
       "strength": 3,
       "target": "malware:Forg365",
       "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.018,
+      "shared": 2,
+      "source": "malware:Antino",
+      "strength": 4,
+      "target": "malware:GreedyRat",
+      "via": [
+        "jarm",
         "registered"
       ],
       "weak_only": true
@@ -39830,6 +39794,18 @@
       "ratio": 0.043,
       "shared": 1,
       "source": "malware:Armorsteal",
+      "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.043,
+      "shared": 1,
+      "source": "malware:Armorsteal",
       "strength": 3,
       "target": "malware:Macsync",
       "via": [
@@ -40012,6 +39988,18 @@
       "target": "malware:PapRAT",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.071,
+      "shared": 1,
+      "source": "malware:AskLink",
+      "strength": 1,
+      "target": "malware:TZRat",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -41243,6 +41231,18 @@
       "shared": 1,
       "source": "malware:Backdoor.Turn",
       "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.032,
+      "shared": 1,
+      "source": "malware:Backdoor.Turn",
+      "strength": 1,
       "target": "malware:Formbook",
       "via": [
         "jarm"
@@ -41412,6 +41412,18 @@
       "source": "malware:Backdoor.Turn",
       "strength": 1,
       "target": "malware:Windows Script Stager",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:BambooToken",
+      "strength": 1,
+      "target": "malware:GreedyRat",
       "via": [
         "jarm"
       ],
@@ -42107,6 +42119,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.01,
+      "shared": 1,
+      "source": "malware:BlueMoon",
+      "strength": 1,
+      "target": "malware:GreedyRat",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.053,
       "shared": 1,
       "source": "malware:BlueMoon",
@@ -42568,6 +42592,18 @@
       "source": "malware:Brandoor",
       "strength": 1,
       "target": "malware:Latrodectus",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.1,
+      "shared": 1,
+      "source": "malware:Brandoor",
+      "strength": 1,
+      "target": "malware:PavokwiLoader",
       "via": [
         "jarm"
       ],
@@ -43129,6 +43165,18 @@
       "via": [
         "jarm",
         "registrable"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.143,
+      "shared": 1,
+      "source": "malware:CWPdoor",
+      "strength": 2,
+      "target": "malware:FlyLegit",
+      "via": [
+        "family"
       ],
       "weak_only": true
     },
@@ -44995,6 +45043,18 @@
       "ratio": 0.091,
       "shared": 1,
       "source": "malware:Coruna",
+      "strength": 1,
+      "target": "malware:GreedyRat",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.091,
+      "shared": 1,
+      "source": "malware:Coruna",
       "strength": 3,
       "target": "malware:MopsStealer",
       "via": [
@@ -45348,6 +45408,18 @@
       "target": "malware:FastViewer Android Malware",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.013,
+      "shared": 1,
+      "source": "malware:CountLoader",
+      "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -47152,6 +47224,18 @@
       "shared": 1,
       "source": "malware:DragonForce ransomware",
       "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.031,
+      "shared": 1,
+      "source": "malware:DragonForce ransomware",
+      "strength": 1,
       "target": "malware:Formbook",
       "via": [
         "jarm"
@@ -48381,6 +48465,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:EtherRAT",
+      "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.077,
       "shared": 1,
       "source": "malware:EtherRAT",
@@ -48645,6 +48741,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.021,
+      "shared": 1,
+      "source": "malware:Evilginx2",
+      "strength": 1,
+      "target": "malware:FlyLegit",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.061,
       "shared": 2,
       "source": "malware:Evilginx2",
@@ -48674,6 +48782,18 @@
       "source": "malware:Evilginx2",
       "strength": 1,
       "target": "malware:Latrodectus",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.1,
+      "shared": 1,
+      "source": "malware:Evilginx2",
+      "strength": 1,
+      "target": "malware:PavokwiLoader",
       "via": [
         "jarm"
       ],
@@ -48884,6 +49004,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:Exvicy",
+      "strength": 3,
+      "target": "malware:GreedyRat",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.2,
       "shared": 1,
       "source": "malware:Exvicy",
@@ -48915,6 +49047,18 @@
       "target": "malware:Lunex",
       "via": [
         "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:Exvicy",
+      "strength": 3,
+      "target": "malware:LurkProxy",
+      "via": [
+        "registered"
       ],
       "weak_only": true
     },
@@ -49085,6 +49229,18 @@
       "target": "malware:TWOSTROKE",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:Exvicy",
+      "strength": 1,
+      "target": "malware:TZRat",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -49337,6 +49493,18 @@
       "target": "malware:Gopher agent",
       "via": [
         "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "malware:FakeUpdates",
+      "strength": 1,
+      "target": "malware:GreedyRat",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -49689,6 +49857,269 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.03,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:Formbook",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:Gunra",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:Midnight Mimosa",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.021,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:Mistic",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.011,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 2,
+      "target": "malware:NukeSped",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.034,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:PATCHCORD",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:PhantomRelayLite",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.05,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:PoeLLM",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.333,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:PoisonX RAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:PythonRAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.037,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:ROOFDECK",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.111,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:SHub Reaper",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.019,
+      "shared": 2,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:SUNBURST",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.03,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:SectopRAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.01,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:SourTrade",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.021,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:StealC",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:Tycoon2FA",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.018,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:VBCloud",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.071,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:Webworm",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.019,
+      "shared": 2,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:XMRig",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.143,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 1,
+      "target": "malware:peakminer",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.071,
+      "shared": 1,
+      "source": "malware:FlyLegit",
+      "strength": 5,
+      "target": "malware:xlabs_v1",
+      "via": [
+        "subnet"
+      ]
+    },
+    {
+      "kind": "malware",
       "ratio": 0.04,
       "shared": 1,
       "source": "malware:Flying Eagle",
@@ -49869,6 +50300,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.077,
+      "shared": 1,
+      "source": "malware:Forg365",
+      "strength": 3,
+      "target": "malware:TZRat",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.083,
       "shared": 1,
       "source": "malware:Forg365",
@@ -49905,8 +50348,8 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.091,
-      "shared": 3,
+      "ratio": 0.061,
+      "shared": 2,
       "source": "malware:Formbook",
       "strength": 1,
       "target": "malware:Gunra",
@@ -49917,23 +50360,11 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.5,
-      "shared": 2,
-      "source": "malware:Formbook",
-      "strength": 1,
-      "target": "malware:JADEPUFFER",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.2,
+      "ratio": 0.25,
       "shared": 1,
       "source": "malware:Formbook",
       "strength": 1,
-      "target": "malware:Jaguar",
+      "target": "malware:JADEPUFFER",
       "via": [
         "jarm"
       ],
@@ -49953,6 +50384,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:Formbook",
+      "strength": 3,
+      "target": "malware:PavokwiLoader HVNC",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.043,
       "shared": 1,
       "source": "malware:Formbook",
@@ -49965,14 +50408,13 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.074,
-      "shared": 2,
+      "ratio": 0.037,
+      "shared": 1,
       "source": "malware:Formbook",
-      "strength": 3,
+      "strength": 2,
       "target": "malware:Remcos",
       "via": [
-        "family",
-        "jarm"
+        "family"
       ],
       "weak_only": true
     },
@@ -50038,18 +50480,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:Formbook",
-      "strength": 1,
-      "target": "malware:SystemBC",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.03,
       "shared": 1,
       "source": "malware:Formbook",
@@ -50105,18 +50535,6 @@
       "target": "malware:XWorm",
       "via": [
         "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.071,
-      "shared": 1,
-      "source": "malware:Formbook",
-      "strength": 1,
-      "target": "malware:xlabs_v1",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -50543,6 +50961,198 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.028,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:KEYPLUG",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.077,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:KGH Spyware",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 3,
+      "target": "malware:KREMLIN",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.034,
+      "shared": 2,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:Latrodectus",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.083,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:Linkfog",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 3,
+      "target": "malware:LurkProxy",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.036,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 3,
+      "target": "malware:ManageEngine Endpoint Central悪用",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.063,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 3,
+      "target": "malware:OctLurk",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 2,
+      "target": "malware:Pawns.app",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:PromptMink",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:SUNBURST",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 3,
+      "target": "malware:TZRat",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:XMRig",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.009,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:Zebrocy",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.056,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 3,
+      "target": "malware:curlRAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.05,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 1,
+      "target": "malware:proxyware",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.067,
       "shared": 1,
       "source": "malware:Gryxa",
@@ -50691,23 +51301,11 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.5,
-      "shared": 2,
-      "source": "malware:Gunra",
-      "strength": 1,
-      "target": "malware:JADEPUFFER",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.2,
+      "ratio": 0.25,
       "shared": 1,
       "source": "malware:Gunra",
       "strength": 1,
-      "target": "malware:Jaguar",
+      "target": "malware:JADEPUFFER",
       "via": [
         "jarm"
       ],
@@ -50799,18 +51397,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.037,
-      "shared": 1,
-      "source": "malware:Gunra",
-      "strength": 1,
-      "target": "malware:Remcos",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.029,
       "shared": 1,
       "source": "malware:Gunra",
@@ -50884,18 +51470,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:Gunra",
-      "strength": 1,
-      "target": "malware:SystemBC",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.029,
       "shared": 1,
       "source": "malware:Gunra",
@@ -50925,18 +51499,6 @@
       "source": "malware:Gunra",
       "strength": 1,
       "target": "malware:VShell",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.071,
-      "shared": 1,
-      "source": "malware:Gunra",
-      "strength": 1,
-      "target": "malware:xlabs_v1",
       "via": [
         "jarm"
       ],
@@ -51284,42 +51846,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.083,
-      "shared": 1,
-      "source": "malware:Hirudo",
-      "strength": 2,
-      "target": "malware:Linkfog",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.167,
-      "shared": 1,
-      "source": "malware:Hirudo",
-      "strength": 2,
-      "target": "malware:Manic",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.059,
-      "shared": 1,
-      "source": "malware:Hirudo",
-      "strength": 2,
-      "target": "malware:Midnight Mimosa",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.059,
       "shared": 1,
       "source": "malware:Hirudo",
@@ -51352,30 +51878,6 @@
       "via": [
         "jarm",
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.059,
-      "shared": 1,
-      "source": "malware:Hirudo",
-      "strength": 2,
-      "target": "malware:ToxicPanda",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.059,
-      "shared": 1,
-      "source": "malware:Hirudo",
-      "strength": 2,
-      "target": "malware:XCPE",
-      "via": [
-        "family"
       ],
       "weak_only": true
     },
@@ -51853,18 +52355,6 @@
       "shared": 1,
       "source": "malware:JADEPUFFER",
       "strength": 1,
-      "target": "malware:Jaguar",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:JADEPUFFER",
-      "strength": 1,
       "target": "malware:PowerShower",
       "via": [
         "jarm"
@@ -51877,43 +52367,7 @@
       "shared": 1,
       "source": "malware:JADEPUFFER",
       "strength": 1,
-      "target": "malware:Remcos",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:JADEPUFFER",
-      "strength": 1,
       "target": "malware:SUNBURST",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:JADEPUFFER",
-      "strength": 1,
-      "target": "malware:SystemBC",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:JADEPUFFER",
-      "strength": 1,
-      "target": "malware:xlabs_v1",
       "via": [
         "jarm"
       ],
@@ -52005,18 +52459,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.2,
-      "shared": 1,
-      "source": "malware:Jaguar",
-      "strength": 1,
-      "target": "malware:Remcos",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.25,
       "shared": 1,
       "source": "malware:Jaguar",
@@ -52029,18 +52471,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:Jaguar",
-      "strength": 1,
-      "target": "malware:SystemBC",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.2,
       "shared": 1,
       "source": "malware:Jaguar",
@@ -52048,18 +52478,6 @@
       "target": "malware:ValleyRAT",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.2,
-      "shared": 1,
-      "source": "malware:Jaguar",
-      "strength": 1,
-      "target": "malware:xlabs_v1",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -52132,6 +52550,18 @@
       "source": "malware:JiProxy UDP relay（暫定）",
       "strength": 3,
       "target": "malware:PATCHCORD",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.25,
+      "shared": 1,
+      "source": "malware:JiProxy UDP relay（暫定）",
+      "strength": 3,
+      "target": "malware:PavokwiLoader HVNC",
       "via": [
         "registered"
       ],
@@ -52597,6 +53027,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.1,
+      "shared": 1,
+      "source": "malware:Latrodectus",
+      "strength": 1,
+      "target": "malware:PavokwiLoader",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.038,
       "shared": 1,
       "source": "malware:Latrodectus",
@@ -52778,30 +53220,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.167,
-      "shared": 1,
-      "source": "malware:Linkfog",
-      "strength": 2,
-      "target": "malware:Manic",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.083,
-      "shared": 1,
-      "source": "malware:Linkfog",
-      "strength": 2,
-      "target": "malware:Midnight Mimosa",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.083,
       "shared": 1,
       "source": "malware:Linkfog",
@@ -52809,30 +53227,6 @@
       "target": "malware:ScreenConnect",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.083,
-      "shared": 1,
-      "source": "malware:Linkfog",
-      "strength": 2,
-      "target": "malware:ToxicPanda",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.083,
-      "shared": 1,
-      "source": "malware:Linkfog",
-      "strength": 2,
-      "target": "malware:XCPE",
-      "via": [
-        "family"
       ],
       "weak_only": true
     },
@@ -53132,6 +53526,18 @@
       "target": "malware:TWINLOOT",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:Lunex",
+      "strength": 1,
+      "target": "malware:TZRat",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -53897,6 +54303,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:Macsync",
+      "strength": 3,
+      "target": "malware:PavokwiLoader HVNC",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.033,
       "shared": 1,
       "source": "malware:Macsync",
@@ -54128,6 +54546,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.067,
+      "shared": 1,
+      "source": "malware:Macsync",
+      "strength": 3,
+      "target": "malware:SynkLoader",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.231,
       "shared": 3,
       "source": "malware:Macsync",
@@ -54293,42 +54723,6 @@
       "target": "malware:ValleyRAT",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.167,
-      "shared": 1,
-      "source": "malware:Manic",
-      "strength": 2,
-      "target": "malware:Midnight Mimosa",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.167,
-      "shared": 1,
-      "source": "malware:Manic",
-      "strength": 2,
-      "target": "malware:ToxicPanda",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.167,
-      "shared": 1,
-      "source": "malware:Manic",
-      "strength": 2,
-      "target": "malware:XCPE",
-      "via": [
-        "family"
       ],
       "weak_only": true
     },
@@ -54570,23 +54964,11 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.014,
-      "shared": 2,
-      "source": "malware:Midnight Mimosa",
-      "strength": 2,
-      "target": "malware:ToxicPanda",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.014,
+      "ratio": 0.007,
       "shared": 1,
       "source": "malware:Midnight Mimosa",
       "strength": 2,
-      "target": "malware:XCPE",
+      "target": "malware:ToxicPanda",
       "via": [
         "family"
       ],
@@ -55351,6 +55733,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:Moyu",
+      "strength": 3,
+      "target": "malware:PavokwiLoader HVNC",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.056,
       "shared": 1,
       "source": "malware:Moyu",
@@ -55913,6 +56307,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.077,
+      "shared": 2,
+      "source": "malware:Node.js Backdoor",
+      "strength": 3,
+      "target": "malware:TZRat",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.007,
       "shared": 1,
       "source": "malware:Node.js Backdoor",
@@ -55956,6 +56362,18 @@
       "target": "malware:PCPJack",
       "via": [
         "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:NodeRabbit",
+      "strength": 3,
+      "target": "malware:PavokwiLoader HVNC",
+      "via": [
+        "registered"
       ],
       "weak_only": true
     },
@@ -56417,6 +56835,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:NukeSped",
+      "strength": 3,
+      "target": "malware:TZRat",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.011,
       "shared": 1,
       "source": "malware:NukeSped",
@@ -56824,6 +57254,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:PATCHCORD",
+      "strength": 3,
+      "target": "malware:PavokwiLoader HVNC",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.1,
       "shared": 1,
       "source": "malware:PATCHCORD",
@@ -57139,6 +57581,18 @@
       "shared": 1,
       "source": "malware:PNG/registry cache loader",
       "strength": 1,
+      "target": "malware:TZRat",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.333,
+      "shared": 1,
+      "source": "malware:PNG/registry cache loader",
+      "strength": 1,
       "target": "malware:ValleyRAT",
       "via": [
         "jarm"
@@ -57325,6 +57779,102 @@
       "target": "malware:XMRig",
       "via": [
         "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.1,
+      "shared": 1,
+      "source": "malware:PavokwiLoader",
+      "strength": 1,
+      "target": "malware:ShadowPad",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:PavokwiLoader HVNC",
+      "strength": 3,
+      "target": "malware:PollCat",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:PavokwiLoader HVNC",
+      "strength": 3,
+      "target": "malware:PureHVNC",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:PavokwiLoader HVNC",
+      "strength": 3,
+      "target": "malware:SYS010",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.111,
+      "shared": 1,
+      "source": "malware:PavokwiLoader HVNC",
+      "strength": 3,
+      "target": "malware:SparkRAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.067,
+      "shared": 1,
+      "source": "malware:PavokwiLoader HVNC",
+      "strength": 3,
+      "target": "malware:SynkLoader",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:PavokwiLoader HVNC",
+      "strength": 3,
+      "target": "malware:ValleyRAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.059,
+      "shared": 1,
+      "source": "malware:PavokwiLoader HVNC",
+      "strength": 3,
+      "target": "malware:XMRig",
+      "via": [
+        "registered"
       ],
       "weak_only": true
     },
@@ -58863,18 +59413,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:Remcos",
-      "strength": 1,
-      "target": "malware:SystemBC",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.105,
       "shared": 2,
       "source": "malware:Remcos",
@@ -58882,18 +59420,6 @@
       "target": "malware:XWorm",
       "via": [
         "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.071,
-      "shared": 1,
-      "source": "malware:Remcos",
-      "strength": 1,
-      "target": "malware:xlabs_v1",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -60396,18 +60922,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:SystemBC",
-      "strength": 1,
-      "target": "malware:xlabs_v1",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.2,
       "shared": 1,
       "source": "malware:TCLBanker",
@@ -60528,6 +61042,42 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:TZRat",
+      "strength": 3,
+      "target": "malware:Trojan.Loader.3261",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:TZRat",
+      "strength": 1,
+      "target": "malware:ValleyRAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "malware:TZRat",
+      "strength": 1,
+      "target": "malware:gh0strat",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.167,
       "shared": 1,
       "source": "malware:TencShell",
@@ -60643,18 +61193,6 @@
       "target": "malware:ValleyRAT",
       "via": [
         "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.014,
-      "shared": 1,
-      "source": "malware:ToxicPanda",
-      "strength": 2,
-      "target": "malware:XCPE",
-      "via": [
-        "family"
       ],
       "weak_only": true
     },
@@ -61029,7 +61567,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-03T00:03:34.726Z",
+  "generated_from": "2026-12-04T00:03:50.650Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -62634,6 +63172,12 @@
       "name": "Meta APT-C-27 network disruption (October 2021)"
     },
     {
+      "id": "campaign:Midnight Blizzard Signed RDP Spearphishing Campaign",
+      "ioc_count": 281,
+      "kind": "campaign",
+      "name": "Midnight Blizzard Signed RDP Spearphishing Campaign"
+    },
+    {
       "id": "campaign:Mirage Kittenによる中東・アフリカの航空宇宙、防衛、通信分野へのサイバースパイ活動",
       "ioc_count": 32,
       "kind": "campaign",
@@ -63450,6 +63994,12 @@
       "name": "case:e17581ec73d1c5a0d2849b6ba44dc59117f41b0d490860bfbe556271635775d2"
     },
     {
+      "id": "case:case:e55412555b4699c6d3ce2ac60df81eb1ee0d5aa412a303555c8f64037d5633d0",
+      "ioc_count": 11,
+      "kind": "case",
+      "name": "case:e55412555b4699c6d3ce2ac60df81eb1ee0d5aa412a303555c8f64037d5633d0"
+    },
+    {
       "id": "case:case:e5898e75b05b5e51683f7337322b15be5d06a9ffb522a9267c4c1e42547b6ee2",
       "ioc_count": 17,
       "kind": "case",
@@ -64242,6 +64792,12 @@
       "name": "Fission"
     },
     {
+      "id": "malware:FlyLegit",
+      "ioc_count": 106,
+      "kind": "malware",
+      "name": "FlyLegit"
+    },
+    {
       "id": "malware:Flying Eagle",
       "ioc_count": 25,
       "kind": "malware",
@@ -64342,6 +64898,12 @@
       "ioc_count": 7,
       "kind": "malware",
       "name": "Graphalgo"
+    },
+    {
+      "id": "malware:GreedyRat",
+      "ioc_count": 111,
+      "kind": "malware",
+      "name": "GreedyRat"
     },
     {
       "id": "malware:Gryxa",
@@ -64602,6 +65164,12 @@
       "name": "Lunex"
     },
     {
+      "id": "malware:LurkProxy",
+      "ioc_count": 2,
+      "kind": "malware",
+      "name": "LurkProxy"
+    },
+    {
       "id": "malware:LxBaseRAT",
       "ioc_count": 4,
       "kind": "malware",
@@ -64672,12 +65240,6 @@
       "ioc_count": 2,
       "kind": "malware",
       "name": "ManageEngine RMM"
-    },
-    {
-      "id": "malware:Manic",
-      "ioc_count": 6,
-      "kind": "malware",
-      "name": "Manic"
     },
     {
       "id": "malware:Mantax Otax",
@@ -65020,6 +65582,18 @@
       "ioc_count": 28,
       "kind": "malware",
       "name": "PavinLoader"
+    },
+    {
+      "id": "malware:PavokwiLoader",
+      "ioc_count": 10,
+      "kind": "malware",
+      "name": "PavokwiLoader"
+    },
+    {
+      "id": "malware:PavokwiLoader HVNC",
+      "ioc_count": 17,
+      "kind": "malware",
+      "name": "PavokwiLoader HVNC"
     },
     {
       "id": "malware:Pawns.app",
@@ -65574,12 +66148,6 @@
       "name": "SynkLoader"
     },
     {
-      "id": "malware:SystemBC",
-      "ioc_count": 4,
-      "kind": "malware",
-      "name": "SystemBC"
-    },
-    {
       "id": "malware:TCLBanker",
       "ioc_count": 13,
       "kind": "malware",
@@ -65608,6 +66176,12 @@
       "ioc_count": 6,
       "kind": "malware",
       "name": "TWOSTROKE"
+    },
+    {
+      "id": "malware:TZRat",
+      "ioc_count": 26,
+      "kind": "malware",
+      "name": "TZRat"
     },
     {
       "id": "malware:TencShell",
