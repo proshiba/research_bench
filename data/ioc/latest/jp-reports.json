@@ -2,7 +2,7 @@
   "by_kind": {
     "その他": 56,
     "侵入（範囲広い）": 36,
-    "脆弱性狙い": 99,
+    "脆弱性狙い": 101,
     "認証狙い": 53,
     "走査のみ": 57
   },
@@ -337,36 +337,36 @@
     "IoT 狙い": 1,
     "SQL インジェクション": 16,
     "SSH": 70,
-    "Web アプリ攻撃": 95,
-    "Web スパム": 35,
+    "Web アプリ攻撃": 97,
+    "Web スパム": 37,
     "オープンプロキシ": 62,
     "フィッシング": 5,
     "ポートスキャン": 198,
     "メールスパム": 9,
-    "不正ボット": 58,
+    "不正ボット": 60,
     "侵入": 76,
-    "総当たり": 117,
+    "総当たり": 119,
     "詐欺注文": 1,
     "踏み台": 3
   },
-  "jp_reported": 301,
+  "jp_reported": 303,
   "jp_reported_with_actor": 74,
   "jp_reporter_distribution": {
     "1": 156,
-    "2": 55,
+    "2": 57,
     "3": 21,
     "4": 18,
     "5+": 51
   },
   "marks": {
-    "hosting": 281,
+    "hosting": 283,
     "sample": 0,
     "tor": 8,
     "whitelisted": 2
   },
   "measured": {
     "never_fetched": 1,
-    "reported_ips": 1992,
+    "reported_ips": 2004,
     "unmeasured": 0
   },
   "rows": [
@@ -4290,6 +4290,41 @@
     {
       "actors": [],
       "articles": [
+        "article:20261205#4"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "ID",
+      "hosting": true,
+      "ioc": "ioc.ipv4|103.160.213.217",
+      "ip": "103.160.213.217",
+      "isp": "PT Dewabisnis Digital Indonesia",
+      "jp_categories": [
+        "Web アプリ攻撃",
+        "Web スパム",
+        "不正ボット",
+        "総当たり"
+      ],
+      "jp_last": "2026-09-17",
+      "jp_reporters": 2,
+      "jp_reports": 3,
+      "jp_substantive": 3,
+      "kind": "脆弱性狙い",
+      "malware": [],
+      "reporters": 118,
+      "reports": 306,
+      "roles": [],
+      "score": 73,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261021#0"
       ],
       "auth": [
@@ -4417,6 +4452,41 @@
       "reports": 73,
       "roles": [],
       "score": 0,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261205#4"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [],
+      "country": "SI",
+      "hosting": true,
+      "ioc": "ioc.ipv4|130.12.182.154",
+      "ip": "130.12.182.154",
+      "isp": "Netiface LLC",
+      "jp_categories": [
+        "Web アプリ攻撃",
+        "Web スパム",
+        "不正ボット",
+        "総当たり"
+      ],
+      "jp_last": "2026-10-16",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "脆弱性狙い",
+      "malware": [],
+      "reporters": 101,
+      "reports": 244,
+      "roles": [],
+      "score": 35,
       "strict": [
         "Web アプリ攻撃"
       ],
@@ -10194,7 +10264,7 @@
     ],
     [
       "ID",
-      6
+      7
     ],
     [
       "CN",

@@ -5268,8 +5268,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.081,
-      "shared": 5,
+      "ratio": 0.097,
+      "shared": 6,
       "source": "actor:APT38",
       "strength": 3,
       "target": "actor:The Com",
@@ -9954,6 +9954,20 @@
         "registered"
       ],
       "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.32,
+      "shared": 8,
+      "source": "actor:BRONZE SANDCASTLE",
+      "strength": 19,
+      "target": "actor:Operation ShadowCloud",
+      "via": [
+        "filename",
+        "imphash",
+        "ioc",
+        "vhash"
+      ]
     },
     {
       "kind": "actor",
@@ -17842,6 +17856,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.04,
+      "shared": 1,
+      "source": "actor:Flax Typhoon",
+      "strength": 1,
+      "target": "actor:Operation ShadowCloud",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.077,
       "shared": 1,
       "source": "actor:Flax Typhoon",
@@ -25634,6 +25660,17 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.04,
+      "shared": 1,
+      "source": "actor:MuddyWater",
+      "strength": 6,
+      "target": "actor:Operation ShadowCloud",
+      "via": [
+        "vhash"
+      ]
+    },
+    {
+      "kind": "actor",
       "ratio": 0.024,
       "shared": 1,
       "source": "actor:MuddyWater",
@@ -26797,6 +26834,31 @@
         "jarm"
       ],
       "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.063,
+      "shared": 1,
+      "source": "actor:Operation ShadowCloud",
+      "strength": 1,
+      "target": "actor:Qilin",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.12,
+      "shared": 3,
+      "source": "actor:Operation ShadowCloud",
+      "strength": 12,
+      "target": "actor:Volant Manticore",
+      "via": [
+        "family",
+        "imphash",
+        "vhash"
+      ]
     },
     {
       "kind": "actor",
@@ -29545,6 +29607,18 @@
       "via": [
         "ioc"
       ]
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.016,
+      "shared": 1,
+      "source": "actor:TGR-STA-0049",
+      "strength": 3,
+      "target": "actor:The Com",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
     },
     {
       "kind": "actor",
@@ -52593,6 +52667,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.1,
+      "shared": 1,
+      "source": "malware:K2F",
+      "strength": 3,
+      "target": "malware:Stadia",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.028,
       "shared": 1,
       "source": "malware:KEYPLUG",
@@ -54776,7 +54862,19 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.5,
+      "ratio": 0.2,
+      "shared": 1,
+      "source": "malware:MeshAgent",
+      "strength": 1,
+      "target": "malware:Qilin",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.2,
       "shared": 1,
       "source": "malware:MeshAgent",
       "strength": 1,
@@ -61567,7 +61665,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-06T00:03:34.617Z",
+  "generated_from": "2026-12-07T00:03:29.875Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -62426,6 +62524,12 @@
       "ioc_count": 455,
       "kind": "actor",
       "name": "OceanLotus"
+    },
+    {
+      "id": "actor:Operation ShadowCloud",
+      "ioc_count": 25,
+      "kind": "actor",
+      "name": "Operation ShadowCloud"
     },
     {
       "id": "actor:PCPJack",
@@ -65255,7 +65359,7 @@
     },
     {
       "id": "malware:MeshAgent",
-      "ioc_count": 2,
+      "ioc_count": 5,
       "kind": "malware",
       "name": "MeshAgent"
     },
@@ -66130,6 +66234,12 @@
       "name": "SquadC"
     },
     {
+      "id": "malware:Stadia",
+      "ioc_count": 10,
+      "kind": "malware",
+      "name": "Stadia"
+    },
+    {
       "id": "malware:Starland RAT",
       "ioc_count": 7,
       "kind": "malware",
@@ -66569,5 +66679,5 @@
     }
   ],
   "schema": 1,
-  "week": "2026-W49"
+  "week": "2026-W50"
 }
