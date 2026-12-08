@@ -3121,6 +3121,7 @@
 {"a":"Agent Tesla","a_iocs":63,"b":"Windows Script Stager","b_iocs":19,"evidence":{"ioc":["ioc.domain|misty-cherry-cea3.uploadsimg.workers.dev"],"jarm":["29d29d15d29d29d00042d42d000000cd600c085f371f8533aaf66051f8e5b1"],"registrable":["uploadsimg.workers.dev"]},"kind":"malware","ratio":0.158,"shared":3,"strength":11,"via":["ioc","jarm","registrable"]}
 {"a":"Agent Tesla","a_iocs":63,"b":"XCSSET","b_iocs":76,"evidence":{"registered":["2026-02-11"]},"kind":"malware","ratio":0.016,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"Agent Tesla","a_iocs":63,"b":"XWorm","b_iocs":19,"evidence":{"family":["cloudeye"]},"kind":"malware","ratio":0.053,"shared":1,"strength":2,"via":["family"],"weak_only":true}
+{"a":"Agent Tesla","a_iocs":63,"b":"urandom_seed","b_iocs":35,"evidence":{"registered":["2025-12-08"]},"kind":"malware","ratio":0.029,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"Akira","a_iocs":24,"b":"ThrottleBlood","b_iocs":2,"evidence":{"filename":["103","141","32101","GPU-Z-v2.sys","GPUZ-v2.sys"],"imphash":["bed949fc01017d391d1b5808755a7fd1"],"signer":["TechPowerUp LLC; DigiCert EV Code Signing CA; DigiCert"],"vhash":["054086651d151666151519z26z33xz"]},"kind":"malware","ratio":4,"shared":8,"strength":18,"via":["filename","imphash","signer","vhash"]}
 {"a":"Amadey","a_iocs":56,"b":"AppSalt","b_iocs":99,"evidence":{"registered":["2026-01-12"]},"kind":"malware","ratio":0.018,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"Amadey","a_iocs":56,"b":"AsyncRAT","b_iocs":190,"evidence":{"registered":["2025-12-09"]},"kind":"malware","ratio":0.018,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
@@ -3786,6 +3787,7 @@
 {"a":"CountLoader","a_iocs":79,"b":"XMRig","b_iocs":143,"evidence":{"jarm":["28d28d28d00028d00042d42d0000005a3e96c1dfa4bdb24b8b3c04cae18cc3"]},"kind":"malware","ratio":0.013,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
 {"a":"CountLoader","a_iocs":79,"b":"hollowgraph","b_iocs":4,"evidence":{"registered":["2025-12-22"]},"kind":"malware","ratio":0.25,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"CountLoader","a_iocs":79,"b":"peakminer","b_iocs":7,"evidence":{"jarm":["28d28d28d00028d00042d42d0000005a3e96c1dfa4bdb24b8b3c04cae18cc3"]},"kind":"malware","ratio":0.143,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
+{"a":"CountLoader","a_iocs":79,"b":"urandom_seed","b_iocs":35,"evidence":{"registered":["2025-12-08"]},"kind":"malware","ratio":0.029,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"CountLoader","a_iocs":79,"b":"xlabs_v1","b_iocs":14,"evidence":{"registered":["2026-03-09"]},"kind":"malware","ratio":0.071,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"CrashStealer","a_iocs":10,"b":"ErrTraffic","b_iocs":86,"evidence":{"registered":["2026-05-01","2026-05-11"]},"kind":"malware","ratio":0.2,"shared":2,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"CrashStealer","a_iocs":10,"b":"EtherRAT","b_iocs":185,"evidence":{"registered":["2026-06-23"]},"kind":"malware","ratio":0.1,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
@@ -4214,6 +4216,7 @@
 {"a":"GreedyRat","a_iocs":111,"b":"Zebrocy","b_iocs":115,"evidence":{"jarm":["27d3ed3ed0003ed1dc42d43d00041d6183ff1bfae51ebd88d70384363d525c"]},"kind":"malware","ratio":0.009,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
 {"a":"GreedyRat","a_iocs":111,"b":"curlRAT","b_iocs":18,"evidence":{"registered":["2025-04-29"]},"kind":"malware","ratio":0.056,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"GreedyRat","a_iocs":111,"b":"proxyware","b_iocs":20,"evidence":{"jarm":["29d3dd00029d29d21c42d43d00041d44609a5a9a88e797f466e878a82e8365"]},"kind":"malware","ratio":0.05,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
+{"a":"GreedyRat","a_iocs":111,"b":"urandom_seed","b_iocs":35,"evidence":{"family":["virtool"]},"kind":"malware","ratio":0.029,"shared":1,"strength":2,"via":["family"],"weak_only":true}
 {"a":"Gryxa","a_iocs":15,"b":"Gunra","b_iocs":34,"evidence":{"jarm":["2ad2ad00000000022c0000000000000daf8512f1afb4642b76b4dfdb33f354"]},"kind":"malware","ratio":0.067,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
 {"a":"Gryxa","a_iocs":15,"b":"JackSkid","b_iocs":10,"evidence":{"registered":["2026-07-19"]},"kind":"malware","ratio":0.1,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"Gryxa","a_iocs":15,"b":"Lucid Stealer","b_iocs":8,"evidence":{"registered":["2026-05-04"]},"kind":"malware","ratio":0.125,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
@@ -4692,6 +4695,7 @@
 {"a":"NukeSped","a_iocs":90,"b":"npm-supply-chain","b_iocs":7,"evidence":{"registered":["2026-03-30"]},"kind":"malware","ratio":0.143,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"OXLOADER","a_iocs":12,"b":"OnyxC2","b_iocs":1,"evidence":{"registered":["2026-04-05"]},"kind":"malware","ratio":1,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"OXLOADER","a_iocs":12,"b":"Shub Stealer","b_iocs":143,"evidence":{"registered":["2026-04-05"]},"kind":"malware","ratio":0.083,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
+{"a":"OXLOADER","a_iocs":12,"b":"urandom_seed","b_iocs":35,"evidence":{"registered":["2025-12-08"]},"kind":"malware","ratio":0.083,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"OctLurk","a_iocs":16,"b":"Qilin","b_iocs":28,"evidence":{"jarm":["3fd3fd0003fd3fd21c42d42d000000c1fc3d47ef34532079f4922fcb05ef65"]},"kind":"malware","ratio":0.063,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
 {"a":"OctLurk","a_iocs":16,"b":"ShadowPad","b_iocs":52,"evidence":{"jarm":["21d14d00021d21d21c42d43d0000007abc6200da92c2a1b69c0a56366cbe21"]},"kind":"malware","ratio":0.063,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
 {"a":"OctLurk","a_iocs":16,"b":"SilkLurk","b_iocs":14,"evidence":{"jarm":["21d14d00021d21d21c42d43d0000007abc6200da92c2a1b69c0a56366cbe21"]},"kind":"malware","ratio":0.071,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
@@ -4773,6 +4777,7 @@
 {"a":"PavokwiLoader HVNC","a_iocs":17,"b":"SynkLoader","b_iocs":15,"evidence":{"registered":["2026-07-29"]},"kind":"malware","ratio":0.067,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"PavokwiLoader HVNC","a_iocs":17,"b":"ValleyRAT","b_iocs":390,"evidence":{"registered":["2026-07-23"]},"kind":"malware","ratio":0.059,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"PavokwiLoader HVNC","a_iocs":17,"b":"XMRig","b_iocs":143,"evidence":{"registered":["2026-07-23"]},"kind":"malware","ratio":0.059,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
+{"a":"Pawns.app","a_iocs":8,"b":"urandom_seed","b_iocs":35,"evidence":{"family":["virtool"]},"kind":"malware","ratio":0.125,"shared":1,"strength":2,"via":["family"],"weak_only":true}
 {"a":"PerfectPioneer","a_iocs":49,"b":"PhantomRelay","b_iocs":26,"evidence":{"registered":["1992-10-23"]},"kind":"malware","ratio":0.038,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"PerfectPioneer","a_iocs":49,"b":"PhantomRelayLite","b_iocs":22,"evidence":{"jarm":["27d40d40d00040d00042d43d00041d7e96184e72fb1030db5cb7223d325ce4"]},"kind":"malware","ratio":0.045,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
 {"a":"PerfectPioneer","a_iocs":49,"b":"QUICAgent","b_iocs":16,"evidence":{"family":["dedok"],"filename":["0h8ctfr7z.exe","HolidayNotice.pdf.exe"],"ioc":["ioc.sha256|c4b4647795567ab15528edd1ab1bf37fb50e21b442e59a653051061973e87c02"],"registrable":["maui-cocktailbar.com"],"vhash":["076076655d5d1554151az28!z"]},"kind":"malware","ratio":0.375,"shared":6,"strength":19,"via":["family","filename","ioc","registrable","vhash"]}
@@ -4973,6 +4978,7 @@
 {"a":"SessionGate","a_iocs":23,"b":"SharkLoader","b_iocs":13,"evidence":{"registered":["2025-08-01"]},"kind":"malware","ratio":0.077,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"SessionGate","a_iocs":23,"b":"WarpRAT","b_iocs":19,"evidence":{"registered":["2026-02-13"]},"kind":"malware","ratio":0.053,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"ShadowPad","a_iocs":52,"b":"SilkLurk","b_iocs":14,"evidence":{"jarm":["21d14d00021d21d21c42d43d0000007abc6200da92c2a1b69c0a56366cbe21"]},"kind":"malware","ratio":0.071,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
+{"a":"ShadowPad","a_iocs":52,"b":"urandom_seed","b_iocs":35,"evidence":{"jarm":["29d29d00029d29d21c42d42d00000073d196d75ab0e0a131b27c474768ad94"]},"kind":"malware","ratio":0.029,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}
 {"a":"Shai-Hulud","a_iocs":24,"b":"ShaiWorm","b_iocs":1,"evidence":{"family":["Shai-Hulud"]},"kind":"malware","ratio":1,"shared":1,"strength":2,"via":["family"],"weak_only":true}
 {"a":"Shai-Hulud","a_iocs":24,"b":"Troy","b_iocs":8,"evidence":{"registered":["2026-05-15"]},"kind":"malware","ratio":0.125,"shared":1,"strength":3,"via":["registered"],"weak_only":true}
 {"a":"Shai-Hulud","a_iocs":24,"b":"Vidar Stealer","b_iocs":104,"evidence":{"jarm":["40d40d40d00000000043d40d40d43d684d61a135bd962c8dd9c541ddbaefa8"]},"kind":"malware","ratio":0.042,"shared":1,"strength":1,"via":["jarm"],"weak_only":true}

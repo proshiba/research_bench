@@ -38045,6 +38045,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:Agent Tesla",
+      "strength": 3,
+      "target": "malware:urandom_seed",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 4,
       "shared": 8,
       "source": "malware:Akira",
@@ -46076,6 +46088,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:CountLoader",
+      "strength": 3,
+      "target": "malware:urandom_seed",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.071,
       "shared": 1,
       "source": "malware:CountLoader",
@@ -51222,6 +51246,18 @@
       "target": "malware:proxyware",
       "via": [
         "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:GreedyRat",
+      "strength": 2,
+      "target": "malware:urandom_seed",
+      "via": [
+        "family"
       ],
       "weak_only": true
     },
@@ -57005,6 +57041,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.083,
+      "shared": 1,
+      "source": "malware:OXLOADER",
+      "strength": 3,
+      "target": "malware:urandom_seed",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.063,
       "shared": 1,
       "source": "malware:OctLurk",
@@ -57973,6 +58021,18 @@
       "target": "malware:XMRig",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:Pawns.app",
+      "strength": 2,
+      "target": "malware:urandom_seed",
+      "via": [
+        "family"
       ],
       "weak_only": true
     },
@@ -60390,6 +60450,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:ShadowPad",
+      "strength": 1,
+      "target": "malware:urandom_seed",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 1,
       "shared": 1,
       "source": "malware:Shai-Hulud",
@@ -61665,7 +61737,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-07T00:03:29.875Z",
+  "generated_from": "2026-12-08T00:03:02.947Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -66670,6 +66742,12 @@
       "ioc_count": 4,
       "kind": "malware",
       "name": "terminal-logger-utils RAT"
+    },
+    {
+      "id": "malware:urandom_seed",
+      "ioc_count": 35,
+      "kind": "malware",
+      "name": "urandom_seed"
     },
     {
       "id": "malware:xlabs_v1",
