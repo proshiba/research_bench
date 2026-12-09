@@ -15,15 +15,15 @@ AbuseIPDB をもとに、**日本の人が攻撃として報告した送信元 I
 `176.65.139.31` は 90 日で 46 件ありますが **30 日では 0 件**で、
 90 日で数えると「もう止まっている送信元」が現役として並びます。
 
-窓の開始: 2026-11-08T02:52:14Z
+窓の開始: 2026-11-09T02:52:03Z
 
 ### 過去 30 日以内の日本からの攻撃報告 — マルチ / シングル
 
 | 区分 | 条件 | 件数 | 読み方 |
 | --- | --- | --- | --- |
-| **マルチレポート** | 30日以内に **2 件以上** | **1676** | **別々の機会、または別々の観測者から見えている** |
-| **シングルレポート** | 30日以内に **1 件** | **1265** | 1 回しか見えていない。その 1 件の事情に依存する |
-| 窓内に攻撃報告なし | 0 件 | 149 | 90 日には攻撃報告があるが、30日以内には無い |
+| **マルチレポート** | 30日以内に **2 件以上** | **1713** | **別々の機会、または別々の観測者から見えている** |
+| **シングルレポート** | 30日以内に **1 件** | **1199** | 1 回しか見えていない。その 1 件の事情に依存する |
+| 窓内に攻撃報告なし | 0 件 | 167 | 90 日には攻撃報告があるが、30日以内には無い |
 | 判定不能 | 件数が不明 | 0 | **引き直していないので分からない。0 ではない** |
 
 CSV は `jp_30d_multi_report.csv` と `jp_30d_single_report.csv` です。
@@ -34,16 +34,16 @@ CSV は `jp_30d_multi_report.csv` と `jp_30d_single_report.csv` です。
 
 | 区分 | 件数 |
 | --- | --- |
-| 観測者も **2 人以上** | **1502** |
-| 観測者は 1 人（同一観測者の複数回） | 174 |
+| 観測者も **2 人以上** | **1526** |
+| 観測者は 1 人（同一観測者の複数回） | 187 |
 
 #### 段ごと
 
 | 最も重い段 | マルチ | シングル |
 | --- | --- | --- |
-| A1 侵入・脆弱性 | 792 | 688 |
-| A2 認証突破 | 884 | 575 |
-| A3 サービス妨害 | 0 | 2 |
+| A1 侵入・脆弱性 | 939 | 644 |
+| A2 認証突破 | 773 | 551 |
+| A3 サービス妨害 | 1 | 4 |
 
 #### マルチレポートの上位 40 件
 
@@ -51,46 +51,46 @@ CSV は `jp_30d_multi_report.csv` と `jp_30d_single_report.csv` です。
 
 | # | IP | 段 | 30日の攻撃報告 | 観測者 | 証拠 | 最新 | 印 | 国 | ISP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `51.159.4.12` | A1 | **5** | 6 | E3 | 2026-12-04 | — | FR | Scaleway |
-| 2 | `45.138.12.178` | A1 | **24** | 15 | E3 | 2026-12-07 | — | PL | TC DATACENTER LIMITED MA |
-| 3 | `45.148.10.62` | A1 | **41** | 19 | E3 | 2026-12-07 | — | NL | TECHOFF SRV LIMITED |
-| 4 | `45.148.10.5` | A1 | **21** | 13 | E3 | 2026-11-20 | — | NL | TECHOFF SRV LIMITED |
-| 5 | `45.138.12.41` | A1 | **50** | 15 | E3 | 2026-12-07 | — | PL | TC DATACENTER LIMITED MA |
-| 6 | `41.223.139.111` | A1 | **14** | 5 | E3 | 2026-12-07 | — | NG | American University of N |
-| 7 | `195.178.110.102` | A1 | **27** | 14 | E3 | 2026-12-07 | — | NL | TECHOFF SRV LIMITED |
-| 8 | `185.177.72.64` | A1 | **7** | 7 | E3 | 2026-11-29 | — | FR | FBW NETWORKS SAS |
-| 9 | `179.43.171.130` | A1 | **38** | 18 | E3 | 2026-12-07 | — | CH | PRIVATE LAYER INC |
-| 10 | `185.177.72.66` | A1 | **25** | 13 | E3 | 2026-12-06 | — | FR | FBW NETWORKS SAS |
-| 11 | `34.77.241.117` | A1 | **18** | 8 | E3 | 2026-11-16 | — | BE | Google LLC |
-| 12 | `34.156.218.56` | A1 | **18** | 10 | E3 | 2026-12-01 | — | BE | Google LLC |
-| 13 | `169.40.142.134` | A1 | **3** | 3 | E3 | 2026-11-29 | — | FR | TerraTransit AG |
-| 14 | `34.53.218.24` | A1 | **14** | 10 | E3 | 2026-11-22 | — | BE | Google LLC |
-| 15 | `177.136.231.47` | A1 | **9** | 6 | E3 | 2026-11-22 | — | BR | EVEO S.A. |
-| 16 | `34.138.201.240` | A1 | **8** | 8 | E3 | 2026-12-05 | — | US | Google LLC |
-| 17 | `196.251.102.77` | A1 | **12** | 7 | E3 | 2026-12-07 | — | DE | Secure Internet Limited |
-| 18 | `20.168.20.70` | A1 | **11** | 7 | E3 | 2026-11-20 | — | US | Microsoft Corporation |
-| 19 | `57.154.17.127` | A1 | **8** | 7 | E3 | 2026-11-20 | — | US | Microsoft Limited |
-| 20 | `218.244.143.162` | A1 | **5** | 3 | E3 | 2026-12-04 | — | CN | Aliyun Computing Co., LT |
-| 21 | `46.151.182.93` | A1 | **3** | 3 | E3 | 2026-12-05 | — | DE | Ghosty Networks LLC |
-| 22 | `97.74.230.245` | A1 | **2** | 4 | E3 | 2026-12-06 | — | US | GoDaddy.com, LLC |
-| 23 | `172.212.145.132` | A1 | **7** | 6 | E3 | 2026-11-20 | — | US | Microsoft Limited |
-| 24 | `23.132.164.151` | A1 | **22** | 5 | E3 | 2026-12-07 | — | DE | 10GIG.HOST |
-| 25 | `58.214.235.90` | A1 | **5** | 5 | E3 | 2026-11-30 | — | CN | CHINANET BACKBONE |
-| 26 | `213.202.253.4` | A1 | **5** | 5 | E3 | 2026-12-06 | — | DE | WIIT AG |
-| 27 | `163.52.135.193` | A1 | **2** | 1 | E3 | 2026-11-15 | — | ID | CV Griya Cloud Server |
-| 28 | `169.40.142.131` | A1 | **2** | 1 | E3 | 2026-11-29 | — | FR | TerraTransit AG |
-| 29 | `43.138.102.124` | A1 | **2** | 4 | E3 | 2026-11-26 | — | CN | Tencent Cloud Computing  |
-| 30 | `45.135.193.213` | A1 | **4** | 3 | E3 | 2026-12-06 | — | DE | Pfcloud UG |
-| 31 | `23.99.179.105` | A1 | **4** | 4 | E3 | 2026-11-19 | — | US | Microsoft Corporation |
-| 32 | `20.151.218.216` | A1 | **3** | 2 | E3 | 2026-11-27 | — | CA | Microsoft Corporation |
-| 33 | `213.189.8.152` | A1 | **2** | 2 | E3 | 2026-12-07 | — | DE | WorldStream B.V. |
-| 34 | `218.146.250.174` | A1 | **2** | 2 | E3 | 2026-12-05 | — | KR | Korea Telecom |
-| 35 | `221.152.81.125` | A1 | **2** | 2 | E3 | 2026-11-21 | — | KR | Korea Telecom |
-| 36 | `62.60.130.201` | A1 | **13** | 9 | E2 | 2026-12-07 | — | LT | CIPHER OPERATIONS DOO BE |
-| 37 | `45.153.34.156` | A1 | **26** | 15 | E2 | 2026-12-08 | — | NL | TechTies Inc. |
-| 38 | `195.178.110.104` | A1 | **2** | 2 | E2 | 2026-12-07 | — | NL | TECHOFF SRV LIMITED |
-| 39 | `207.175.85.46` | A1 | **11** | 8 | E2 | 2026-11-16 | — | BE | Google LLC |
-| 40 | `85.11.167.192` | A1 | **15** | 7 | E2 | 2026-11-26 | — | NL | TechTies Inc. |
+| 1 | `171.237.170.148` | A1 | **40** | 12 | E3 | 2026-12-05 | — | VN | Viettel Group |
+| 2 | `152.32.236.102` | A1 | **42** | 13 | E3 | 2026-12-06 | — | US | UCLOUD INFORMATION TECHN |
+| 3 | `93.123.109.247` | A1 | **29** | 18 | E3 | 2026-12-08 | — | NL | TECHOFF SRV LIMITED |
+| 4 | `195.178.110.247` | A1 | **2** | 2 | E3 | 2026-11-12 | — | NL | TECHOFF SRV LIMITED |
+| 5 | `20.217.29.214` | A1 | **21** | 13 | E3 | 2026-11-22 | — | IL | Microsoft Corporation |
+| 6 | `45.148.10.119` | A1 | **15** | 10 | E3 | 2026-11-30 | — | NL | TECHOFF SRV LIMITED |
+| 7 | `185.177.72.31` | A1 | **18** | 10 | E3 | 2026-12-08 | — | FR | FBW NETWORKS SAS |
+| 8 | `20.120.108.52` | A1 | **4** | 3 | E3 | 2026-11-15 | — | US | Microsoft Corporation |
+| 9 | `52.179.208.167` | A1 | **4** | 4 | E3 | 2026-11-15 | — | US | Microsoft Corporation |
+| 10 | `120.26.220.254` | A1 | **7** | 8 | E3 | 2026-12-05 | — | CN | Aliyun Computing Co., LT |
+| 11 | `185.177.72.100` | A1 | **9** | 8 | E3 | 2026-12-09 | — | FR | FBW NETWORKS SAS |
+| 12 | `68.69.177.112` | A1 | **2** | 1 | E3 | 2026-11-19 | 走査器 | US | OnlyScans LLC |
+| 13 | `169.40.142.133` | A1 | **9** | 6 | E3 | 2026-12-01 | — | FR | TerraTransit AG |
+| 14 | `185.226.197.68` | A1 | **3** | 4 | E3 | 2026-11-23 | — | NL | ICG-4-ZEN-AMS |
+| 15 | `172.212.162.153` | A1 | **10** | 8 | E3 | 2026-12-09 | — | US | Microsoft Limited |
+| 16 | `89.163.146.129` | A1 | **13** | 5 | E3 | 2026-12-03 | — | DE | WIIT AG |
+| 17 | `172.161.40.129` | A1 | **4** | 4 | E3 | 2026-11-09 | — | CH | Microsoft Limited |
+| 18 | `40.67.177.106` | A1 | **2** | 5 | E3 | 2026-12-08 | — | US | Microsoft Corporation |
+| 19 | `20.74.245.237` | A1 | **10** | 7 | E3 | 2026-12-09 | — | AE | Microsoft Corporation |
+| 20 | `20.217.192.216` | A1 | **10** | 7 | E3 | 2026-12-09 | — | IL | Microsoft Corporation |
+| 21 | `20.46.234.238` | A1 | **3** | 5 | E3 | 2026-12-03 | — | US | Microsoft Corporation |
+| 22 | `20.12.243.82` | A1 | **2** | 4 | E3 | 2026-12-01 | — | US | Microsoft Corporation |
+| 23 | `52.165.209.186` | A1 | **9** | 6 | E3 | 2026-12-09 | — | US | Microsoft Corporation |
+| 24 | `135.233.115.176` | A1 | **2** | 4 | E3 | 2026-11-28 | — | US | Microsoft Limited |
+| 25 | `23.132.164.250` | A1 | **15** | 5 | E3 | 2026-12-01 | — | DE | 10GIG.HOST |
+| 26 | `40.67.165.79` | A1 | **3** | 4 | E3 | 2026-12-05 | — | US | Microsoft Corporation |
+| 27 | `45.156.87.59` | A1 | **6** | 5 | E3 | 2026-12-08 | — | NL | TechTies Inc. |
+| 28 | `172.202.114.251` | A1 | **2** | 4 | E3 | 2026-11-28 | — | US | Microsoft Limited |
+| 29 | `20.46.243.67` | A1 | **2** | 3 | E3 | 2026-11-19 | — | US | Microsoft Corporation |
+| 30 | `91.92.34.35` | A1 | **8** | 4 | E3 | 2026-12-07 | — | DE | DEDIK SERVICES LIMITED |
+| 31 | `58.122.253.30` | A1 | **6** | 4 | E3 | 2026-12-05 | — | KR | SK Broadband Co Ltd |
+| 32 | `185.194.178.56` | A1 | **3** | 3 | E3 | 2026-11-25 | — | FR | Rackmarkt SL |
+| 33 | `112.167.230.128` | A1 | **2** | 3 | E3 | 2026-12-06 | — | KR | Korea Telecom |
+| 34 | `163.52.135.194` | A1 | **3** | 3 | E3 | 2026-12-07 | — | ID | CV Griya Cloud Server |
+| 35 | `45.156.87.206` | A1 | **4** | 2 | E3 | 2026-12-03 | — | NL | TechTies Inc. |
+| 36 | `86.38.247.245` | A1 | **4** | 2 | E3 | 2026-12-04 | — | SG | IPXO |
+| 37 | `185.252.232.159` | A1 | **2** | 2 | E3 | 2026-12-09 | — | FR | Contabo GmbH |
+| 38 | `129.121.99.2` | A1 | **49** | 20 | E2 | 2026-12-06 | — | US | Oso Grande IP Services,  |
+| 39 | `152.32.230.104` | A1 | **54** | 22 | E2 | 2026-12-08 | — | TW | UCloud (HK) Holdings Gro |
+| 40 | `43.228.157.59` | A1 | **20** | 9 | E2 | 2026-12-06 | — | DE | Cyber-Security-SG |
 
 #### シングルレポートの上位 20 件
 
@@ -98,38 +98,38 @@ CSV は `jp_30d_multi_report.csv` と `jp_30d_single_report.csv` です。
 
 | # | IP | 段 | 証拠 | 最新 | 国 | ISP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `195.178.110.137` | A1 | E3 | 2026-11-12 | NL | TECHOFF SRV LIMITED |
-| 2 | `109.105.209.19` | A1 | E3 | 2026-11-26 | US | ICG-ZEN-LAX-1 |
-| 3 | `45.156.128.148` | A1 | E3 | 2026-11-26 | NL | INAP-AMS-1 |
-| 4 | `20.83.36.28` | A1 | E3 | 2026-11-25 | US | Microsoft Corporation |
-| 5 | `61.238.17.172` | A1 | E3 | 2026-11-21 | HK | Hong Kong Broadband Netw |
-| 6 | `193.187.101.227` | A1 | E3 | 2026-11-22 | AL | SKY ELBASAN sh.p.k |
-| 7 | `72.153.124.8` | A1 | E3 | 2026-11-15 | US | Microsoft Corporation |
-| 8 | `76.90.46.41` | A1 | E3 | 2026-12-06 | US | Charter Communications I |
-| 9 | `102.211.147.143` | A1 | E3 | 2026-12-04 | KE | Unwired Communications |
-| 10 | `110.9.0.181` | A1 | E3 | 2026-11-19 | KR | SK Broadband Co Ltd |
-| 11 | `113.24.225.24` | A1 | E3 | 2026-12-06 | CN | CHINANET shangxi provinc |
-| 12 | `116.179.32.114` | A1 | E3 | 2026-11-27 | CN | China United Network Com |
-| 13 | `171.101.230.24` | A1 | E3 | 2026-12-05 | TH | TRUE BROADBAND |
-| 14 | `173.239.240.131` | A1 | E3 | 2026-11-24 | US | LogicWeb Inc. |
-| 15 | `173.239.240.139` | A1 | E3 | 2026-11-24 | US | LogicWeb Inc. |
-| 16 | `207.216.36.205` | A1 | E3 | 2026-11-18 | CA | TELUS-FIBRE-KLWNBC02 |
-| 17 | `218.102.234.151` | A1 | E3 | 2026-11-18 | HK | Hong Kong Telecommunicat |
-| 18 | `40.67.178.181` | A1 | E2 | 2026-12-02 | US | Microsoft Corporation |
-| 19 | `89.117.104.28` | A1 | E2 | 2026-11-17 | DE | SC Lithuanian Radio and  |
-| 20 | `192.253.209.99` | A1 | E2 | 2026-12-03 | US | VPN Consumer New Jersey, |
+| 1 | `20.118.219.222` | A1 | E3 | 2026-11-29 | US | Microsoft Corporation |
+| 2 | `20.98.163.31` | A1 | E3 | 2026-12-01 | US | Microsoft Corporation |
+| 3 | `20.80.75.208` | A1 | E3 | 2026-12-05 | US | Microsoft Corporation |
+| 4 | `194.33.44.39` | A1 | E3 | 2026-11-27 | NL | ExpressVPN |
+| 5 | `34.40.232.161` | A1 | E3 | 2026-11-22 | AU | Google LLC |
+| 6 | `35.231.113.102` | A1 | E3 | 2026-12-07 | US | Google LLC |
+| 7 | `81.199.26.98` | A1 | E3 | 2026-11-23 | DE | 21 Enterprises, LLC |
+| 8 | `85.203.15.47` | A1 | E3 | 2026-11-23 | DE | VPN Consumer Frankfurt,  |
+| 9 | `85.203.15.57` | A1 | E3 | 2026-11-23 | DE | VPN Consumer Frankfurt,  |
+| 10 | `113.24.225.149` | A1 | E3 | 2026-11-18 | CN | CHINANET shangxi provinc |
+| 11 | `122.97.137.2` | A1 | E3 | 2026-11-18 | CN | China Unicom Jiangsu pro |
+| 12 | `139.213.206.50` | A1 | E3 | 2026-11-17 | CN | China Unicom Jilin provi |
+| 13 | `153.117.13.236` | A1 | E3 | 2026-11-24 | PK | Cyber Internet Services  |
+| 14 | `153.117.33.214` | A1 | E3 | 2026-11-29 | PK | Cyber Internet Services  |
+| 15 | `4.150.188.32` | A1 | E2 | 2026-11-24 | US | Microsoft Corporation |
+| 16 | `20.221.75.42` | A1 | E2 | 2026-12-03 | US | Microsoft Corporation |
+| 17 | `20.221.58.150` | A1 | E2 | 2026-11-25 | US | Microsoft Corporation |
+| 18 | `172.212.203.91` | A1 | E2 | 2026-12-01 | US | Microsoft Limited |
+| 19 | `20.29.29.248` | A1 | E2 | 2026-12-01 | US | Microsoft Corporation |
+| 20 | `185.194.178.27` | A1 | E2 | 2026-11-15 | FR | Rackmarkt SL |
 
 ### しきい値ごとの件数
 
-**分母は 2941 件**（報告 1 件ずつの日時から正確に数えられた行だけ）。
+**分母は 2912 件**（報告 1 件ずつの日時から正確に数えられた行だけ）。
 
 | 条件 | IP 数 | 観測者で見た場合 |
 | --- | --- | --- |
-| **1 件以上** | **2941** | 1 人以上: 2941 |
-| **2 件以上** | **1676** | 2 人以上: 1700 |
-| **3 件以上** | **1247** | 3 人以上: 1153 |
-| **5 件以上** | **856** | 5 人以上: 661 |
-| **10 件以上** | **440** | 10 人以上: 191 |
+| **1 件以上** | **2912** | 1 人以上: 2912 |
+| **2 件以上** | **1713** | 2 人以上: 1767 |
+| **3 件以上** | **1288** | 3 人以上: 1236 |
+| **5 件以上** | **963** | 5 人以上: 744 |
+| **10 件以上** | **675** | 10 人以上: 367 |
 
 全件は `jp_attack_sources_30d_confirmed.csv` です。
 
@@ -140,9 +140,9 @@ CSV は `jp_30d_multi_report.csv` と `jp_30d_single_report.csv` です。
 
 | 区分 | 件数 | 何が言えるか |
 | --- | --- | --- |
-| **30日で確定**（`counted`） | **2941** | **「30日以内に攻撃報告が N 件」を正確に言える** |
+| **30日で確定**（`counted`） | **2912** | **「30日以内に攻撃報告が N 件」を正確に言える** |
 | 引き直し待ち（`latest_only`） | 0 | 「30日以内に日本から報告が 1 件以上」までは言える。**その報告が攻撃カテゴリだったかは分からない** |
-| 窓の外 | 644 | 90 日には攻撃報告があるが、30日以内に日本からの報告が無い |
+| 窓の外 | 639 | 90 日には攻撃報告があるが、30日以内に日本からの報告が無い |
 
 なぜ引き直しが要るのか: `jp_report_count_30d` は畳み方を直したあとに
 足した項目で、**生の報告配列を残していない**ため手元の写しからは計算できません。
@@ -153,7 +153,7 @@ CSV は `jp_30d_multi_report.csv` と `jp_30d_single_report.csv` です。
 
 ## 0b. 「日本からの報告がある」だけでは絞り込みになりません
 
-写しのある **9000 IP のうち 5035 件（56%）に日本からの報告があります**（90 日窓）。
+写しのある **9000 IP のうち 5289 件（59%）に日本からの報告があります**（90 日窓）。
 
 **これは窓のせいだけではありません。** 母集団そのものが絞られています。
 
@@ -197,28 +197,29 @@ AbuseIPDB の 23 カテゴリは「攻撃」から「属性」まで混ざって
 | --- | --- |
 | 写しのある IP（API 成功） | 9000 |
 | うち**段まで判定できた** | **9000** |
-| うち日本からの報告あり | 5035 |
-| うち攻撃段（A1〜A4）に当たった | 4078 |
-| （除外）高確度の研究スキャナ | −344 |
-| **主対象** | **3734** |
-| 攻撃ではない（偵察のみ・スパム・属性） | 957 |
+| うち日本からの報告あり | 5289 |
+| うち攻撃段（A1〜A4）に当たった | 4357 |
+| （除外）高確度の研究スキャナ | −639 |
+| **主対象** | **3718** |
+| 攻撃ではない（偵察のみ・スパム・属性） | 932 |
 
 ### 研究スキャナを主対象から外しました（削除はしていません）
 
-攻撃段に当たった 4078 件のうち **344 件（8%）がインターネット全域を計測している正規のプロジェクト**でした。
+攻撃段に当たった 4357 件のうち **639 件（15%）がインターネット全域を計測している正規のプロジェクト**でした。
 日本のセンサーがこれを「攻撃」として通報するのは自然ですが、攻撃元の一覧に混ぜると母集団が汚れます。
 
 | 名乗り | 件数 |
 | --- | --- |
-| Driftnet / internet-measurement.com | 118 |
-| Stretchoid | 90 |
-| Shadowserver Foundation | 71 |
-| Censys | 43 |
+| Stretchoid | 270 |
+| Censys | 116 |
+| Shadowserver Foundation | 109 |
+| Driftnet / internet-measurement.com | 89 |
+| Shodan | 19 |
+| BinaryEdge | 17 |
 | LeakIX | 8 |
-| Shodan | 6 |
-| CriminalIP | 3 |
-| BinaryEdge | 2 |
-| ipip.net | 2 |
+| CriminalIP | 6 |
+| ipip.net | 3 |
+| Alpha Strike Labs | 1 |
 | 大学等の研究スキャン | 1 |
 
 全件は `jp_attack_sources_excluded_scanners.csv` に残しています。
@@ -231,12 +232,12 @@ AbuseIPDB の 23 カテゴリは「攻撃」から「属性」まで混ざって
 
 | 最も重い段 | IP 数 |
 | --- | --- |
-| A1 侵入・脆弱性 | 2080 |
-| A2 認証突破 | 1984 |
-| A3 サービス妨害 | 13 |
+| A1 侵入・脆弱性 | 2520 |
+| A2 認証突破 | 1812 |
+| A3 サービス妨害 | 24 |
 | A4 詐欺・なりすまし | 1 |
-| A5 偵察のみ | 888 |
-| B スパム・ボット | 69 |
+| A5 偵察のみ | 899 |
+| B スパム・ボット | 33 |
 
 ## 3. 脆弱性だけに絞ると落ちていたもの
 
@@ -244,44 +245,44 @@ AbuseIPDB の 23 カテゴリは「攻撃」から「属性」まで混ざって
 採っていました。そのため **DDoS・フィッシング・詐称・詐欺・認証突破**で日本から報告されている
 IP が落ちていました。
 
-**今回の切り方で新たに入ったのは 1951 件**です。
+**今回の切り方で新たに入ったのは 1756 件**です。
 
 | IP | 段 | 日本の報告 | 観測者 | 最新 | カテゴリ | 国 | ISP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `121.224.78.164` | A2 | 147 | 40 | 2026-12-07 | Port Scan;Brute-Force;SSH | CN | CHINANET jiangsu provinc |
-| `41.173.43.34` | A2 | 211 | 37 | 2026-12-07 | Port Scan;Brute-Force;SSH | ZM | Liquid Telecommunication |
-| `123.59.7.18` | A2 | 119 | 36 | 2026-12-07 | Port Scan;Brute-Force;SSH | CN | CloudVsp.Inc |
-| `59.36.78.66` | A2 | 105 | 34 | 2026-12-07 | Port Scan;Brute-Force;SSH | CN | CHINANET Guangdong provi |
-| `120.48.175.69` | A2 | 116 | 33 | 2026-12-08 | Port Scan;Brute-Force;SSH | CN | Beijing Baidu Netcom Sci |
-| `118.145.239.129` | A2 | 109 | 33 | 2026-12-08 | Port Scan;Brute-Force;SSH | CN | Beijing Volcano Engine T |
-| `34.142.110.144` | A2 | 129 | 32 | 2026-12-07 | Port Scan;Brute-Force;SSH | GB | Google LLC |
-| `180.76.243.197` | A2 | 98 | 31 | 2026-12-07 | Port Scan;Brute-Force;SSH | CN | Beijing Baidu Netcom Sci |
-| `187.73.183.12` | A2 | 81 | 31 | 2026-12-08 | Port Scan;Brute-Force;SSH | BR | IZOC SERVICOS DE INTERNE |
-| `130.12.181.23` | A2 | 306 | 30 | 2026-12-07 | Open Proxy;Port Scan;Brute-For | SI | Netiface LLC |
-| `45.163.1.131` | A2 | 71 | 30 | 2026-12-07 | Email Spam;Port Scan;Brute-For | BR | DBUG TELECOM LTDA |
-| `129.121.98.14` | A2 | 65 | 30 | 2026-12-08 | Port Scan;Brute-Force;SSH | US | Oso Grande IP Services,  |
-| `118.145.107.219` | A2 | 121 | 29 | 2026-12-08 | Port Scan;Brute-Force;SSH | CN | Beijing Volcano Engine T |
-| `106.37.72.234` | A2 | 100 | 29 | 2026-12-07 | Port Scan;Brute-Force;SSH | CN | CHINANET BEIJING PROVINC |
-| `133.88.99.250` | A2 | 84 | 29 | 2026-12-08 | Port Scan;Brute-Force;SSH | JP | GMO Internet, Inc. |
-| `45.177.147.146` | A2 | 105 | 28 | 2026-12-08 | Port Scan;Brute-Force;SSH | AR | NETLATIN S.R.L. |
-| `36.137.249.148` | A2 | 91 | 28 | 2026-12-06 | Port Scan;Brute-Force;SSH | CN | China Mobile Communicati |
-| `156.227.238.219` | A2 | 87 | 28 | 2026-12-07 | Port Scan;Brute-Force;SSH | JP | Yisu Cloud Ltd |
-| `36.104.144.114` | A2 | 80 | 28 | 2026-12-03 | Port Scan;Brute-Force;SSH | CN | CHINANET Zhejiang provin |
-| `52.168.141.47` | A2 | 140 | 27 | 2026-12-05 | Port Scan;Brute-Force;SSH | US | Microsoft Corporation |
+| `67.205.191.133` | A1 | 2 | 2 | 2026-11-21 | Email Spam;Port Scan;Exploited | US | DigitalOcean, LLC |
+| `134.122.117.102` | A1 | 1 | 1 | 2026-11-16 | Email Spam;Exploited Host | US | DigitalOcean, LLC |
+| `186.248.197.77` | A2 | 196 | 44 | 2026-12-07 | Port Scan;Brute-Force;SSH | BR | AMERICAN TOWER DO BRASIL |
+| `193.47.62.152` | A2 | 385 | 37 | 2026-12-09 | Port Scan;Brute-Force;SSH | NL | BESTDC LIMITED |
+| `93.123.109.181` | A2 | 261 | 34 | 2026-12-09 | Port Scan;Brute-Force;SSH | NL | TECHOFF SRV LIMITED |
+| `43.129.56.70` | A2 | 96 | 34 | 2026-12-07 | Port Scan;Brute-Force;SSH | ID | Tencent Building, Kejizh |
+| `82.127.132.221` | A2 | 96 | 33 | 2026-12-08 | Port Scan;Brute-Force;SSH | FR | LNMSO655 Montsouris |
+| `101.227.203.162` | A2 | 132 | 32 | 2026-12-09 | Port Scan;Brute-Force;SSH | CN | CHINANET SHANGHAI PROVIN |
+| `103.86.198.162` | A2 | 112 | 32 | 2026-12-08 | Port Scan;Brute-Force;SSH | BD | Maisha BD NET |
+| `121.204.171.142` | A2 | 79 | 31 | 2026-11-30 | Port Scan;Brute-Force;SSH | CN | CHINANET Fujian province |
+| `108.174.146.228` | A2 | 75 | 31 | 2026-12-08 | Brute-Force;SSH | BR | HostGator.com LLC |
+| `122.199.225.53` | A2 | 78 | 30 | 2026-12-08 | Port Scan;Brute-Force;SSH | KR | KX NexG Co., LTD |
+| `59.36.75.227` | A2 | 103 | 29 | 2026-12-08 | Port Scan;Brute-Force;SSH | CN | CHINANET Guangdong provi |
+| `141.98.11.11` | A2 | 38 | 29 | 2026-12-06 | Port Scan;Brute-Force;SSH | LT | UAB Host Baltic |
+| `45.78.201.248` | A2 | 159 | 28 | 2026-11-30 | Port Scan;Brute-Force;SSH | SG | BYTEPLUS |
+| `223.27.25.5` | A2 | 90 | 28 | 2026-12-08 | Port Scan;Brute-Force;SSH | AU | Hostopia Australia Web P |
+| `109.160.32.167` | A2 | 382 | 27 | 2026-11-30 | Port Scan;Brute-Force;SSH | NL | Global Communication Net |
+| `77.239.124.35` | A2 | 250 | 27 | 2026-12-06 | Port Scan;Brute-Force;SSH | NL | ROCKET & MARINICA LTD |
+| `77.239.124.68` | A2 | 245 | 27 | 2026-12-08 | Port Scan;Brute-Force;SSH | NL | ROCKET & MARINICA LTD |
+| `77.239.124.80` | A2 | 237 | 27 | 2026-12-08 | Port Scan;Brute-Force;SSH | NL | ROCKET & MARINICA LTD |
 
 （上位 20 件。全件は `jp_attack_sources_missed_by_vuln_cut.csv`）
 
 ## 4. 日本の観測者の数 — **多いほど重要、ではありません**
 
-観測者数は **49 人で天井**になり、分布はそこへ滑らかに向かいます。
+観測者数は **53 人で天井**になり、分布はそこへ滑らかに向かいます。
 
 ```
-上位の値と件数: 49人:1  47人:1  46人:4  45人:3  44人:3  43人:1  42人:3  41人:4  40人:5  39人:3  38人:2  37人:9
+上位の値と件数: 53人:2  50人:2  49人:1  48人:8  47人:4  46人:10  45人:14  44人:20  43人:18  42人:22  41人:9  40人:6
 ```
 つまりこの数が測っているのは「どれだけ狙われたか」ではなく、
 **「日本にある AbuseIPDB のセンサーのうち何台が見たか」**です。
 
-**49 人ということは「日本のほぼ全センサーが見た」**で、それは
+**53 人ということは「日本のほぼ全センサーが見た」**で、それは
 **インターネット全域を騒がしく走査している先**を意味します。標的型の逆です。
 実際、観測者数の上位は証拠段階が全件 E0（具体的な攻撃証跡なし）でした。
 
@@ -293,20 +294,20 @@ E3/E2 が付いているものはコメントに攻撃の中身が書かれて�
 
 | 日本の観測者 | IP 数 |
 | --- | --- |
-| 1 人 | 1335 |
-| 2 人 | 678 |
-| 3 人 | 407 |
-| 4 人 | 258 |
-| 5+ 人 | 1056 |
+| 1 人 | 1311 |
+| 2 人 | 643 |
+| 3 人 | 350 |
+| 4 人 | 285 |
+| 5+ 人 | 1129 |
 
 ### 代わりに使える絞り込み — 証拠段階
 
 | 段階 | 意味 | IP 数 |
 | --- | --- | --- |
-| E3 | **CVE番号・SQLiペイロード・RCE要求・Webシェル等の具体的な攻撃証跡** | 62 |
-| E2 | 製品・脆弱性に固有の探索 | 57 |
-| E1 | 一般的な攻撃的探索 | 657 |
-| E0 | 根拠不足（カテゴリのみ、コメントなし） | 1007 |
+| E3 | **CVE番号・SQLiペイロード・RCE要求・Webシェル等の具体的な攻撃証跡** | 73 |
+| E2 | 製品・脆弱性に固有の探索 | 94 |
+| E1 | 一般的な攻撃的探索 | 652 |
+| E0 | 根拠不足（カテゴリのみ、コメントなし） | 1143 |
 
 **証拠段階は日本の脆弱性報告のコメントからだけ取っています。**
 DDoS や認証突破しかない IP では空欄になるので、E0 が多いことは
@@ -318,23 +319,22 @@ DDoS や認証突破しかない IP では空欄になるので、E0 が多い�
 
 | カテゴリ | IP 数 |
 | --- | --- |
-| Brute-Force | 2706 |
-| SSH | 1778 |
-| Port Scan | 1764 |
-| Web App Attack | 1070 |
-| Hacking | 1023 |
-| Bad Web Bot | 727 |
-| Email Spam | 498 |
-| DDoS Attack | 269 |
-| Web Spam | 184 |
-| SQL Injection | 132 |
-| IoT Targeted | 125 |
-| Exploited Host | 56 |
-| Open Proxy | 43 |
-| FTP Brute-Force | 41 |
-| Phishing | 3 |
-| Spoofing | 2 |
-| Fraud VoIP | 1 |
+| Brute-Force | 2678 |
+| Port Scan | 1892 |
+| SSH | 1630 |
+| Web App Attack | 1159 |
+| Hacking | 1140 |
+| Bad Web Bot | 738 |
+| Email Spam | 483 |
+| DDoS Attack | 350 |
+| Web Spam | 180 |
+| Exploited Host | 124 |
+| SQL Injection | 115 |
+| IoT Targeted | 108 |
+| Open Proxy | 41 |
+| FTP Brute-Force | 21 |
+| Fraud VoIP | 3 |
+| Phishing | 1 |
 
 ## 6. 人の確認に値する上位 40 件
 
@@ -343,130 +343,128 @@ DDoS や認証突破しかない IP では空欄になるので、E0 が多い�
 
 | # | IP | 段 | 日本の報告 | 観測者 | 証拠 | 最新 | 印 | 国 | ISP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `51.159.4.12` | A1 | 35 | 30 | E3 | 2026-12-04 | — | FR | Scaleway |
-| 2 | `45.138.12.178` | A1 | 42 | 25 | E3 | 2026-12-07 | — | PL | TC DATACENTER LIMITED MA |
-| 3 | `45.148.10.62` | A1 | 73 | 24 | E3 | 2026-12-07 | — | NL | TECHOFF SRV LIMITED |
-| 4 | `45.148.10.5` | A1 | 102 | 21 | E3 | 2026-11-20 | — | NL | TECHOFF SRV LIMITED |
-| 5 | `45.138.12.41` | A1 | 96 | 21 | E3 | 2026-12-07 | — | PL | TC DATACENTER LIMITED MA |
-| 6 | `41.223.139.111` | A1 | 34 | 20 | E3 | 2026-12-07 | — | NG | American University of N |
-| 7 | `195.178.110.102` | A1 | 62 | 19 | E3 | 2026-12-07 | — | NL | TECHOFF SRV LIMITED |
-| 8 | `185.177.72.64` | A1 | 41 | 18 | E3 | 2026-11-29 | — | FR | FBW NETWORKS SAS |
-| 9 | `179.43.171.130` | A1 | 39 | 18 | E3 | 2026-12-07 | — | CH | PRIVATE LAYER INC |
-| 10 | `107.155.48.46` | A1 | 28 | 18 | E3 | 2026-10-19 | — | US | UCLOUD |
-| 11 | `195.178.110.137` | A1 | 26 | 17 | E3 | 2026-11-12 | — | NL | TECHOFF SRV LIMITED |
-| 12 | `185.177.72.66` | A1 | 53 | 16 | E3 | 2026-12-06 | — | FR | FBW NETWORKS SAS |
-| 13 | `52.141.3.247` | A1 | 35 | 16 | E3 | 2026-10-18 | — | KR | Microsoft Corporation |
-| 14 | `34.77.241.117` | A1 | 28 | 12 | E3 | 2026-11-16 | — | BE | Google LLC |
-| 15 | `34.156.218.56` | A1 | 18 | 10 | E3 | 2026-12-01 | — | BE | Google LLC |
-| 16 | `169.40.142.134` | A1 | 16 | 10 | E3 | 2026-11-29 | — | FR | TerraTransit AG |
-| 17 | `34.53.218.24` | A1 | 15 | 10 | E3 | 2026-11-22 | — | BE | Google LLC |
-| 18 | `177.136.231.47` | A1 | 25 | 9 | E3 | 2026-11-22 | — | BR | EVEO S.A. |
-| 19 | `129.159.56.14` | A1 | 13 | 8 | E3 | 2026-11-07 | — | BR | Oracle Corporation |
-| 20 | `34.138.201.240` | A1 | 10 | 8 | E3 | 2026-12-05 | — | US | Google LLC |
-| 21 | `196.251.102.77` | A1 | 17 | 7 | E3 | 2026-12-07 | — | DE | Secure Internet Limited |
-| 22 | `20.168.20.70` | A1 | 11 | 7 | E3 | 2026-11-20 | — | US | Microsoft Corporation |
-| 23 | `57.154.17.127` | A1 | 8 | 7 | E3 | 2026-11-20 | — | US | Microsoft Limited |
-| 24 | `109.105.209.19` | A1 | 8 | 7 | E3 | 2026-11-26 | — | US | ICG-ZEN-LAX-1 |
-| 25 | `218.244.143.162` | A1 | 21 | 6 | E3 | 2026-12-04 | — | CN | Aliyun Computing Co., LT |
-| 26 | `46.151.182.93` | A1 | 15 | 6 | E3 | 2026-12-05 | — | DE | Ghosty Networks LLC |
-| 27 | `97.74.230.245` | A1 | 12 | 6 | E3 | 2026-12-06 | — | US | GoDaddy.com, LLC |
-| 28 | `45.156.128.148` | A1 | 9 | 6 | E3 | 2026-11-26 | 走査器 | NL | INAP-AMS-1 |
-| 29 | `172.212.145.132` | A1 | 7 | 6 | E3 | 2026-11-20 | — | US | Microsoft Limited |
-| 30 | `23.132.164.151` | A1 | 26 | 5 | E3 | 2026-12-07 | — | DE | 10GIG.HOST |
-| 31 | `58.214.235.90` | A1 | 7 | 5 | E3 | 2026-11-30 | — | CN | CHINANET BACKBONE |
-| 32 | `152.236.14.113` | A1 | 7 | 5 | E3 | 2026-10-27 | — | CA | Megaport (UK) Limited |
-| 33 | `213.202.253.4` | A1 | 7 | 5 | E3 | 2026-12-06 | — | DE | WIIT AG |
-| 34 | `163.52.135.193` | A1 | 9 | 4 | E3 | 2026-11-15 | — | ID | CV Griya Cloud Server |
-| 35 | `169.40.142.131` | A1 | 8 | 4 | E3 | 2026-11-29 | — | FR | TerraTransit AG |
-| 36 | `20.83.36.28` | A1 | 6 | 4 | E3 | 2026-11-25 | — | US | Microsoft Corporation |
-| 37 | `43.138.102.124` | A1 | 5 | 4 | E3 | 2026-11-26 | — | CN | Tencent Cloud Computing  |
-| 38 | `45.135.193.213` | A1 | 5 | 4 | E3 | 2026-12-06 | — | DE | Pfcloud UG |
-| 39 | `23.99.179.105` | A1 | 4 | 4 | E3 | 2026-11-19 | — | US | Microsoft Corporation |
-| 40 | `61.238.17.172` | A1 | 3 | 3 | E3 | 2026-11-21 | — | HK | Hong Kong Broadband Netw |
+| 1 | `119.15.169.38` | A1 | 188 | 29 | E3 | 2026-10-22 | — | VN | Netnam Corporation |
+| 2 | `171.237.170.148` | A1 | 99 | 28 | E3 | 2026-12-05 | — | VN | Viettel Group |
+| 3 | `152.32.236.102` | A1 | 111 | 26 | E3 | 2026-12-06 | — | US | UCLOUD INFORMATION TECHN |
+| 4 | `93.123.109.247` | A1 | 69 | 25 | E3 | 2026-12-08 | — | NL | TECHOFF SRV LIMITED |
+| 5 | `195.178.110.247` | A1 | 52 | 18 | E3 | 2026-11-12 | — | NL | TECHOFF SRV LIMITED |
+| 6 | `20.213.164.192` | A1 | 39 | 18 | E3 | 2026-10-18 | — | AU | Microsoft Corporation |
+| 7 | `20.217.29.214` | A1 | 31 | 17 | E3 | 2026-11-22 | — | IL | Microsoft Corporation |
+| 8 | `45.148.10.119` | A1 | 60 | 16 | E3 | 2026-11-30 | — | NL | TECHOFF SRV LIMITED |
+| 9 | `38.148.20.75` | A1 | 21 | 16 | E3 | 2026-10-28 | — | US | Sumofiber |
+| 10 | `20.207.202.183` | A1 | 33 | 14 | E3 | 2026-10-25 | — | IN | Microsoft Corporation |
+| 11 | `185.177.72.31` | A1 | 36 | 13 | E3 | 2026-12-08 | — | FR | FBW NETWORKS SAS |
+| 12 | `40.74.77.37` | A1 | 29 | 13 | E3 | 2026-10-14 | — | JP | Microsoft Corporation |
+| 13 | `20.120.108.52` | A1 | 24 | 13 | E3 | 2026-11-15 | — | US | Microsoft Corporation |
+| 14 | `52.179.208.167` | A1 | 23 | 13 | E3 | 2026-11-15 | — | US | Microsoft Corporation |
+| 15 | `120.26.220.254` | A1 | 22 | 11 | E3 | 2026-12-05 | — | CN | Aliyun Computing Co., LT |
+| 16 | `185.177.72.100` | A1 | 29 | 10 | E3 | 2026-12-09 | — | FR | FBW NETWORKS SAS |
+| 17 | `118.33.119.34` | A1 | 16 | 10 | E3 | 2026-11-02 | — | KR | Korea Telecom |
+| 18 | `68.69.177.112` | A1 | 19 | 9 | E3 | 2026-11-19 | 走査器 | US | OnlyScans LLC |
+| 19 | `118.145.104.105` | A1 | 15 | 9 | E3 | 2026-11-01 | — | CN | Beijing Volcano Engine T |
+| 20 | `130.12.180.170` | A1 | 17 | 8 | E3 | 2026-10-27 | — | NL | Netiface LLC |
+| 21 | `169.40.142.133` | A1 | 14 | 8 | E3 | 2026-12-01 | — | FR | TerraTransit AG |
+| 22 | `130.12.180.168` | A1 | 13 | 8 | E3 | 2026-10-26 | — | NL | Netiface LLC |
+| 23 | `185.226.197.68` | A1 | 11 | 8 | E3 | 2026-11-23 | — | NL | ICG-4-ZEN-AMS |
+| 24 | `172.212.162.153` | A1 | 10 | 8 | E3 | 2026-12-09 | — | US | Microsoft Limited |
+| 25 | `89.163.146.129` | A1 | 34 | 7 | E3 | 2026-12-03 | — | DE | WIIT AG |
+| 26 | `172.161.40.129` | A1 | 12 | 7 | E3 | 2026-11-09 | — | CH | Microsoft Limited |
+| 27 | `40.67.177.106` | A1 | 11 | 7 | E3 | 2026-12-08 | — | US | Microsoft Corporation |
+| 28 | `130.12.180.171` | A1 | 11 | 7 | E3 | 2026-10-26 | — | NL | Netiface LLC |
+| 29 | `20.74.245.237` | A1 | 10 | 7 | E3 | 2026-12-09 | — | AE | Microsoft Corporation |
+| 30 | `20.217.192.216` | A1 | 10 | 7 | E3 | 2026-12-09 | — | IL | Microsoft Corporation |
+| 31 | `20.46.234.238` | A1 | 9 | 7 | E3 | 2026-12-03 | — | US | Microsoft Corporation |
+| 32 | `20.12.243.82` | A1 | 8 | 7 | E3 | 2026-12-01 | — | US | Microsoft Corporation |
+| 33 | `52.165.209.186` | A1 | 9 | 6 | E3 | 2026-12-09 | — | US | Microsoft Corporation |
+| 34 | `45.156.128.103` | A1 | 8 | 6 | E3 | 2026-11-08 | 走査器 | NL | INAP-AMS-1 |
+| 35 | `135.233.115.176` | A1 | 8 | 6 | E3 | 2026-11-28 | — | US | Microsoft Limited |
+| 36 | `23.132.164.250` | A1 | 24 | 5 | E3 | 2026-12-01 | — | DE | 10GIG.HOST |
+| 37 | `20.118.219.222` | A1 | 9 | 5 | E3 | 2026-11-29 | — | US | Microsoft Corporation |
+| 38 | `130.12.180.176` | A1 | 8 | 5 | E3 | 2026-10-26 | — | NL | Netiface LLC |
+| 39 | `20.98.163.31` | A1 | 6 | 5 | E3 | 2026-12-01 | — | US | Microsoft Corporation |
+| 40 | `40.67.165.79` | A1 | 6 | 5 | E3 | 2026-12-05 | — | US | Microsoft Corporation |
 
 ## 7. 印（消さずに付けてあります）
 
 | 印 | 意味 | 件数 |
 | --- | --- | --- |
-| Tor 出口 | **誰でも通れる。**付いたアクター名はその出口を借りた誰かの話 | 78 |
+| Tor 出口 | **誰でも通れる。**付いたアクター名はその出口を借りた誰かの話 | 95 |
 | AbuseIPDB の除外一覧 | AbuseIPDB 側が除外している | 0 |
-| 研究スキャナと名乗る | 名乗りで判定。クラウドに居るだけでは判定しない | 59 |
+| 研究スキャナと名乗る | 名乗りで判定。クラウドに居るだけでは判定しない | 62 |
 | 同（高確度） | 主対象から外すべきもの | 0 |
-| 報告配列が上限で切れた | 確認数が下限値になっている | 3 |
-| 踏み台の報告あり | **送信元自体が侵害されている可能性。**持ち主も被害者かもしれない | 56 |
+| 報告配列が上限で切れた | 確認数が下限値になっている | 12 |
+| 踏み台の報告あり | **送信元自体が侵害されている可能性。**持ち主も被害者かもしれない | 124 |
 
 ## 8. 送信元の分布（攻撃と数えた分）
 
 | 国 | IP 数 |
 | --- | --- |
-| US | 805 |
-| CN | 430 |
-| KR | 204 |
-| SG | 182 |
-| NL | 178 |
-| HK | 137 |
-| DE | 134 |
-| BR | 124 |
-| BE | 122 |
-| IN | 106 |
-| RU | 94 |
-| FR | 75 |
-| PK | 71 |
-| UA | 67 |
-| MY | 61 |
+| US | 904 |
+| CN | 369 |
+| NL | 291 |
+| DE | 184 |
+| SG | 159 |
+| KR | 119 |
+| FR | 105 |
+| BR | 103 |
+| IN | 99 |
+| HK | 82 |
+| RU | 78 |
+| UA | 72 |
+| JP | 70 |
+| PK | 69 |
+| BE | 66 |
 
 **所在地は攻撃者の国籍や所属を意味しません。** クラウド、VPN、Tor、NAT、
 侵害されたホスト、IP の再割り当てをいずれも含みます。
 
 | ISP | IP 数 |
 | --- | --- |
-| UCLOUD INFORMATION TECHNOLOGY (HK) L | 155 |
-| Google LLC | 149 |
-| Korea Telecom | 138 |
-| DigitalOcean, LLC | 83 |
-| Tencent Building, Kejizhongyi Avenue | 82 |
-| Microsoft Corporation | 68 |
-| China Mobile Communications Corporat | 59 |
-| Tencent cloud computing (Beijing) Co | 59 |
-| Alibaba Cloud LLC | 58 |
-| Newfold Digital, Inc. | 43 |
-| Alibaba Cloud - US | 41 |
-| Beijing Volcano Engine Technology Co | 39 |
-| VPN Consumer Singapore, Republic of  | 39 |
-| ACEVILLE PTE.LTD. | 37 |
-| Cox Communications | 36 |
+| DigitalOcean, LLC | 179 |
+| Microsoft Corporation | 174 |
+| UCLOUD INFORMATION TECHNOLOGY (HK) L | 103 |
+| Cox Communications | 83 |
+| Google LLC | 83 |
+| Korea Telecom | 70 |
+| Linode | 60 |
+| Beijing Volcano Engine Technology Co | 50 |
+| Microsoft Limited | 49 |
+| Tencent Building, Kejizhongyi Avenue | 47 |
+| Contabo GmbH | 45 |
+| ROCKET & MARINICA LTD | 40 |
+| China Mobile Communications Corporat | 37 |
+| Cloudflare, Inc. | 33 |
+| DiGi Telecommunications Sdn Bhd | 32 |
 
 | 種別 | IP 数 |
 | --- | --- |
-| Data Center/Web Hosting/Transit | 1933 |
-| Fixed Line ISP | 1629 |
-| University/College/School | 114 |
-| Mobile ISP | 40 |
+| Data Center/Web Hosting/Transit | 1871 |
+| Fixed Line ISP | 1546 |
+| University/College/School | 251 |
+| Mobile ISP | 31 |
 | Commercial | 8 |
-| Government | 6 |
-| Content Delivery Network | 4 |
+| Content Delivery Network | 8 |
+| Government | 3 |
 
 ## 9. 脅威情報の索引との重なり
 
 | 項目 | 件数 |
 | --- | --- |
-| 索引に既出 | 4 |
-| 索引がアクター名を付けている | 3 |
+| 索引に既出 | 3 |
+| 索引がアクター名を付けている | 1 |
 
 | アクター | IP 数 |
 | --- | --- |
-| GT13 | 1 |
-| GTG-50014 | 1 |
-| Sandworm Team | 1 |
+| Flax Typhoon | 1 |
 
 ## 10. 偏りと制約
 
 ### 母集団の偏り
 
-- **Blacklist が上限で打ち切られています。** スナップショットは 2026-12-08T02:48:34Z 生成の 100000 件
+- **Blacklist が上限で打ち切られています。** スナップショットは 2026-12-09T02:48:40Z 生成の 100000 件
 - **この一覧はその日に引いた 9000 件ぶんで、累積ではありません。**
   **前日より件数が増えていないのは異常ではありません。**
-- 累計でどこまで進んだかは台帳にあります: **166825 IP を 56 日かけて確認**
+- 累計でどこまで進んだかは台帳にあります: **168471 IP を 57 日かけて確認**
 - **既定の選び方は `lastReportedAt` の新しい順**なので、
   **古い報告しか持たない IP は一度も見ていません**
 - したがって件数はすべて**この母集団での数**であり、世界全体の数ではありません
