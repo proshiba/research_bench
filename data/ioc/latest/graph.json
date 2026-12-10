@@ -317,11 +317,12 @@
     {
       "kind": "actor",
       "ratio": 0.019,
-      "shared": 23,
+      "shared": 24,
       "source": "actor:APT28",
-      "strength": 9,
+      "strength": 11,
       "target": "actor:APT43",
       "via": [
+        "family",
         "jarm",
         "registered",
         "subnet"
@@ -4406,8 +4407,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.006,
-      "shared": 2,
+      "ratio": 0.009,
+      "shared": 3,
       "source": "actor:APT38",
       "strength": 1,
       "target": "actor:APT43",
@@ -6338,8 +6339,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.05,
-      "shared": 1,
+      "ratio": 0.1,
+      "shared": 2,
       "source": "actor:APT43",
       "strength": 1,
       "target": "actor:FortiBleed",
@@ -6395,6 +6396,18 @@
       "via": [
         "jarm",
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.007,
+      "shared": 1,
+      "source": "actor:APT43",
+      "strength": 1,
+      "target": "actor:GreyVibe",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -6647,6 +6660,30 @@
       "target": "actor:Poisson",
       "via": [
         "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.077,
+      "shared": 1,
+      "source": "actor:APT43",
+      "strength": 1,
+      "target": "actor:REF3076",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.04,
+      "shared": 1,
+      "source": "actor:APT43",
+      "strength": 2,
+      "target": "actor:SMOKE#SCREEN",
+      "via": [
+        "family"
       ],
       "weak_only": true
     },
@@ -63159,7 +63196,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-09T00:03:23.870Z",
+  "generated_from": "2026-12-10T00:02:58.293Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -63223,7 +63260,7 @@
     },
     {
       "id": "actor:APT43",
-      "ioc_count": 1250,
+      "ioc_count": 1271,
       "kind": "actor",
       "name": "APT43"
     },

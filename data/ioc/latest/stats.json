@@ -200,7 +200,7 @@
           "Volt Typhoon",
           "Webworm"
         ],
-        "addresses": 1620992,
+        "addresses": 1623040,
         "asn": 20473,
         "cc": "US",
         "name": "The Constant Company, LLC"
@@ -270,7 +270,7 @@
           "Wizard Spider",
           "XaocMail ClickFix campaign"
         ],
-        "addresses": 1654272,
+        "addresses": 1654016,
         "asn": 9009,
         "cc": "RO",
         "name": "M247 Europe SRL"
@@ -330,7 +330,7 @@
           "Void Balaur",
           "Wizard Spider"
         ],
-        "addresses": 4664832,
+        "addresses": 4673536,
         "asn": 16276,
         "cc": "FR",
         "name": "OVH SAS"
@@ -427,13 +427,14 @@
           "UAT-11988",
           "Void Balaur"
         ],
-        "addresses": 218690816,
+        "addresses": 218704896,
         "asn": 16509,
         "cc": "US",
         "name": "Amazon.com, Inc."
       },
       {
         "actors": [
+          "APT43",
           "AnonyMousTeam",
           "Carbo506",
           "City-Forum",
@@ -464,7 +465,7 @@
           "UNC5174",
           "Winnti Group"
         ],
-        "addresses": 1552896,
+        "addresses": 1556224,
         "asn": 13335,
         "cc": "US",
         "name": "Cloudflare, Inc."
@@ -482,7 +483,7 @@
           "UAT-6275",
           "UAT-8302"
         ],
-        "addresses": 102912,
+        "addresses": 103424,
         "asn": 154177,
         "cc": "HK",
         "name": "LIGHT NODE LIMITED"
@@ -500,7 +501,7 @@
           "Storm-0940",
           "The Gentlemen"
         ],
-        "addresses": 1147648,
+        "addresses": 1154048,
         "asn": 212238,
         "cc": "GB",
         "name": "Datacamp Limited"
@@ -550,7 +551,7 @@
           "Qilin",
           "TAG-83"
         ],
-        "addresses": 496384,
+        "addresses": 497408,
         "asn": 29802,
         "cc": "US",
         "name": "HIVELOCITY, Inc."
@@ -582,7 +583,7 @@
           "blackfile",
           "helix"
         ],
-        "addresses": 38912,
+        "addresses": 38656,
         "asn": 51852,
         "cc": "PA",
         "name": "Private Layer INC"
@@ -621,7 +622,7 @@
     ],
     "multi_actor": 246,
     "multi_actor_small": 8,
-    "small": 337,
+    "small": 338,
     "top": [
       {
         "actors": [
@@ -746,7 +747,7 @@
         "shared_hosting": false
       }
     ],
-    "total": 1638
+    "total": 1639
   },
   "coverage": {
     "abuseipdb": {
@@ -760,16 +761,16 @@
           "target": 791
         },
         "5": {
-          "done": 6107,
-          "target": 6107
+          "done": 6113,
+          "target": 6113
         }
       },
-      "done": 8024,
+      "done": 8030,
       "ratio": 1,
-      "target": 8023
+      "target": 8029
     },
-    "newest_fetch": "2026-12-09",
-    "oldest_fetch": "2026-12-09",
+    "newest_fetch": "2026-12-10",
+    "oldest_fetch": "2026-12-10",
     "virustotal": {
       "by_stage": {
         "1": {
@@ -781,53 +782,53 @@
           "target": 791
         },
         "3": {
-          "done": 6918,
-          "target": 6918
+          "done": 6937,
+          "target": 6937
         },
         "4": {
-          "done": 7556,
-          "target": 7556
+          "done": 7559,
+          "target": 7559
         },
         "5": {
-          "done": 8635,
-          "target": 8635
+          "done": 8645,
+          "target": 8645
         },
         "6": {
-          "done": 2140,
-          "target": 2140
+          "done": 2149,
+          "target": 2149
         }
       },
-      "done": 33737,
-      "known": 29382,
+      "done": 33778,
+      "known": 29411,
       "ratio": 1,
-      "target": 33736,
-      "unknown": 4355
+      "target": 33777,
+      "unknown": 4367
     }
   },
   "entities": {
     "actor": 391,
     "campaign": 17,
     "case": 518,
-    "malware": 650
+    "malware": 651
   },
   "from": {
-    "collected_at": "2026-12-09T00:03:23.870Z",
+    "collected_at": "2026-12-10T00:02:58.293Z",
     "week": "2026-W50"
   },
   "iocs": {
     "by_type": {
-      "ioc.domain": 11005,
+      "ioc.domain": 11010,
       "ioc.email": 268,
       "ioc.endpoint": 317,
-      "ioc.ipv4": 7956,
+      "ioc.ipv4": 7962,
       "ioc.ipv6": 76,
-      "ioc.md5": 3096,
+      "ioc.md5": 3099,
       "ioc.sha1": 1703,
-      "ioc.sha256": 5962,
+      "ioc.sha256": 5981,
       "ioc.sha512": 16,
-      "ioc.url": 3977
+      "ioc.url": 3985
     },
-    "dated": 18746,
+    "dated": 18787,
     "excluded": {
       "bogon": 3,
       "malformed": 30,
@@ -835,8 +836,8 @@
       "popular": 173,
       "sample_reported": 1
     },
-    "total": 34376,
-    "usable": 34164
+    "total": 34417,
+    "usable": 34205
   },
   "options": {
     "asn_max_addresses": 4096,
@@ -860,11 +861,11 @@
       "by_via": {
         "asn": 6,
         "certificate": 11,
-        "family": 205,
+        "family": 207,
         "filename": 56,
         "imphash": 37,
         "ioc": 75,
-        "jarm": 1279,
+        "jarm": 1281,
         "registered": 1470,
         "registrable": 66,
         "resolution": 2,
@@ -873,7 +874,7 @@
         "vhash": 36
       },
       "identical_sets": 5,
-      "pairs": 2639,
+      "pairs": 2642,
       "top": [
         {
           "a": "APT29 sub-cluster",
@@ -1424,7 +1425,7 @@
           ]
         }
       ],
-      "weak_only": 2513
+      "weak_only": 2516
     },
     "campaign": {
       "by_via": {
@@ -2501,7 +2502,7 @@
         ],
         "asns": [
           {
-            "addresses": 102912,
+            "addresses": 103424,
             "asn": 154177,
             "name": "LIGHT NODE LIMITED"
           }
@@ -2664,7 +2665,7 @@
         ],
         "asns": [
           {
-            "addresses": 117760,
+            "addresses": 117504,
             "asn": 49981,
             "name": "WorldStream B.V."
           }
@@ -2700,7 +2701,7 @@
         ],
         "asns": [
           {
-            "addresses": 35072,
+            "addresses": 35328,
             "asn": 16125,
             "name": "UAB \"Cherry Servers\""
           }
@@ -2934,12 +2935,12 @@
           "span_days": 6154
         },
         {
-          "dated": 420,
+          "dated": 428,
           "first": "2010-05-08",
-          "iocs": 1213,
-          "last": "2026-08-24",
+          "iocs": 1234,
+          "last": "2026-12-08",
           "name": "APT43",
-          "span_days": 5952
+          "span_days": 6058
         },
         {
           "dated": 432,
@@ -3146,13 +3147,13 @@
       ],
       "with_dates": 11
     },
-    "dated": 10505,
+    "dated": 10523,
     "index_lag": {
       "ahead": 559,
       "median_days": 50,
       "p25_days": 1,
-      "p75_days": 159,
-      "pairs": 6041
+      "p75_days": 158,
+      "pairs": 6059
     }
   },
   "tool": "tools/ioc/stats.mjs",
@@ -3232,7 +3233,7 @@
         }
       ]
     },
-    "clean": 3824,
+    "clean": 3826,
     "disagreement": {
       "samples": [
         {
@@ -3373,7 +3374,7 @@
       ],
       "total": 852
     },
-    "malicious": 25031,
-    "unknown": 4355
+    "malicious": 25058,
+    "unknown": 4367
   }
 }
