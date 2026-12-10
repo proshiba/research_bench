@@ -7,18 +7,18 @@
   ],
   "blacklist_snapshot": {
     "entries": 100000,
-    "fetched_at": "2026-12-09T02:48:40Z",
-    "generated_at": "2026-12-09T02:48:40Z"
+    "fetched_at": "2026-12-10T02:48:54Z",
+    "generated_at": "2026-12-10T02:48:54Z"
   },
   "by_worst_tier": {
-    "A1 侵入・脆弱性": 2520,
-    "A2 認証突破": 1812,
-    "A3 サービス妨害": 24,
-    "A4 詐欺・なりすまし": 1,
-    "A5 偵察のみ": 899,
-    "B スパム・ボット": 33
+    "A1 侵入・脆弱性": 2762,
+    "A2 認証突破": 2010,
+    "A3 サービス妨害": 17,
+    "A4 詐欺・なりすまし": 2,
+    "A5 偵察のみ": 872,
+    "B スパム・ボット": 46
   },
-  "collected_through_utc": "2026-12-09T02:52:03Z",
+  "collected_through_utc": "2026-12-10T02:53:08Z",
   "coverage": {
     "api_failed": 0,
     "api_ok": 9000,
@@ -28,8 +28,8 @@
     "checks_in_cache": 9000,
     "jp_categories_measured": 9000,
     "jp_categories_unmeasured": 0,
-    "ledger_days": 57,
-    "ledger_distinct_ips": 168471,
+    "ledger_days": 58,
+    "ledger_distinct_ips": 170141,
     "unmeasured_with_jp_report": 0
   },
   "dataset": "JP_ATTACK_SOURCES",
@@ -39,244 +39,252 @@
     "tier_only": 0
   },
   "evidence_levels": {
-    "E0": 1143,
-    "E1": 652,
-    "E2": 94,
-    "E3": 73
+    "E0": 1346,
+    "E1": 697,
+    "E2": 80,
+    "E3": 99
   },
   "excluded_scanner_names": {
     "Alpha Strike Labs": 1,
-    "BinaryEdge": 17,
-    "Censys": 116,
-    "CriminalIP": 6,
-    "Driftnet / internet-measurement.com": 89,
-    "LeakIX": 8,
-    "Shadowserver Foundation": 109,
-    "Shodan": 19,
-    "Stretchoid": 270,
-    "ipip.net": 3,
+    "BinaryEdge": 8,
+    "Censys": 175,
+    "CriminalIP": 5,
+    "Driftnet / internet-measurement.com": 84,
+    "LeakIX": 17,
+    "Shadowserver Foundation": 162,
+    "Shodan": 22,
+    "Stretchoid": 151,
+    "ipip.net": 1,
     "大学等の研究スキャン": 1
   },
   "generated_from": "写しのみ。API は呼んでいない",
   "jp_categories": {
-    "Bad Web Bot": 738,
-    "Brute-Force": 2678,
-    "DDoS Attack": 350,
-    "Email Spam": 483,
-    "Exploited Host": 124,
-    "FTP Brute-Force": 21,
-    "Fraud VoIP": 3,
-    "Hacking": 1140,
-    "IoT Targeted": 108,
-    "Open Proxy": 41,
-    "Phishing": 1,
-    "Port Scan": 1892,
-    "SQL Injection": 115,
-    "SSH": 1630,
-    "Web App Attack": 1159,
-    "Web Spam": 180
+    "Bad Web Bot": 768,
+    "Brute-Force": 3176,
+    "DDoS Attack": 562,
+    "Email Spam": 688,
+    "Exploited Host": 190,
+    "FTP Brute-Force": 19,
+    "Fraud VoIP": 2,
+    "Hacking": 1420,
+    "IoT Targeted": 102,
+    "Open Proxy": 43,
+    "Phishing": 2,
+    "Port Scan": 2287,
+    "SQL Injection": 184,
+    "SSH": 2257,
+    "Web App Attack": 1200,
+    "Web Spam": 277
   },
   "jp_reporter_ceiling": {
-    "ips_at_90pct_of_max": 17,
-    "max_jp_reporters": 53,
+    "ips_at_90pct_of_max": 22,
+    "max_jp_reporters": 56,
     "note": "観測者数は日本のセンサー台数で上限が決まる。狙われ度ではない",
     "top_values": [
-      "53人:2",
-      "50人:2",
-      "49人:1",
-      "48人:8",
-      "47人:4",
-      "46人:10",
-      "45人:14",
-      "44人:20",
-      "43人:18",
-      "42人:22",
-      "41人:9",
-      "40人:6"
+      "56人:1",
+      "55人:1",
+      "54人:3",
+      "52人:3",
+      "51人:4",
+      "50人:10",
+      "49人:13",
+      "48人:15",
+      "47人:26",
+      "46人:26",
+      "45人:47",
+      "44人:27"
     ]
   },
   "jp_reporter_distribution": {
-    "1": 1311,
-    "2": 643,
-    "3": 350,
-    "4": 285,
-    "5+": 1129
+    "1": 1117,
+    "2": 626,
+    "3": 362,
+    "4": 298,
+    "5+": 1761
   },
   "marks": {
-    "exploited_host": 124,
-    "reports_truncated": 12,
-    "research_scanner": 62,
+    "exploited_host": 190,
+    "reports_truncated": 134,
+    "research_scanner": 126,
     "research_scanner_high": 0,
-    "tor": 95,
+    "tor": 72,
     "whitelisted": 0
   },
   "population": {
-    "attack_tier_matched": 4357,
-    "excluded_research_scanners": 639,
-    "jp_attack_sources": 3718,
-    "jp_reported_not_attack": 932,
-    "missed_by_global_jp_vuln": 1756,
+    "attack_tier_matched": 4791,
+    "excluded_research_scanners": 627,
+    "jp_attack_sources": 4164,
+    "jp_reported_not_attack": 918,
+    "missed_by_global_jp_vuln": 1942,
     "tier_judgeable": 9000,
-    "with_jp_report": 5289,
-    "with_jp_report_all_copies": 5289,
-    "with_jp_report_ratio": 0.5877
+    "with_jp_report": 5709,
+    "with_jp_report_all_copies": 5709,
+    "with_jp_report_ratio": 0.6343
   },
   "primary_window": {
-    "confirmed": 2912,
+    "confirmed": 3399,
     "days": 30,
-    "no_jp_report_in_window": 639,
+    "no_jp_report_in_window": 583,
     "note": "pending_refetch は 30 日以内に日本からの報告があるが、その報告が攻撃カテゴリだったかは引き直さないと分からない",
     "pending_refetch": 0,
-    "reported_but_not_attack_in_window": 167,
-    "since_utc": "2026-11-09T02:52:03Z"
+    "reported_but_not_attack_in_window": 182,
+    "since_utc": "2026-11-10T02:53:08Z"
   },
   "report_class_30d": {
-    "multi": 1713,
+    "multi": 2313,
     "multi_by_evidence": {
-      "E0": 561,
-      "E1": 299,
-      "E2": 42,
-      "E3": 37,
-      "—": 774
+      "E0": 772,
+      "E1": 353,
+      "E2": 37,
+      "E3": 63,
+      "—": 1088
     },
     "multi_by_tier": {
-      "A1 侵入・脆弱性": 939,
-      "A2 認証突破": 773,
-      "A3 サービス妨害": 1
+      "A1 侵入・脆弱性": 1225,
+      "A2 認証突破": 1087,
+      "A4 詐欺・なりすまし": 1
     },
-    "multi_single_reporter_only": 187,
+    "multi_single_reporter_only": 189,
     "multi_top_countries": [
       [
         "US",
-        382
+        398
       ],
       [
         "CN",
-        233
+        326
       ],
       [
         "NL",
-        137
+        191
       ],
       [
         "KR",
-        73
-      ],
-      [
-        "DE",
-        70
-      ],
-      [
-        "FR",
-        70
+        123
       ],
       [
         "IN",
-        56
+        113
       ],
       [
-        "BE",
-        54
+        "DE",
+        92
+      ],
+      [
+        "FR",
+        88
       ],
       [
         "BR",
-        50
+        86
+      ],
+      [
+        "BE",
+        59
       ],
       [
         "HK",
-        50
+        59
       ],
       [
         "SG",
-        45
+        58
       ],
       [
-        "ID",
-        41
+        "VN",
+        58
       ]
     ],
     "multi_top_isp": [
       [
+        "Korea Telecom",
+        82
+      ],
+      [
         "DigitalOcean, LLC",
-        83
+        76
       ],
       [
         "Microsoft Corporation",
-        81
-      ],
-      [
-        "Cox Communications",
-        61
+        76
       ],
       [
         "Google LLC",
-        56
+        64
       ],
       [
-        "Contabo GmbH",
-        41
-      ],
-      [
-        "Beijing Volcano Engine Technology Co., Ltd.",
-        40
-      ],
-      [
-        "Korea Telecom",
-        40
+        "Cox Communications",
+        47
       ],
       [
         "ROCKET & MARINICA LTD",
+        40
+      ],
+      [
+        "Beijing Volcano Engine Technology Co., Ltd.",
+        39
+      ],
+      [
+        "China Mobile Communications Corporation",
+        39
+      ],
+      [
+        "TECHOFF SRV LIMITED",
         36
       ],
       [
         "Microsoft Limited",
-        27
+        34
       ],
       [
-        "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-        26
+        "TELEFÔNICA BRASIL S.A",
+        33
       ],
       [
-        "Beijing Baidu Netcom Science and Technology Co., Ltd.",
-        25
-      ],
-      [
-        "China Mobile Communications Corporation",
-        23
+        "Contabo GmbH",
+        31
       ]
     ],
-    "multi_with_2plus_reporters": 1526,
-    "none_in_window": 167,
-    "single": 1199,
+    "multi_with_2plus_reporters": 2124,
+    "none_in_window": 182,
+    "single": 1086,
     "single_by_tier": {
-      "A1 侵入・脆弱性": 644,
-      "A2 認証突破": 551,
-      "A3 サービス妨害": 4
+      "A1 侵入・脆弱性": 607,
+      "A2 認証突破": 478,
+      "A3 サービス妨害": 1
     },
     "undecidable": 0
   },
   "threat_index": {
-    "already_present": 3,
+    "already_present": 6,
     "top_actors": [
       [
-        "Flax Typhoon",
+        "Anonymous",
+        1
+      ],
+      [
+        "GT13",
+        1
+      ],
+      [
+        "masterblack",
         1
       ]
     ],
-    "with_actor": 1
+    "with_actor": 3
   },
   "thresholds_30d": {
-    "attack_reports_ge_1": 2912,
-    "attack_reports_ge_10": 675,
-    "attack_reports_ge_2": 1713,
-    "attack_reports_ge_3": 1288,
-    "attack_reports_ge_5": 963,
-    "denominator": 2912,
-    "reporters_ge_1": 2912,
-    "reporters_ge_10": 367,
-    "reporters_ge_2": 1767,
-    "reporters_ge_3": 1236,
-    "reporters_ge_5": 744
+    "attack_reports_ge_1": 3399,
+    "attack_reports_ge_10": 1151,
+    "attack_reports_ge_2": 2313,
+    "attack_reports_ge_3": 1897,
+    "attack_reports_ge_5": 1546,
+    "denominator": 3399,
+    "reporters_ge_1": 3399,
+    "reporters_ge_10": 652,
+    "reporters_ge_2": 2394,
+    "reporters_ge_3": 1859,
+    "reporters_ge_5": 1263
   },
   "tier_definition": {
     "A1": {
@@ -348,155 +356,155 @@
   "top_countries": [
     [
       "US",
-      904
+      832
     ],
     [
       "CN",
-      369
+      450
     ],
     [
       "NL",
-      291
+      381
     ],
     [
       "DE",
-      184
-    ],
-    [
-      "SG",
-      159
-    ],
-    [
-      "KR",
-      119
+      206
     ],
     [
       "FR",
-      105
-    ],
-    [
-      "BR",
-      103
+      174
     ],
     [
       "IN",
-      99
+      158
+    ],
+    [
+      "KR",
+      157
+    ],
+    [
+      "SG",
+      134
+    ],
+    [
+      "BR",
+      129
     ],
     [
       "HK",
-      82
+      90
     ],
     [
       "RU",
-      78
+      82
     ],
     [
-      "UA",
-      72
+      "CA",
+      76
     ],
     [
-      "JP",
-      70
-    ],
-    [
-      "PK",
-      69
+      "VN",
+      71
     ],
     [
       "BE",
-      66
+      64
+    ],
+    [
+      "ID",
+      61
     ]
   ],
   "top_isp": [
     [
       "DigitalOcean, LLC",
-      179
+      161
     ],
     [
       "Microsoft Corporation",
-      174
-    ],
-    [
-      "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-      103
-    ],
-    [
-      "Cox Communications",
-      83
-    ],
-    [
-      "Google LLC",
-      83
+      133
     ],
     [
       "Korea Telecom",
-      70
+      95
     ],
     [
-      "Linode",
-      60
+      "Modat B.V.",
+      84
     ],
     [
-      "Beijing Volcano Engine Technology Co., Ltd.",
-      50
+      "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+      76
     ],
     [
-      "Microsoft Limited",
-      49
-    ],
-    [
-      "Tencent Building, Kejizhongyi Avenue",
-      47
+      "Google LLC",
+      73
     ],
     [
       "Contabo GmbH",
-      45
-    ],
-    [
-      "ROCKET & MARINICA LTD",
-      40
+      68
     ],
     [
       "China Mobile Communications Corporation",
-      37
+      61
     ],
     [
-      "Cloudflare, Inc.",
-      33
+      "Cox Communications",
+      60
     ],
     [
-      "DiGi Telecommunications Sdn Bhd",
-      32
+      "Microsoft Limited",
+      56
+    ],
+    [
+      "TECHOFF SRV LIMITED",
+      55
+    ],
+    [
+      "Linode",
+      50
+    ],
+    [
+      "ROCKET & MARINICA LTD",
+      45
+    ],
+    [
+      "Beijing Volcano Engine Technology Co., Ltd.",
+      44
+    ],
+    [
+      "Tencent Building, Kejizhongyi Avenue",
+      44
     ]
   ],
   "top_usage_type": [
     [
       "Data Center/Web Hosting/Transit",
-      1871
+      2241
     ],
     [
       "Fixed Line ISP",
-      1546
+      1629
     ],
     [
       "University/College/School",
-      251
+      216
     ],
     [
       "Mobile ISP",
-      31
+      38
     ],
     [
       "Commercial",
-      8
+      17
     ],
     [
       "Content Delivery Network",
-      8
+      15
     ],
     [
       "Government",
-      3
+      8
     ]
   ],
   "unknown_categories": []
