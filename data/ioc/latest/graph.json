@@ -39961,6 +39961,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "malware:AnimateClipper",
+      "strength": 2,
+      "target": "malware:Farfli RAT",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.091,
       "shared": 1,
       "source": "malware:AnimateClipper",
@@ -41220,6 +41232,18 @@
       "target": "malware:TELEPUZ",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.071,
+      "shared": 1,
+      "source": "malware:AskLink",
+      "strength": 1,
+      "target": "malware:Farfli RAT",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -45724,7 +45748,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 1,
+      "ratio": 0.667,
       "shared": 2,
       "source": "malware:Chisel",
       "strength": 9,
@@ -51361,6 +51385,68 @@
       "target": "malware:RatHat",
       "via": [
         "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.667,
+      "shared": 2,
+      "source": "malware:Farfli RAT",
+      "strength": 3,
+      "target": "malware:PNG/registry cache loader",
+      "via": [
+        "jarm",
+        "registrable"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 1,
+      "shared": 1,
+      "source": "malware:Farfli RAT",
+      "strength": 2,
+      "target": "malware:SalatStealer",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "malware:Farfli RAT",
+      "strength": 1,
+      "target": "malware:TZRat",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.158,
+      "shared": 3,
+      "source": "malware:Farfli RAT",
+      "strength": 11,
+      "target": "malware:ValleyRAT",
+      "via": [
+        "imphash",
+        "jarm",
+        "vhash"
+      ]
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "malware:Farfli RAT",
+      "strength": 1,
+      "target": "malware:gh0strat",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -63196,7 +63282,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-10T00:02:58.293Z",
+  "generated_from": "2026-12-11T00:02:57.957Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -66104,7 +66190,7 @@
     },
     {
       "id": "malware:Chisel",
-      "ioc_count": 2,
+      "ioc_count": 3,
       "kind": "malware",
       "name": "Chisel"
     },
@@ -66419,6 +66505,12 @@
       "ioc_count": 7,
       "kind": "malware",
       "name": "FallSpy"
+    },
+    {
+      "id": "malware:Farfli RAT",
+      "ioc_count": 19,
+      "kind": "malware",
+      "name": "Farfli RAT"
     },
     {
       "id": "malware:FastViewer Android Malware",
