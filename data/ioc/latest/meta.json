@@ -1,40 +1,40 @@
 {
-  "collected_at": "2026-12-10T00:02:58.293Z",
+  "collected_at": "2026-12-11T00:02:57.957Z",
   "counts": {
     "by_entity_kind": {
-      "actor": 391,
-      "article": 572,
+      "actor": 392,
+      "article": 579,
       "campaign": 17,
       "case": 518,
       "cve": 49,
-      "malware": 651
+      "malware": 655
     },
     "by_source": {
       "ai-security-analysis": 1080,
-      "tech-memo-daily-news": 18787,
+      "tech-memo-daily-news": 19394,
       "threatactor-intel-analysis": 14655,
       "vuln-intel-agent": 466
     },
     "by_type": {
-      "ioc.domain": 11010,
+      "ioc.domain": 11018,
       "ioc.email": 268,
       "ioc.endpoint": 317,
-      "ioc.ipv4": 7962,
+      "ioc.ipv4": 7969,
       "ioc.ipv6": 76,
       "ioc.md5": 3099,
       "ioc.sha1": 1703,
-      "ioc.sha256": 5981,
+      "ioc.sha256": 6034,
       "ioc.sha512": 16,
-      "ioc.url": 3985
+      "ioc.url": 4524
     },
-    "entities": 2198,
+    "entities": 2210,
     "excluded": {
       "bogon": 3,
       "malformed": 30,
       "noise": 6
     },
-    "iocs": 34417,
-    "links": 59269
+    "iocs": 35024,
+    "links": 59959
   },
   "public_suffix_list": "2026-12-08_20-45-04_UTC",
   "schema": 1,
@@ -53,12 +53,12 @@
     {
       "app_id": "tech-memo-daily-news",
       "broken_rels": null,
-      "entities": 31439,
+      "entities": 32076,
       "error": null,
-      "generated_at": "2026-12-09T23:37:29Z",
-      "meta_sha256": "2dc9be8ec6b810814a1bcfc26709211c8b31ef7a12df7b88c216633582cd0a9b",
+      "generated_at": "2026-12-10T23:36:28Z",
+      "meta_sha256": "6c90baef3095a318e07d8ef7689da78aeb2fba7ab5f759d3ee7aa34265e49b42",
       "name": "デイリーニュース",
-      "search_sha256": "1a64c82fb7ba390110d28ee489142eb8e791a3d93aa39c0450b3a771362aed50",
+      "search_sha256": "123773a917b2257649b10ab52d3d225571247fe12bf56c6d70053106a96e2cd9",
       "search_url": "https://proshiba.github.io/tech-memo/daily-news/ui/api/v1/search.json"
     },
     {
@@ -77,10 +77,10 @@
       "broken_rels": null,
       "entities": 94899,
       "error": null,
-      "generated_at": "2026-12-09T21:43:30+00:00",
-      "meta_sha256": "e7b6560b0fd60b54a63a25f37e059905186f9561fa8434d66c1a531478947b7d",
+      "generated_at": "2026-12-10T21:43:36+00:00",
+      "meta_sha256": "59eaf7956be7896ead925e359bbaabc2e658020f7f1b49300d3987655c098e56",
       "name": "脆弱性インテル",
-      "search_sha256": "dcdc07d0e44bd304412d86bfd5c7440cec877c243d63149b4d2f62c2fd183aeb",
+      "search_sha256": "87e3a6d5d9b659344af1065393f836421d6268d2074816d56ec19d4c183c7e43",
       "search_url": "https://proshiba.github.io/vuln-intel-agent/api/v1/search.json"
     }
   ],
