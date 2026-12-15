@@ -1,0 +1,748 @@
+{
+  "compared_with": ".ioc-prev",
+  "coverage": {
+    "abuseipdb": {
+      "added": 7,
+      "by_stage": {
+        "1": {
+          "added": 7,
+          "done": 1135,
+          "target": 1135
+        },
+        "2": {
+          "added": 0,
+          "done": 791,
+          "target": 791
+        },
+        "5": {
+          "added": 0,
+          "done": 6127,
+          "target": 6127
+        }
+      },
+      "done": 8054,
+      "ratio": 1,
+      "target": 8053
+    },
+    "virustotal": {
+      "added": 138,
+      "by_stage": {
+        "1": {
+          "added": 126,
+          "done": 7862,
+          "target": 7862
+        },
+        "2": {
+          "added": 0,
+          "done": 791,
+          "target": 791
+        },
+        "3": {
+          "added": 1,
+          "done": 6978,
+          "target": 6978
+        },
+        "4": {
+          "added": 11,
+          "done": 7587,
+          "target": 7587
+        },
+        "5": {
+          "added": 0,
+          "done": 8671,
+          "target": 8671
+        },
+        "6": {
+          "added": 0,
+          "done": 2697,
+          "target": 2697
+        }
+      },
+      "done": 34587,
+      "known": 30140,
+      "ratio": 1,
+      "target": 34586,
+      "unknown": 4447
+    }
+  },
+  "grown": {
+    "aliases": [
+      {
+        "aliases": [
+          "agent5",
+          "macho",
+          "smyxcbb"
+        ],
+        "name": "MacMa"
+      },
+      {
+        "aliases": [
+          "abtrojan",
+          "dxudbx27a1g",
+          "sshdinjector"
+        ],
+        "name": "daggerfly"
+      },
+      {
+        "aliases": [
+          "vsntjk26"
+        ],
+        "name": "dedok"
+      },
+      {
+        "aliases": [
+          "marte"
+        ],
+        "name": "donut"
+      }
+    ],
+    "entities": [
+      {
+        "ioc_count": 3,
+        "name": "ages"
+      },
+      {
+        "ioc_count": 11,
+        "name": "daggerfly"
+      },
+      {
+        "ioc_count": 1,
+        "name": "mgbot"
+      },
+      {
+        "ioc_count": 1,
+        "name": "nethergate"
+      }
+    ],
+    "iocs": 17,
+    "shared_certs": []
+  },
+  "overlaps": {
+    "grew": 0,
+    "new": 57,
+    "new_strong": 3,
+    "top_grew": [],
+    "top_new": [
+      {
+        "a": "NIMPLANT",
+        "b": "VShell",
+        "evidence": {
+          "family": [
+            "giant"
+          ],
+          "filename": [
+            "DuiLib.dll",
+            "app_exe",
+            "མི་རིགས་མཐུན་སྒྲིལ་དང་ཡར་རྒྱས་ལ་སྐུལ་འདེད་གཏོང་བའི་ཁྲིམས་.mp4.lnk"
+          ],
+          "imphash": [
+            "9fa214e98aca83ebe22cbdc69161d0d0"
+          ],
+          "ioc": [
+            "ioc.domain|tibet-library.shop",
+            "ioc.sha256|0ef8e353ce7d31a3d285f3fe47ea2de0536010dae817680cccc66568b0dd636d",
+            "ioc.sha256|42053281f773fcb3e3e5d1c3a1a1463403d5f02e6e2ed02659845b7dee76ca9f",
+            "ioc.sha256|7c0f47ba44685b6e2e11844726ca4587f2e19e5e658b858ed3ea1434bb68b92e",
+            "ioc.sha256|7e097d848add51031d75a66ea1ce70e213e1d57fefdd3a9bfcfacbc4c6e8b2ad"
+          ],
+          "registered": [
+            "2025-11-13"
+          ],
+          "registrable": [
+            "tibet-library.shop"
+          ],
+          "vhash": [
+            "137056156d75756028z4e7z17z1lz"
+          ]
+        },
+        "kind": "malware",
+        "shared": 15,
+        "strength": 26,
+        "via": [
+          "family",
+          "filename",
+          "imphash",
+          "ioc",
+          "registered",
+          "registrable",
+          "vhash"
+        ]
+      },
+      {
+        "a": "HEADACHE",
+        "b": "Sliver",
+        "evidence": {
+          "family": [
+            "donut"
+          ],
+          "ioc": [
+            "ioc.domain|blog.tibetanmonasteries.com",
+            "ioc.domain|cdn.cloudshare.sbs",
+            "ioc.url|https://blog.tibetanmonasteries.com/?_=21763",
+            "ioc.url|https://cdn.cloudshare.sbs/?dsfds=15559"
+          ],
+          "registered": [
+            "2026-07-27"
+          ],
+          "registrable": [
+            "cloudshare.sbs",
+            "tibetanmonasteries.com"
+          ]
+        },
+        "kind": "malware",
+        "shared": 8,
+        "strength": 15,
+        "via": [
+          "family",
+          "ioc",
+          "registered",
+          "registrable"
+        ]
+      },
+      {
+        "a": "Nightdoor",
+        "b": "WACRELAY",
+        "evidence": {
+          "ioc": [
+            "ioc.ipv4|114.64.255.138"
+          ],
+          "subnet": [
+            "114.64.255.0/24"
+          ]
+        },
+        "kind": "malware",
+        "shared": 2,
+        "strength": 13,
+        "via": [
+          "ioc",
+          "subnet"
+        ]
+      }
+    ],
+    "total": 5293
+  },
+  "schema": 1,
+  "to_check": {
+    "asn_differs": {
+      "samples": [],
+      "total": 0
+    },
+    "cert_excluded": [
+      {
+        "iocs": [
+          "ioc.ipv4|139.60.163.43",
+          "ioc.ipv4|45.66.228.114"
+        ],
+        "issuer": "GlobalSign nv-sa",
+        "subject": "*.yandex.tr",
+        "thumbprint": "004b73abc7082568a07182924623a26973fb7f4ab4ed30a5f022c3fa17c355eb"
+      },
+      {
+        "iocs": [
+          "ioc.domain|www.apluslife.co.kr",
+          "ioc.ipv4|112.175.115.116"
+        ],
+        "issuer": "Sectigo Limited",
+        "subject": "*.apluslife.co.kr",
+        "thumbprint": "0329293309b630888e5b462c95e858176cc7fed05e6152f4507a63bbc4132430"
+      },
+      {
+        "iocs": [
+          "ioc.domain|princessclub.click",
+          "ioc.ipv4|89.37.185.60"
+        ],
+        "issuer": "Apple Inc.",
+        "subject": "www.apple.com",
+        "thumbprint": "04183fea3b7dbc238985724a8b1d8fcb61bf5bb1007551250dbf3a4cf8c2c565"
+      },
+      {
+        "iocs": [
+          "ioc.domain|zimbrastat.com",
+          "ioc.ipv4|64.226.124.190"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "finestra.on3cx.fr",
+        "thumbprint": "12c89594c6255b86428f166b30b8fe4b9b4899308a225c97a7eeaf9337a8c8f0"
+      },
+      {
+        "iocs": [
+          "ioc.domain|lvl99.store",
+          "ioc.domain|onetoken.ink",
+          "ioc.ipv4|159.198.41.140"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "joaanksa.com",
+        "thumbprint": "137121f2df5ac46cc228e1789b0aeac5eb5b8ff3004b7af47762a7684a57bdea"
+      },
+      {
+        "iocs": [
+          "ioc.ipv4|202.61.160.201",
+          "ioc.ipv4|202.61.160.202",
+          "ioc.ipv4|202.61.160.208"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "sjggd.com",
+        "thumbprint": "14cfbbb4c91eb2d21dc468c7ca92216a5c92cdb57fbaddd4a9babf466a577381"
+      },
+      {
+        "iocs": [
+          "ioc.ipv4|107.189.20.32",
+          "ioc.ipv4|176.74.216.14"
+        ],
+        "issuer": "Sectigo Limited",
+        "subject": "github.com",
+        "thumbprint": "17f8fd2e3fd2c113fcb9772d8a4babb8522dd06dd0794915a4ff98b1b6863a00"
+      },
+      {
+        "iocs": [
+          "ioc.domain|istc-cloud.com",
+          "ioc.ipv4|194.156.103.193"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "*.i.istc-cloud.com",
+        "thumbprint": "1beed0ae246e5b4cc084e8fc60d20a934a3fc73235c3eeb60c98b7c9cb8a569c"
+      },
+      {
+        "iocs": [
+          "ioc.domain|gils.ho.ua",
+          "ioc.domain|literat.ho.ua",
+          "ioc.domain|wallex.ho.ua",
+          "ioc.ipv4|91.228.146.11"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "s1.ho.ua",
+        "thumbprint": "1cd0eb5b8b612b5d9af6044f85f664e1d93d4b6f4c89f521106298de261b227b"
+      },
+      {
+        "iocs": [
+          "ioc.domain|driver-hub.net",
+          "ioc.domain|driver-updater.net",
+          "ioc.domain|www.driver-hub.net",
+          "ioc.domain|www.driver-updater.net",
+          "ioc.ipv4|45.45.217.242"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "driversformac.com",
+        "thumbprint": "1d5f98e6e298a1482efad2c679dfd9e43a66ee03b350ba36d56cfd8ffbc5b500"
+      },
+      {
+        "iocs": [
+          "ioc.domain|ru-support.host",
+          "ioc.domain|ru-temp.host",
+          "ioc.ipv4|93.126.60.101"
+        ],
+        "issuer": "GoGetSSL",
+        "subject": "e.mail.ru-cloud.site",
+        "thumbprint": "1e95b2341ee8db85c444320358d8e9cb6ced8e4f783cd431ffd301c0a4b3db8f"
+      },
+      {
+        "iocs": [
+          "ioc.domain|conteck.org",
+          "ioc.ipv4|162.216.241.163"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "secscience.org",
+        "thumbprint": "1f2423fa1aad39e45d4167a5db1b378995f2efa2e0ba1b57aa67e66f53cad803"
+      },
+      {
+        "iocs": [
+          "ioc.ipv4|91.92.241.184",
+          "ioc.ipv4|91.92.241.187"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "igreenfaturas.to",
+        "thumbprint": "1fd475a5e250aff485ed286629e40741b9507b3c5e3c774ead49737ae08cec97"
+      },
+      {
+        "iocs": [
+          "ioc.domain|analyticemailmeter.com",
+          "ioc.ipv4|37.120.247.228"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "*.i.analyticemailmeter.com",
+        "thumbprint": "24762445990f0b7b659abe0b09edd1b74876554a887e892b0642ebb7ffe1ae4e"
+      },
+      {
+        "iocs": [
+          "ioc.ipv4|154.12.95.56",
+          "ioc.ipv4|38.246.244.180"
+        ],
+        "issuer": "Let's Encrypt",
+        "subject": "protocol.154-12-95-56.sslip.io",
+        "thumbprint": "2631af7dcb367a032c1cec547cf7f71bb9e1df2e326ee7e0ca82774220b21e2d"
+      }
+    ],
+    "disagreement": {
+      "samples": [
+        {
+          "classes": [
+            "malware"
+          ],
+          "ioc": "ioc.sha256|7e097d848add51031d75a66ea1ce70e213e1d57fefdd3a9bfcfacbc4c6e8b2ad",
+          "sources": [
+            "tech-memo-daily-news"
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "hosting_excluded": [
+      {
+        "actors": [
+          "APT28",
+          "APT29",
+          "Calypso"
+        ],
+        "addresses": 512,
+        "asn": 207560,
+        "cc": "UA",
+        "hosting_ratio": 1,
+        "hosting_seen": 48,
+        "name": "Zubritska Valeriia Nikolaevna"
+      },
+      {
+        "actors": [
+          "PasteSwitch",
+          "TrojanPony",
+          "shinyenigma"
+        ],
+        "addresses": 1024,
+        "asn": 214351,
+        "cc": "UA",
+        "hosting_ratio": 1,
+        "hosting_seen": 8,
+        "name": "Artur Vovk"
+      },
+      {
+        "actors": [
+          "APT28",
+          "APT29",
+          "OceanLotus"
+        ],
+        "addresses": 1536,
+        "asn": 214431,
+        "cc": "IR",
+        "hosting_ratio": 1,
+        "hosting_seen": 8,
+        "name": "Mizban Gostar Dade Alvand Ltd"
+      },
+      {
+        "actors": [
+          "APT34",
+          "APT43",
+          "Lamberts"
+        ],
+        "addresses": 2048,
+        "asn": 60140,
+        "cc": "AE",
+        "hosting_ratio": 1,
+        "hosting_seen": 3,
+        "name": "Buzinessware FZCO"
+      },
+      {
+        "actors": [
+          "Icarus",
+          "PhantomEnigma",
+          "UNC6240"
+        ],
+        "addresses": 2560,
+        "asn": 214961,
+        "cc": "FR",
+        "hosting_ratio": 1,
+        "hosting_seen": 13,
+        "name": "Stellar Group SAS"
+      },
+      {
+        "actors": [
+          "APT43",
+          "Famous Chollima",
+          "UNK_DeadDrop"
+        ],
+        "addresses": 3584,
+        "asn": 206216,
+        "cc": "US",
+        "hosting_ratio": 1,
+        "hosting_seen": 7,
+        "name": "Advin Services LLC"
+      },
+      {
+        "actors": [
+          "FortiBleed",
+          "INC Ransomware"
+        ],
+        "addresses": 768,
+        "asn": 267784,
+        "cc": "PA",
+        "hosting_ratio": 1,
+        "hosting_seen": 4,
+        "name": "Flyservers S.A."
+      },
+      {
+        "actors": [
+          "APT34",
+          "BITTER"
+        ],
+        "addresses": 1536,
+        "asn": 206383,
+        "cc": "BG",
+        "hosting_ratio": 1,
+        "hosting_seen": 3,
+        "name": "VOXLAN LTD."
+      },
+      {
+        "actors": [
+          "OceanGate",
+          "SilentDelivery"
+        ],
+        "addresses": 2304,
+        "asn": 215381,
+        "cc": "IN",
+        "hosting_ratio": 1,
+        "hosting_seen": 3,
+        "name": "ROCKHOSTER PRIVATE LIMITED"
+      },
+      {
+        "actors": [
+          "Ember Bear",
+          "shinyenigma"
+        ],
+        "addresses": 2560,
+        "asn": 197769,
+        "cc": "US",
+        "hosting_ratio": 1,
+        "hosting_seen": 14,
+        "name": "VPS Dedicated LLC"
+      },
+      {
+        "actors": [
+          "DPRK IT Worker Schemes",
+          "Lazarus"
+        ],
+        "addresses": 3584,
+        "asn": 55639,
+        "cc": "HK",
+        "hosting_ratio": 1,
+        "hosting_seen": 6,
+        "name": "Asia Web Service Ltd"
+      },
+      {
+        "actors": [
+          "APT28",
+          "Sandworm Team"
+        ],
+        "addresses": 3584,
+        "asn": 60602,
+        "cc": "MD",
+        "hosting_ratio": 1,
+        "hosting_seen": 3,
+        "name": "Inovare-Prim SRL"
+      },
+      {
+        "actors": [
+          "APT29",
+          "MuddyWater"
+        ],
+        "addresses": 4096,
+        "asn": 201206,
+        "cc": "DE",
+        "hosting_ratio": 1,
+        "hosting_seen": 3,
+        "name": "Droptop GmbH"
+      }
+    ],
+    "malformed": {
+      "samples": [
+        {
+          "ioc": "ioc.domain|-apps.storeiosmnbg.comitcgr.liveitly.linkitter.me",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.domain|-certificate.net",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.domain|-news.com",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.domain|continue-to-office-.ggleventapi.icu",
+          "sources": [
+            "tech-memo-daily-news"
+          ]
+        },
+        {
+          "ioc": "ioc.url|http://[malicious_c2].com/",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]0x1.gitlab.io",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]aldeid.com",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]devglan.com",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]majorgeeks.com",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]namecheap.com",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]purevpn.com",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]purevpn.com.tw",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]qwqdanchun.com",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]rakuya.com.tw",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        },
+        {
+          "ioc": "ioc.url|https://[*.]redteaming.top",
+          "sources": [
+            "threatactor-intel-analysis"
+          ]
+        }
+      ],
+      "total": 30,
+      "was": 30
+    },
+    "top_abuse": [],
+    "top_malicious": [
+      {
+        "ioc": "ioc.sha256|4b7e1e64f78caba27e41a719795f8cd988a6296ef8f7ccf8b89ca3ed873982e2",
+        "label": "trojan.zusy/ages",
+        "malicious": 59
+      },
+      {
+        "ioc": "ioc.sha256|a1dc3b40f112a28f9db03bf04e73fb733a1c313e13136a667ce3b8ae831e3cee",
+        "label": "trojan.zusy/tiggre",
+        "malicious": 58
+      },
+      {
+        "ioc": "ioc.sha256|93037a97e5d256ddbb1fae95ce01f40e99e12ac35d69c803884886d3c5c87b77",
+        "label": "trojan.sliver/dump",
+        "malicious": 53
+      },
+      {
+        "ioc": "ioc.sha256|ee6a3331c6b8f3f955def71a6c7c97bf86ddf4ce3e75a63ea4e9cd6e20701024",
+        "label": "trojan.genericfca/tnega",
+        "malicious": 51
+      },
+      {
+        "ioc": "ioc.sha256|88b0ee7273a91d92c3570dbc67896e15b53ca118d2b45e49a3489605cc26bf24",
+        "label": "trojan.lazy/malgent",
+        "malicious": 49
+      },
+      {
+        "ioc": "ioc.sha256|2c0cfe2f4f1e7539b4700e1205411ec084cbc574f9e4710ecd4733fbf0f8a7dc",
+        "label": "trojan.mgbot/fragtor",
+        "malicious": 48
+      },
+      {
+        "ioc": "ioc.sha256|3e92f35c3818be05033b9f6716fe4fc30d5a68f6e412422ad7c68c85d4451ae4",
+        "label": "trojan.strictor/malgent",
+        "malicious": 46
+      },
+      {
+        "ioc": "ioc.sha256|54198678b98c2094e74159d7456dd74d12ab4244e1d9376d8f4d864f6237cd79",
+        "label": "trojan.doina/r002c0pdl23",
+        "malicious": 46
+      },
+      {
+        "ioc": "ioc.sha256|80701ad578c7854b9c7cd959a4e403571aa179f15299e37773f7e762e137949f",
+        "malicious": 46
+      },
+      {
+        "ioc": "ioc.sha256|9e788b9c5de94e806489a2e85110988f2a623ee374c6019c22884beef34fc14f",
+        "label": "trojan.strictor/ages",
+        "malicious": 45
+      },
+      {
+        "ioc": "ioc.sha256|a79875a8702c807b623baf2c198d3cedce545658b2812f1855246887cbc83cf4",
+        "label": "trojan.ages/boqbt",
+        "malicious": 45
+      },
+      {
+        "ioc": "ioc.sha256|af205d9f2d075f71fef06b278b555535e8c8ca30c85d55e3c08fd48eb7f15d8f",
+        "label": "trojan.zusy/dllhijacker",
+        "malicious": 45
+      },
+      {
+        "ioc": "ioc.md5|ea37e4ffd0a378fdc71fdb31060a4079",
+        "label": "trojan.dedok/shellcode",
+        "malicious": 44
+      },
+      {
+        "ioc": "ioc.sha1|6ca87f739c2b3e1e0d42022b67c68c43fb280fba",
+        "label": "trojan.dedok/shellcode",
+        "malicious": 44
+      },
+      {
+        "ioc": "ioc.sha256|380b87f8d7e457734b55b2d855355eb720b143e5ae489d64fa40ee15a177a47f",
+        "label": "trojan.dedok/shellcode",
+        "malicious": 44
+      }
+    ],
+    "unknown": {
+      "samples": [
+        "ioc.md5|446d87924e7c55dfd0aaa345e53310f5",
+        "ioc.md5|7461dfe31435219fbd77f8fd48c77acc",
+        "ioc.md5|a7c5c10693c62d95d09b54ee15fba60d",
+        "ioc.md5|fe9bf179788c68233c48824ebde0bbc0",
+        "ioc.sha1|18a39e27cced8027069fccbb9695f1755bfdfcf1",
+        "ioc.sha1|22462a410dedacf3480722b3a2a402a84f840abe",
+        "ioc.sha1|6d98ba97e4e7c5d692f3b119e2d91c9197dd9344",
+        "ioc.sha1|d89459b81e7a527adf4481186f458bdbb9c62363",
+        "ioc.sha256|07e3b067dc5e5de377ce4a5eff3ccd4e6a2f1d7a47c23fe06b1ededa7aed1ab3",
+        "ioc.sha256|0ef8e353ce7d31a3d285f3fe47ea2de0536010dae817680cccc66568b0dd636d",
+        "ioc.sha256|15adcb320c74aecd884f1262aaeb6838d3b148fa721e6f5e866dec0655351f16",
+        "ioc.sha256|1c0e99762a1f05e328183f73278b215ccea1834d5e62be11941a392373550930",
+        "ioc.sha256|2de6314cfcee03adadda4ccf2dbda18b8770e679019a84018dcb3daaa726df7e",
+        "ioc.sha256|3abd4c168fcbcf53bb12eb5e9a44a4a5daa778caec6d582d074047e1c2509342",
+        "ioc.sha256|42053281f773fcb3e3e5d1c3a1a1463403d5f02e6e2ed02659845b7dee76ca9f"
+      ],
+      "total": 46
+    }
+  },
+  "tool": "tools/ioc/daily-report.mjs"
+}
