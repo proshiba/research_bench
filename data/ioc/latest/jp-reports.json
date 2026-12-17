@@ -2,7 +2,7 @@
   "by_kind": {
     "その他": 56,
     "侵入（範囲広い）": 36,
-    "脆弱性狙い": 101,
+    "脆弱性狙い": 103,
     "認証狙い": 53,
     "走査のみ": 57
   },
@@ -333,40 +333,40 @@
   ],
   "exploited_host": 3,
   "jp_categories": {
-    "DDoS": 10,
+    "DDoS": 11,
     "IoT 狙い": 1,
     "SQL インジェクション": 16,
     "SSH": 70,
-    "Web アプリ攻撃": 97,
+    "Web アプリ攻撃": 99,
     "Web スパム": 37,
     "オープンプロキシ": 62,
     "フィッシング": 5,
-    "ポートスキャン": 198,
-    "メールスパム": 9,
-    "不正ボット": 60,
-    "侵入": 76,
-    "総当たり": 119,
+    "ポートスキャン": 199,
+    "メールスパム": 10,
+    "不正ボット": 61,
+    "侵入": 78,
+    "総当たり": 121,
     "詐欺注文": 1,
     "踏み台": 3
   },
-  "jp_reported": 303,
+  "jp_reported": 305,
   "jp_reported_with_actor": 74,
   "jp_reporter_distribution": {
     "1": 156,
-    "2": 57,
+    "2": 58,
     "3": 21,
     "4": 18,
-    "5+": 51
+    "5+": 52
   },
   "marks": {
-    "hosting": 283,
+    "hosting": 285,
     "sample": 0,
     "tor": 8,
     "whitelisted": 2
   },
   "measured": {
     "never_fetched": 1,
-    "reported_ips": 2014,
+    "reported_ips": 2022,
     "unmeasured": 0
   },
   "rows": [
@@ -3576,6 +3576,45 @@
     {
       "actors": [],
       "articles": [
+        "article:20261215#6"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "CH",
+      "hosting": true,
+      "ioc": "ioc.ipv4|176.65.144.71",
+      "ip": "176.65.144.71",
+      "isp": "DEDIK SERVICES LIMITED",
+      "jp_categories": [
+        "DDoS",
+        "Web アプリ攻撃",
+        "ポートスキャン",
+        "不正ボット",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-11-17",
+      "jp_reporters": 7,
+      "jp_reports": 14,
+      "jp_substantive": 14,
+      "kind": "脆弱性狙い",
+      "malware": [],
+      "reporters": 704,
+      "reports": 2537,
+      "roles": [],
+      "score": 100,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20261117#8"
       ],
       "auth": [],
@@ -4627,6 +4666,45 @@
       "reports": 443,
       "roles": [],
       "score": 0,
+      "strict": [
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261216#1"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "NZ",
+      "hosting": true,
+      "ioc": "ioc.ipv4|45.133.7.5",
+      "ip": "45.133.7.5",
+      "isp": "VPN-Consumer-NZ",
+      "jp_categories": [
+        "Web アプリ攻撃",
+        "メールスパム",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-11-26",
+      "jp_reporters": 2,
+      "jp_reports": 2,
+      "jp_substantive": 2,
+      "kind": "脆弱性狙い",
+      "malware": [
+        "Hostile Harbor"
+      ],
+      "reporters": 47,
+      "reports": 99,
+      "roles": [],
+      "score": 27,
       "strict": [
         "Web アプリ攻撃"
       ],
@@ -10267,16 +10345,16 @@
       7
     ],
     [
+      "CH",
+      4
+    ],
+    [
       "CN",
       4
     ],
     [
       "IT",
       4
-    ],
-    [
-      "CH",
-      3
     ]
   ],
   "top_isp": [
@@ -10317,15 +10395,15 @@
       4
     ],
     [
+      "DEDIK SERVICES LIMITED",
+      4
+    ],
+    [
       "Datacamp Limited",
       4
     ],
     [
       "FranTech Solutions",
-      4
-    ],
-    [
-      "Lumanex",
       4
     ]
   ]
