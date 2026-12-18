@@ -1,8 +1,8 @@
 {
   "by_kind": {
-    "その他": 56,
+    "その他": 57,
     "侵入（範囲広い）": 36,
-    "脆弱性狙い": 103,
+    "脆弱性狙い": 104,
     "認証狙い": 53,
     "走査のみ": 57
   },
@@ -333,40 +333,40 @@
   ],
   "exploited_host": 3,
   "jp_categories": {
-    "DDoS": 11,
+    "DDoS": 12,
     "IoT 狙い": 1,
     "SQL インジェクション": 16,
     "SSH": 70,
-    "Web アプリ攻撃": 99,
+    "Web アプリ攻撃": 100,
     "Web スパム": 37,
-    "オープンプロキシ": 62,
+    "オープンプロキシ": 63,
     "フィッシング": 5,
-    "ポートスキャン": 199,
+    "ポートスキャン": 200,
     "メールスパム": 10,
-    "不正ボット": 61,
-    "侵入": 78,
-    "総当たり": 121,
+    "不正ボット": 62,
+    "侵入": 79,
+    "総当たり": 122,
     "詐欺注文": 1,
     "踏み台": 3
   },
-  "jp_reported": 305,
+  "jp_reported": 307,
   "jp_reported_with_actor": 74,
   "jp_reporter_distribution": {
-    "1": 156,
+    "1": 157,
     "2": 58,
     "3": 21,
     "4": 18,
-    "5+": 52
+    "5+": 53
   },
   "marks": {
-    "hosting": 285,
+    "hosting": 287,
     "sample": 0,
     "tor": 8,
     "whitelisted": 2
   },
   "measured": {
     "never_fetched": 1,
-    "reported_ips": 2022,
+    "reported_ips": 2134,
     "unmeasured": 0
   },
   "rows": [
@@ -3218,6 +3218,44 @@
       "score": 100,
       "strict": [
         "SQL インジェクション",
+        "Web アプリ攻撃"
+      ],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
+        "article:20261217#12"
+      ],
+      "auth": [
+        "総当たり"
+      ],
+      "broad": [
+        "侵入"
+      ],
+      "country": "BE",
+      "hosting": true,
+      "ioc": "ioc.ipv4|34.156.218.56",
+      "ip": "34.156.218.56",
+      "isp": "Google LLC",
+      "jp_categories": [
+        "DDoS",
+        "Web アプリ攻撃",
+        "不正ボット",
+        "侵入",
+        "総当たり"
+      ],
+      "jp_last": "2026-12-01",
+      "jp_reporters": 10,
+      "jp_reports": 18,
+      "jp_substantive": 18,
+      "kind": "脆弱性狙い",
+      "malware": [],
+      "reporters": 651,
+      "reports": 1678,
+      "roles": [],
+      "score": 100,
+      "strict": [
         "Web アプリ攻撃"
       ],
       "usage_type": "Data Center/Web Hosting/Transit"
@@ -8870,6 +8908,35 @@
     {
       "actors": [],
       "articles": [
+        "article:20261217#10"
+      ],
+      "auth": [],
+      "broad": [],
+      "country": "US",
+      "hosting": true,
+      "ioc": "ioc.ipv4|109.238.87.4",
+      "ip": "109.238.87.4",
+      "isp": "UFO TECHNOLOGIES LIMITED",
+      "jp_categories": [
+        "オープンプロキシ",
+        "ポートスキャン"
+      ],
+      "jp_last": "2026-11-06",
+      "jp_reporters": 1,
+      "jp_reports": 1,
+      "jp_substantive": 1,
+      "kind": "その他",
+      "malware": [],
+      "reporters": 46,
+      "reports": 55,
+      "roles": [],
+      "score": 100,
+      "strict": [],
+      "usage_type": "Data Center/Web Hosting/Transit"
+    },
+    {
+      "actors": [],
+      "articles": [
         "article:20260916#2"
       ],
       "auth": [],
@@ -10310,7 +10377,7 @@
   "top_countries": [
     [
       "US",
-      72
+      73
     ],
     [
       "NL",

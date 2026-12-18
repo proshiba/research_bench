@@ -2069,6 +2069,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:APT29",
+      "strength": 2,
+      "target": "actor:AuroraEx",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.03,
       "shared": 1,
       "source": "actor:APT29",
@@ -6537,7 +6549,7 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.024,
+      "ratio": 0.023,
       "shared": 29,
       "source": "actor:APT43",
       "strength": 32,
@@ -9001,6 +9013,90 @@
       "target": "actor:UNK_DeadDrop",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:AuroraEx",
+      "strength": 3,
+      "target": "actor:BADBOX 3.0",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:AuroraEx",
+      "strength": 2,
+      "target": "actor:Ghostwriter",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:AuroraEx",
+      "strength": 1,
+      "target": "actor:Lazarus",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:AuroraEx",
+      "strength": 3,
+      "target": "actor:MoYu Group",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:AuroraEx",
+      "strength": 2,
+      "target": "actor:Transparent Tribe",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:AuroraEx",
+      "strength": 2,
+      "target": "actor:UAT-6275",
+      "via": [
+        "family"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 1,
+      "source": "actor:AuroraEx",
+      "strength": 1,
+      "target": "actor:Wizard Spider",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -35786,7 +35882,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
+      "ratio": 0.125,
       "shared": 1,
       "source": "malware:10FXRAT",
       "strength": 1,
@@ -35839,6 +35935,18 @@
       "source": "malware:10FXRAT",
       "strength": 1,
       "target": "malware:Mistic",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.048,
+      "shared": 1,
+      "source": "malware:10FXRAT",
+      "strength": 1,
+      "target": "malware:Overlord RAT",
       "via": [
         "jarm"
       ],
@@ -37381,6 +37489,18 @@
       "source": "malware:AMOS",
       "strength": 3,
       "target": "malware:Overlord",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:AMOS",
+      "strength": 3,
+      "target": "malware:Overlord RAT",
       "via": [
         "registered"
       ],
@@ -39791,7 +39911,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.042,
+      "ratio": 0.036,
       "shared": 2,
       "source": "malware:Amadey",
       "strength": 3,
@@ -40931,7 +41051,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
+      "ratio": 0.125,
       "shared": 1,
       "source": "malware:Antino",
       "strength": 1,
@@ -41061,6 +41181,18 @@
       "target": "malware:Macsync",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:Antino",
+      "strength": 1,
+      "target": "malware:Overlord RAT",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -42564,6 +42696,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.056,
+      "shared": 1,
+      "source": "malware:BADBOX 3.0",
+      "strength": 3,
+      "target": "malware:GhostBroker",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.1,
       "shared": 3,
       "source": "malware:BADBOX 3.0",
@@ -43013,7 +43157,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.042,
+      "ratio": 0.033,
       "shared": 2,
       "source": "malware:BADNEWS",
       "strength": 3,
@@ -44176,7 +44320,19 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
+      "strength": 1,
+      "target": "malware:C0XMO",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
       "shared": 1,
       "source": "malware:BlueBerryRAT",
       "strength": 1,
@@ -44188,7 +44344,79 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
+      "strength": 1,
+      "target": "malware:Formbook",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
+      "strength": 1,
+      "target": "malware:Gunra",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.25,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
+      "strength": 1,
+      "target": "malware:JADEPUFFER",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
+      "strength": 1,
+      "target": "malware:Overlord RAT",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
+      "strength": 1,
+      "target": "malware:PowerShower",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
+      "strength": 1,
+      "target": "malware:SUNBURST",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
       "shared": 1,
       "source": "malware:BlueBerryRAT",
       "strength": 1,
@@ -44597,13 +44825,14 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.063,
-      "shared": 1,
+      "ratio": 0.08,
+      "shared": 2,
       "source": "malware:BraZetsu",
-      "strength": 2,
+      "strength": 5,
       "target": "malware:Overlord RAT",
       "via": [
-        "family"
+        "family",
+        "registered"
       ],
       "weak_only": true
     },
@@ -45727,6 +45956,18 @@
       "shared": 1,
       "source": "malware:Canis",
       "strength": 3,
+      "target": "malware:Overlord RAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.077,
+      "shared": 1,
+      "source": "malware:Canis",
+      "strength": 3,
       "target": "malware:PhantomRelay",
       "via": [
         "registered"
@@ -46415,6 +46656,18 @@
       "target": "malware:PrincessClub",
       "via": [
         "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.053,
+      "shared": 1,
+      "source": "malware:ChonkyChicken",
+      "strength": 3,
+      "target": "malware:ScreenConnect",
+      "via": [
+        "registered"
       ],
       "weak_only": true
     },
@@ -47926,8 +48179,8 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.063,
-      "shared": 3,
+      "ratio": 0.082,
+      "shared": 5,
       "source": "malware:CountLoader",
       "strength": 3,
       "target": "malware:ScreenConnect",
@@ -48906,6 +49159,31 @@
       "source": "malware:DarkSword",
       "strength": 1,
       "target": "malware:MopsStealer",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.5,
+      "shared": 2,
+      "source": "malware:DarkSwordBroker",
+      "strength": 3,
+      "target": "malware:GhostBroker",
+      "via": [
+        "jarm",
+        "registrable"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.25,
+      "shared": 1,
+      "source": "malware:DarkSwordBroker",
+      "strength": 1,
+      "target": "malware:ThreatNeedle",
       "via": [
         "jarm"
       ],
@@ -50243,6 +50521,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:ErrTraffic",
+      "strength": 3,
+      "target": "malware:Overlord RAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.063,
       "shared": 1,
       "source": "malware:ErrTraffic",
@@ -50785,7 +51075,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.021,
+      "ratio": 0.016,
       "shared": 1,
       "source": "malware:EtherRAT",
       "strength": 1,
@@ -50934,6 +51224,18 @@
       "source": "malware:Evilginx2",
       "strength": 1,
       "target": "malware:Latrodectus",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:Evilginx2",
+      "strength": 1,
+      "target": "malware:Overlord RAT",
       "via": [
         "jarm"
       ],
@@ -53074,6 +53376,42 @@
       "target": "malware:Overlord",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.056,
+      "shared": 1,
+      "source": "malware:GhostBroker",
+      "strength": 3,
+      "target": "malware:JarService",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.056,
+      "shared": 1,
+      "source": "malware:GhostBroker",
+      "strength": 3,
+      "target": "malware:Moyu",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.056,
+      "shared": 1,
+      "source": "malware:GhostBroker",
+      "strength": 1,
+      "target": "malware:ThreatNeedle",
+      "via": [
+        "jarm"
       ],
       "weak_only": true
     },
@@ -56673,6 +57011,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:Macsync",
+      "strength": 3,
+      "target": "malware:Overlord RAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.069,
       "shared": 2,
       "source": "malware:Macsync",
@@ -57220,7 +57570,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.021,
+      "ratio": 0.016,
       "shared": 1,
       "source": "malware:Meterpreter",
       "strength": 3,
@@ -58828,7 +59178,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.021,
+      "ratio": 0.016,
       "shared": 1,
       "source": "malware:Node.js Backdoor",
       "strength": 3,
@@ -59572,7 +59922,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.813,
+      "ratio": 0.371,
       "shared": 13,
       "source": "malware:Overlord",
       "strength": 16,
@@ -59779,7 +60129,31 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.188,
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "malware:Overlord RAT",
+      "strength": 3,
+      "target": "malware:Shub Stealer",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.091,
+      "shared": 1,
+      "source": "malware:Overlord RAT",
+      "strength": 1,
+      "target": "malware:SpamBot",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.086,
       "shared": 3,
       "source": "malware:Overlord RAT",
       "strength": 3,
@@ -62789,7 +63163,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.292,
+      "ratio": 0.23,
       "shared": 14,
       "source": "malware:ScreenConnect",
       "strength": 22,
@@ -62802,6 +63176,18 @@
         "jarm",
         "vhash"
       ]
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.25,
+      "shared": 1,
+      "source": "malware:ScreenConnect",
+      "strength": 3,
+      "target": "malware:hollowgraph",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
     },
     {
       "kind": "malware",
@@ -64297,7 +64683,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-17T00:03:05.542Z",
+  "generated_from": "2026-12-18T00:03:32.654Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -64361,7 +64747,7 @@
     },
     {
       "id": "actor:APT43",
-      "ioc_count": 1271,
+      "ioc_count": 1274,
       "kind": "actor",
       "name": "APT43"
     },
@@ -64430,6 +64816,12 @@
       "ioc_count": 40,
       "kind": "actor",
       "name": "Armored Likho"
+    },
+    {
+      "id": "actor:AuroraEx",
+      "ioc_count": 22,
+      "kind": "actor",
+      "name": "AuroraEx"
     },
     {
       "id": "actor:Axiom",
@@ -67109,7 +67501,7 @@
     },
     {
       "id": "malware:BlueBerryRAT",
-      "ioc_count": 4,
+      "ioc_count": 8,
       "kind": "malware",
       "name": "BlueBerryRAT"
     },
@@ -67408,6 +67800,12 @@
       "name": "DarkSword"
     },
     {
+      "id": "malware:DarkSwordBroker",
+      "ioc_count": 4,
+      "kind": "malware",
+      "name": "DarkSwordBroker"
+    },
+    {
       "id": "malware:DarkVigil",
       "ioc_count": 11,
       "kind": "malware",
@@ -67670,6 +68068,12 @@
       "ioc_count": 3,
       "kind": "malware",
       "name": "Ghost C2"
+    },
+    {
+      "id": "malware:GhostBroker",
+      "ioc_count": 18,
+      "kind": "malware",
+      "name": "GhostBroker"
     },
     {
       "id": "malware:GoFlateLoader",
@@ -68333,7 +68737,7 @@
     },
     {
       "id": "malware:Overlord RAT",
-      "ioc_count": 16,
+      "ioc_count": 35,
       "kind": "malware",
       "name": "Overlord RAT"
     },
@@ -68777,7 +69181,7 @@
     },
     {
       "id": "malware:ScreenConnect",
-      "ioc_count": 48,
+      "ioc_count": 61,
       "kind": "malware",
       "name": "ScreenConnect"
     },
