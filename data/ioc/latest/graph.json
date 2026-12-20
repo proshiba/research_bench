@@ -37325,6 +37325,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:AMOS",
+      "strength": 3,
+      "target": "malware:KongTuke",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.023,
       "shared": 2,
       "source": "malware:AMOS",
@@ -37496,7 +37508,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.029,
+      "ratio": 0.02,
       "shared": 1,
       "source": "malware:AMOS",
       "strength": 3,
@@ -41186,7 +41198,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.029,
+      "ratio": 0.02,
       "shared": 1,
       "source": "malware:Antino",
       "strength": 1,
@@ -44419,6 +44431,18 @@
       "ratio": 0.125,
       "shared": 1,
       "source": "malware:BlueBerryRAT",
+      "strength": 3,
+      "target": "malware:SUOMIRAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.125,
+      "shared": 1,
+      "source": "malware:BlueBerryRAT",
       "strength": 1,
       "target": "malware:SpamBot",
       "via": [
@@ -46370,6 +46394,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:Chaos",
+      "strength": 3,
+      "target": "malware:KongTuke",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.125,
       "shared": 1,
       "source": "malware:Chaos",
@@ -47488,6 +47524,18 @@
       "target": "malware:SUNBURST",
       "via": [
         "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.091,
+      "shared": 1,
+      "source": "malware:Coruna",
+      "strength": 3,
+      "target": "malware:SUOMIRAT",
+      "via": [
+        "registered"
       ],
       "weak_only": true
     },
@@ -50510,7 +50558,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.029,
+      "ratio": 0.02,
       "shared": 1,
       "source": "malware:ErrTraffic",
       "strength": 3,
@@ -51220,7 +51268,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.029,
+      "ratio": 0.021,
       "shared": 1,
       "source": "malware:Evilginx2",
       "strength": 1,
@@ -55618,6 +55666,54 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:KongTuke",
+      "strength": 3,
+      "target": "malware:Macsync",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:KongTuke",
+      "strength": 3,
+      "target": "malware:Overlord",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:KongTuke",
+      "strength": 3,
+      "target": "malware:ROOFDECK",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:KongTuke",
+      "strength": 3,
+      "target": "malware:Shub Stealer",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 1,
       "shared": 1,
       "source": "malware:KuboShell",
@@ -57000,7 +57096,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.029,
+      "ratio": 0.02,
       "shared": 1,
       "source": "malware:Macsync",
       "strength": 3,
@@ -59911,8 +60007,8 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.371,
-      "shared": 13,
+      "ratio": 0.224,
+      "shared": 11,
       "source": "malware:Overlord",
       "strength": 16,
       "target": "malware:Overlord RAT",
@@ -60105,20 +60201,19 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.03,
-      "shared": 3,
+      "ratio": 0.01,
+      "shared": 1,
       "source": "malware:Overlord",
-      "strength": 4,
+      "strength": 3,
       "target": "malware:ValleyRAT",
       "via": [
-        "filename",
         "registered"
       ],
       "weak_only": true
     },
     {
       "kind": "malware",
-      "ratio": 0.029,
+      "ratio": 0.02,
       "shared": 1,
       "source": "malware:Overlord RAT",
       "strength": 3,
@@ -60142,14 +60237,13 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.086,
-      "shared": 3,
+      "ratio": 0.02,
+      "shared": 1,
       "source": "malware:Overlord RAT",
-      "strength": 3,
+      "strength": 2,
       "target": "malware:ValleyRAT",
       "via": [
-        "family",
-        "filename"
+        "family"
       ],
       "weak_only": true
     },
@@ -63092,6 +63186,18 @@
     },
     {
       "kind": "malware",
+      "ratio": 0.037,
+      "shared": 1,
+      "source": "malware:SUOMIRAT",
+      "strength": 3,
+      "target": "malware:ValleyRAT",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "malware",
       "ratio": 0.027,
       "shared": 1,
       "source": "malware:SYS010",
@@ -64672,7 +64778,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-19T00:03:21.464Z",
+  "generated_from": "2026-12-20T00:03:28.196Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -68305,6 +68411,12 @@
       "name": "Kimwolf"
     },
     {
+      "id": "malware:KongTuke",
+      "ioc_count": 2,
+      "kind": "malware",
+      "name": "KongTuke"
+    },
+    {
       "id": "malware:KuboShell",
       "ioc_count": 5,
       "kind": "malware",
@@ -68726,7 +68838,7 @@
     },
     {
       "id": "malware:Overlord RAT",
-      "ioc_count": 35,
+      "ioc_count": 49,
       "kind": "malware",
       "name": "Overlord RAT"
     },
@@ -69151,6 +69263,12 @@
       "name": "SUNBURST"
     },
     {
+      "id": "malware:SUOMIRAT",
+      "ioc_count": 27,
+      "kind": "malware",
+      "name": "SUOMIRAT"
+    },
+    {
       "id": "malware:SYS010",
       "ioc_count": 37,
       "kind": "malware",
@@ -69566,7 +69684,7 @@
     },
     {
       "id": "malware:ValleyRAT",
-      "ioc_count": 411,
+      "ioc_count": 414,
       "kind": "malware",
       "name": "ValleyRAT"
     },
