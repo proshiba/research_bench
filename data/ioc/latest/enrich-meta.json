@@ -1,13 +1,13 @@
 {
   "asn_check": {
-    "agree": 1,
+    "agree": 0,
     "differ": 0
   },
   "cache": {
     "abuseipdb": {
       "dir": "data/ioc/.cache/abuseipdb",
-      "records": 10,
-      "sha256": "d009713bc5fd0fa02e9ef8618c47ecec8e493072b87cdeee580b35f598e46085"
+      "records": 6,
+      "sha256": "46a0ffc0bbf99ef2889f97e1caae03bb921b286dce048f35e64487ca13b19384"
     },
     "virustotal": {
       "dir": "data/ioc/.cache/vt",
@@ -17,75 +17,75 @@
         "ip_addresses": 1,
         "urls": 1
       },
-      "records": 135,
-      "sha256": "6aa2b2d067a0af7b67506e710b176733d3531ec3cb752a828de73add4d48b466"
+      "records": 245,
+      "sha256": "3150184da833aaa1cd4b47e5005307914097a6b9fa7b01d98dd1b4dd04249253"
     }
   },
   "counts": {
-    "abuseipdb": 8228,
+    "abuseipdb": 8234,
     "derived_aliases": 310,
-    "derived_certs": 9297,
-    "derived_entities": 672,
-    "derived_iocs": 13958,
-    "derived_links": 32471,
+    "derived_certs": 9313,
+    "derived_entities": 673,
+    "derived_iocs": 13987,
+    "derived_links": 32564,
     "derived_verdicts": 165,
     "shared_certs": 252,
-    "vt": 35182
+    "vt": 35427
   },
   "coverage": {
     "abuseipdb": {
       "by_stage": {
         "1": {
-          "done": 1139,
-          "target": 1139
+          "done": 1141,
+          "target": 1141
         },
         "2": {
-          "done": 810,
-          "target": 810
+          "done": 806,
+          "target": 806
         },
         "5": {
-          "done": 6278,
-          "target": 6278
+          "done": 6286,
+          "target": 6286
         }
       },
-      "done": 8228,
+      "done": 8234,
       "ratio": 1,
-      "target": 8227
+      "target": 8233
     },
-    "newest_fetch": "2026-12-23",
-    "oldest_fetch": "2026-12-23",
+    "newest_fetch": "2026-12-24",
+    "oldest_fetch": "2026-12-24",
     "virustotal": {
       "by_stage": {
         "1": {
-          "done": 7888,
-          "target": 7888
+          "done": 8098,
+          "target": 8098
         },
         "2": {
-          "done": 810,
-          "target": 810
+          "done": 806,
+          "target": 806
         },
         "3": {
-          "done": 7063,
-          "target": 7063
+          "done": 7077,
+          "target": 7077
         },
         "4": {
-          "done": 7716,
-          "target": 7716
+          "done": 7724,
+          "target": 7724
         },
         "5": {
-          "done": 8857,
-          "target": 8857
+          "done": 8873,
+          "target": 8873
         },
         "6": {
-          "done": 2847,
-          "target": 2847
+          "done": 2848,
+          "target": 2848
         }
       },
-      "done": 35182,
-      "known": 30692,
+      "done": 35427,
+      "known": 30813,
       "ratio": 1,
-      "target": 35181,
-      "unknown": 4490
+      "target": 35426,
+      "unknown": 4614
     }
   },
   "options": {
