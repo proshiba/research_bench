@@ -43611,13 +43611,12 @@
     },
     {
       "kind": "malware",
-      "ratio": 3.484,
-      "shared": 108,
+      "ratio": 3.452,
+      "shared": 107,
       "source": "malware:Backdoor.Turn",
-      "strength": 34,
+      "strength": 29,
       "target": "malware:DragonForce ransomware",
       "via": [
-        "asn",
         "family",
         "filename",
         "imphash",
@@ -43747,17 +43746,6 @@
         "jarm"
       ],
       "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.067,
-      "shared": 1,
-      "source": "malware:Backdoor.Turn",
-      "strength": 5,
-      "target": "malware:TWINLOOT",
-      "via": [
-        "asn"
-      ]
     },
     {
       "kind": "malware",
@@ -50458,17 +50446,6 @@
       "ratio": 0.067,
       "shared": 1,
       "source": "malware:DragonForce ransomware",
-      "strength": 5,
-      "target": "malware:TWINLOOT",
-      "via": [
-        "asn"
-      ]
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.067,
-      "shared": 1,
-      "source": "malware:DragonForce ransomware",
       "strength": 1,
       "target": "malware:TerminalFix",
       "via": [
@@ -50812,6 +50789,17 @@
         "registered"
       ],
       "weak_only": true
+    },
+    {
+      "kind": "malware",
+      "ratio": 0.5,
+      "shared": 1,
+      "source": "malware:Dysphoria",
+      "strength": 5,
+      "target": "malware:SoftBot（Mirai派生）",
+      "via": [
+        "subnet"
+      ]
     },
     {
       "kind": "malware",
@@ -65508,7 +65496,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-25T00:03:16.286Z",
+  "generated_from": "2026-12-26T00:03:53.609Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -70183,6 +70171,12 @@
       "ioc_count": 21,
       "kind": "malware",
       "name": "Snake Keylogger"
+    },
+    {
+      "id": "malware:SoftBot（Mirai派生）",
+      "ioc_count": 2,
+      "kind": "malware",
+      "name": "SoftBot（Mirai派生）"
     },
     {
       "id": "malware:SopraVPN",

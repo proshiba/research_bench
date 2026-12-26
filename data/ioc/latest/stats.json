@@ -200,7 +200,7 @@
           "Volt Typhoon",
           "Webworm"
         ],
-        "addresses": 1608448,
+        "addresses": 1608192,
         "asn": 20473,
         "cc": "US",
         "name": "The Constant Company, LLC"
@@ -272,7 +272,7 @@
           "Wizard Spider",
           "XaocMail ClickFix campaign"
         ],
-        "addresses": 1645056,
+        "addresses": 1642752,
         "asn": 9009,
         "cc": "RO",
         "name": "M247 Europe SRL"
@@ -332,7 +332,7 @@
           "Void Balaur",
           "Wizard Spider"
         ],
-        "addresses": 4675072,
+        "addresses": 4672000,
         "asn": 16276,
         "cc": "FR",
         "name": "OVH SAS"
@@ -407,7 +407,7 @@
           "UAT-11988",
           "Void Balaur"
         ],
-        "addresses": 218859264,
+        "addresses": 218841856,
         "asn": 16509,
         "cc": "US",
         "name": "Amazon.com, Inc."
@@ -430,7 +430,7 @@
           "UNC5174",
           "UNC7017"
         ],
-        "addresses": 11611136,
+        "addresses": 11610880,
         "asn": 45102,
         "cc": "US",
         "name": "Alibaba (US) Technology Co., Ltd."
@@ -469,7 +469,7 @@
           "UNC5174",
           "Winnti Group"
         ],
-        "addresses": 1553920,
+        "addresses": 1553664,
         "asn": 13335,
         "cc": "US",
         "name": "Cloudflare, Inc."
@@ -487,7 +487,7 @@
           "UAT-6275",
           "Videostrong Technology Co."
         ],
-        "addresses": 1109248,
+        "addresses": 1108480,
         "asn": 36352,
         "cc": "US",
         "name": "HostPapa"
@@ -523,7 +523,7 @@
           "Storm-0940",
           "The Gentlemen"
         ],
-        "addresses": 1200896,
+        "addresses": 1199360,
         "asn": 212238,
         "cc": "GB",
         "name": "Datacamp Limited"
@@ -557,7 +557,7 @@
           "Patchwork",
           "Pepesoft"
         ],
-        "addresses": 244992,
+        "addresses": 245248,
         "asn": 396356,
         "cc": "US",
         "name": "Latitude.sh"
@@ -573,7 +573,7 @@
           "Qilin",
           "TAG-83"
         ],
-        "addresses": 498176,
+        "addresses": 497664,
         "asn": 29802,
         "cc": "US",
         "name": "HIVELOCITY, Inc."
@@ -776,8 +776,8 @@
       "ratio": 1,
       "target": 8262
     },
-    "newest_fetch": "2026-12-25",
-    "oldest_fetch": "2026-12-25",
+    "newest_fetch": null,
+    "oldest_fetch": null,
     "virustotal": {
       "by_stage": {
         "1": {
@@ -819,7 +819,7 @@
     "malware": 687
   },
   "from": {
-    "collected_at": "2026-12-25T00:03:16.286Z",
+    "collected_at": "2026-12-26T00:03:53.609Z",
     "week": "2026-W52"
   },
   "iocs": {
@@ -1982,7 +1982,7 @@
     },
     "malware": {
       "by_via": {
-        "asn": 11,
+        "asn": 8,
         "certificate": 6,
         "family": 225,
         "filename": 54,
@@ -1993,84 +1993,12 @@
         "registrable": 93,
         "resolution": 1,
         "signer": 6,
-        "subnet": 24,
+        "subnet": 25,
         "vhash": 54
       },
       "identical_sets": 10,
-      "pairs": 2436,
+      "pairs": 2435,
       "top": [
-        {
-          "a": "Backdoor.Turn",
-          "b": "DragonForce ransomware",
-          "evidence": {
-            "asn": [
-              "AS215929"
-            ],
-            "family": [
-              "kqil",
-              "netscan"
-            ],
-            "filename": [
-              "$RJ52J97.sys",
-              "2026-02-09_ecb1d69999a730760b3c5654920f0ef6_cobalt-strike_conti",
-              "252a8bb2eb9c96c5e6cc7cab822e2ed0d508032f9350351221781684e86c03ab.bin.sample",
-              "56g92nc.exe",
-              "60005706.sys"
-            ],
-            "imphash": [
-              "1398f66d7e712e0d8ec9238cbb4a30da",
-              "2d8d7d6eeb2786b615f43abb6b6e9f4e",
-              "2fef8f9eeb650850eed165e593a0254b",
-              "4e157a70f40af9369da3829aa8ddec74",
-              "4e3c3df003b6a014459f47ae8cb021c7"
-            ],
-            "ioc": [
-              "ioc.domain|comunidadesparentais.com.br",
-              "ioc.domain|glanz-gmbh.de",
-              "ioc.domain|mysimerp.net",
-              "ioc.domain|professionalhomebasedbusiness.com",
-              "ioc.domain|projetosmecanicos.com.br"
-            ],
-            "jarm": [
-              "15d3fd16d29d29d00042d43d0000007cad75e0049912dcaa3fad94e678d707",
-              "27d27d27d00027d00027d27d27d27ddc225751d8e917387634028f1ce6bcf4",
-              "29d29d15d29d29d00042d42d000000df133019600a83abfb096ff3e86cd79d",
-              "29d29d15d29d29d21c42d42d000000d740f47fc623495ea334f7291b19b353",
-              "2ad2ad16d2ad2ad00042d42d000000df133019600a83abfb096ff3e86cd79d"
-            ],
-            "registrable": [
-              "comunidadesparentais.com.br",
-              "glanz-gmbh.de",
-              "mysimerp.net",
-              "professionalhomebasedbusiness.com",
-              "projetosmecanicos.com.br"
-            ],
-            "subnet": [
-              "62.164.177.0/24"
-            ],
-            "vhash": [
-              "0170965d65156c0d1d1d72915050071za51113z1c135ze0501cb061z21c7z",
-              "0170a65d5c0d1d151c051212106007a009e1013z1a185ze0301d9030702186z3",
-              "024076651d151e55151iz28xz",
-              "0250b76d7515551c0d1d1az3c2drz19z",
-              "0260a6050d0506060d1779z17z1xz"
-            ]
-          },
-          "ratio": 3.484,
-          "shared": 108,
-          "strength": 34,
-          "via": [
-            "asn",
-            "family",
-            "filename",
-            "imphash",
-            "ioc",
-            "jarm",
-            "registrable",
-            "subnet",
-            "vhash"
-          ]
-        },
         {
           "a": "MiniFast",
           "b": "MiniUpdate",
@@ -2187,6 +2115,74 @@
             "jarm",
             "registered",
             "registrable",
+            "vhash"
+          ]
+        },
+        {
+          "a": "Backdoor.Turn",
+          "b": "DragonForce ransomware",
+          "evidence": {
+            "family": [
+              "kqil",
+              "netscan"
+            ],
+            "filename": [
+              "$RJ52J97.sys",
+              "2026-02-09_ecb1d69999a730760b3c5654920f0ef6_cobalt-strike_conti",
+              "252a8bb2eb9c96c5e6cc7cab822e2ed0d508032f9350351221781684e86c03ab.bin.sample",
+              "56g92nc.exe",
+              "60005706.sys"
+            ],
+            "imphash": [
+              "1398f66d7e712e0d8ec9238cbb4a30da",
+              "2d8d7d6eeb2786b615f43abb6b6e9f4e",
+              "2fef8f9eeb650850eed165e593a0254b",
+              "4e157a70f40af9369da3829aa8ddec74",
+              "4e3c3df003b6a014459f47ae8cb021c7"
+            ],
+            "ioc": [
+              "ioc.domain|comunidadesparentais.com.br",
+              "ioc.domain|glanz-gmbh.de",
+              "ioc.domain|mysimerp.net",
+              "ioc.domain|professionalhomebasedbusiness.com",
+              "ioc.domain|projetosmecanicos.com.br"
+            ],
+            "jarm": [
+              "15d3fd16d29d29d00042d43d0000007cad75e0049912dcaa3fad94e678d707",
+              "27d27d27d00027d00027d27d27d27ddc225751d8e917387634028f1ce6bcf4",
+              "29d29d15d29d29d00042d42d000000df133019600a83abfb096ff3e86cd79d",
+              "29d29d15d29d29d21c42d42d000000d740f47fc623495ea334f7291b19b353",
+              "2ad2ad16d2ad2ad00042d42d000000df133019600a83abfb096ff3e86cd79d"
+            ],
+            "registrable": [
+              "comunidadesparentais.com.br",
+              "glanz-gmbh.de",
+              "mysimerp.net",
+              "professionalhomebasedbusiness.com",
+              "projetosmecanicos.com.br"
+            ],
+            "subnet": [
+              "62.164.177.0/24"
+            ],
+            "vhash": [
+              "0170965d65156c0d1d1d72915050071za51113z1c135ze0501cb061z21c7z",
+              "0170a65d5c0d1d151c051212106007a009e1013z1a185ze0301d9030702186z3",
+              "024076651d151e55151iz28xz",
+              "0250b76d7515551c0d1d1az3c2drz19z",
+              "0260a6050d0506060d1779z17z1xz"
+            ]
+          },
+          "ratio": 3.452,
+          "shared": 107,
+          "strength": 29,
+          "via": [
+            "family",
+            "filename",
+            "imphash",
+            "ioc",
+            "jarm",
+            "registrable",
+            "subnet",
             "vhash"
           ]
         },
@@ -2560,7 +2556,7 @@
         ],
         "asns": [
           {
-            "addresses": 244992,
+            "addresses": 245248,
             "asn": 396356,
             "name": "Latitude.sh"
           }
@@ -2652,7 +2648,7 @@
         ],
         "asns": [
           {
-            "addresses": 18944,
+            "addresses": 18688,
             "asn": 44901,
             "name": "Belcloud LTD"
           }
@@ -2721,7 +2717,7 @@
         ],
         "asns": [
           {
-            "addresses": 35328,
+            "addresses": 35072,
             "asn": 16125,
             "name": "UAB \"Cherry Servers\""
           }
