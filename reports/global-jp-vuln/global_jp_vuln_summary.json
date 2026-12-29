@@ -1,19 +1,19 @@
 {
  "dataset": "GLOBAL_JP_VULN",
- "generated_at_utc": "2026-12-28T02:49:18Z",
+ "generated_at_utc": "2026-12-29T02:48:50Z",
  "window": {
   "days": 90,
-  "start_utc": "2026-09-29T02:49:18Z",
-  "end_utc": "2026-12-28T02:49:18Z"
+  "start_utc": "2026-09-30T02:48:50Z",
+  "end_utc": "2026-12-29T02:48:50Z"
  },
  "blacklist": {
   "confidenceMinimum": 75,
   "limit": 100000,
   "ipVersion": 4,
-  "generated_at": "2026-12-28T02:17:19Z",
+  "generated_at": "2026-12-29T02:17:19Z",
   "entries": 100000,
   "truncated_at_tier_max": true,
-  "eligible_30d": 74189
+  "eligible_30d": 73324
  },
  "checks": {
   "selected": 9000,
@@ -21,204 +21,204 @@
   "failed": 0,
   "cache_reused": 0,
   "api_calls_check": 9001,
-  "quota_remaining": 746,
+  "quota_remaining": 747,
   "stopped_reason": null
  },
  "population": {
-  "eligible_jp_vuln": 2014,
-  "included": 1684,
-  "P1": 111,
-  "P2": 417,
-  "P3": 1156,
-  "excluded": 7316
+  "eligible_jp_vuln": 2153,
+  "included": 1824,
+  "P1": 90,
+  "P2": 463,
+  "P3": 1271,
+  "excluded": 7176
  },
  "evidence_levels": {
-  "E3": 82,
-  "E2": 83,
-  "E1": 707,
-  "E0": 812
+  "E3": 73,
+  "E2": 60,
+  "E1": 722,
+  "E0": 969
  },
  "jp_vuln_categories": {
-  "15 Hacking": 942,
-  "16 SQL Injection": 172,
-  "21 Web App Attack": 1095,
-  "23 IoT Targeted": 113
+  "15 Hacking": 1024,
+  "16 SQL Injection": 168,
+  "21 Web App Attack": 1149,
+  "23 IoT Targeted": 142
  },
  "jp_vuln_reporter_distribution": {
-  "1": 1044,
-  "2": 279,
-  "3": 127,
-  "4": 91,
-  "5+": 143
+  "1": 1119,
+  "2": 340,
+  "3": 149,
+  "4": 79,
+  "5+": 137
  },
  "research_scanners": {
-  "flagged": 1214,
-  "high_confidence_excluded": 1120,
+  "flagged": 1045,
+  "high_confidence_excluded": 952,
   "by_name": {
-   "BitSight": 34,
-   "名称に scanner を含む": 60,
-   "LeakIX": 6,
-   "Stretchoid": 129,
-   "Censys": 36,
-   "BinaryEdge": 528,
-   "Driftnet / internet-measurement.com": 134,
+   "BitSight": 31,
+   "名称に scanner を含む": 62,
+   "LeakIX": 10,
+   "Stretchoid": 105,
+   "Shadowserver Foundation": 116,
+   "Censys": 51,
+   "BinaryEdge": 402,
+   "Driftnet / internet-measurement.com": 117,
+   "Shodan": 6,
    "ipip.net": 7,
-   "Shadowserver Foundation": 125,
-   "Shodan": 16,
-   "CriminalIP": 6,
-   "Alpha Strike Labs": 129,
-   "大学等の研究スキャン": 4
+   "CriminalIP": 4,
+   "大学等の研究スキャン": 1,
+   "Alpha Strike Labs": 133
   }
  },
- "exploited_host_ips": 21,
+ "exploited_host_ips": 36,
  "top_countries": [
   [
    "US",
-   479
-  ],
-  [
-   "SG",
-   145
+   418
   ],
   [
    "NL",
-   144
-  ],
-  [
-   "CN",
-   134
-  ],
-  [
-   "BE",
-   116
+   201
   ],
   [
    "DE",
-   82
+   123
   ],
   [
-   "IN",
-   41
+   "CN",
+   115
+  ],
+  [
+   "SG",
+   104
+  ],
+  [
+   "BE",
+   85
   ],
   [
    "FR",
-   40
-  ],
-  [
-   "PK",
-   38
+   57
   ],
   [
    "HK",
-   29
-  ],
-  [
-   "JP",
-   28
-  ],
-  [
-   "GB",
-   26
-  ],
-  [
-   "BR",
-   24
-  ],
-  [
-   "RU",
-   24
+   56
   ],
   [
    "KR",
-   21
+   44
+  ],
+  [
+   "PK",
+   36
+  ],
+  [
+   "BR",
+   35
+  ],
+  [
+   "GB",
+   30
+  ],
+  [
+   "ID",
+   29
+  ],
+  [
+   "IN",
+   29
+  ],
+  [
+   "RU",
+   27
   ]
  ],
  "top_isp": [
   [
    "Google LLC",
-   192
-  ],
-  [
-   "DigitalOcean, LLC",
-   92
-  ],
-  [
-   "VPN Consumer Singapore, Republic of Singapore",
-   52
-  ],
-  [
-   "Cloudflare, Inc.",
-   48
-  ],
-  [
-   "Microsoft Corporation",
-   46
-  ],
-  [
-   "Tencent Building, Kejizhongyi Avenue",
-   38
-  ],
-  [
-   "Amazon Data Services Northern Virginia",
-   36
-  ],
-  [
-   "Linode",
-   32
+   120
   ],
   [
    "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   30
+   75
   ],
   [
-   "Microsoft Limited",
-   23
+   "DigitalOcean, LLC",
+   72
+  ],
+  [
+   "Tencent Building, Kejizhongyi Avenue",
+   54
+  ],
+  [
+   "Cloudflare, Inc.",
+   52
+  ],
+  [
+   "Microsoft Corporation",
+   51
   ],
   [
    "Alibaba Cloud LLC",
-   23
+   49
   ],
   [
-   "Amazon Technologies Inc.",
+   "Linode",
+   34
+  ],
+  [
+   "Alibaba Cloud - US",
+   31
+  ],
+  [
+   "VPN Consumer Singapore, Republic of Singapore",
+   22
+  ],
+  [
+   "Korea Telecom",
    21
   ],
   [
    "Contabo GmbH",
-   19
+   20
   ],
   [
-   "Alibaba Cloud (Singapore) Private Limited",
+   "LLC VASH KREDIT BANK",
    18
   ],
   [
-   "INAP-AMS-1",
-   17
+   "SURF B.V.",
+   16
+  ],
+  [
+   "Amazon Data Services Northern Virginia",
+   16
   ]
  ],
  "top_usage_type": [
   [
    "Data Center/Web Hosting/Transit",
-   1300
+   1288
   ],
   [
    "Fixed Line ISP",
-   356
+   490
   ],
   [
    "University/College/School",
-   12
+   24
   ],
   [
    "Commercial",
-   7
+   12
   ],
   [
    "Mobile ISP",
-   7
+   5
   ],
   [
    "Content Delivery Network",
-   1
+   4
   ],
   [
    "Government",
@@ -226,18 +226,20 @@
   ]
  ],
  "exclusion_reasons": {
-  "既知研究スキャナ（LeakIX）": 6,
-  "既知研究スキャナ（Stretchoid）": 71,
-  "既知研究スキャナ（Censys）": 32,
-  "既知研究スキャナ（BinaryEdge）": 65,
-  "既知研究スキャナ（Driftnet / internet-measurement.com）": 103,
-  "既知研究スキャナ（ipip.net）": 4,
-  "既知研究スキャナ（Shadowserver Foundation）": 36,
-  "既知研究スキャナ（Shodan）": 12,
-  "既知研究スキャナ（CriminalIP）": 1,
-  "日本報告が走査・総当たりのみで脆弱性カテゴリなし": 2456,
-  "日本からの報告なし": 4491,
-  "日本報告に脆弱性カテゴリなし": 39
+  "既知研究スキャナ（LeakIX）": 10,
+  "既知研究スキャナ（Stretchoid）": 66,
+  "既知研究スキャナ（Shadowserver Foundation）": 51,
+  "既知研究スキャナ（Censys）": 42,
+  "既知研究スキャナ（BinaryEdge）": 47,
+  "既知研究スキャナ（Driftnet / internet-measurement.com）": 102,
+  "既知研究スキャナ（Shodan）": 3,
+  "既知研究スキャナ（ipip.net）": 3,
+  "既知研究スキャナ（CriminalIP）": 3,
+  "既知研究スキャナ（大学等の研究スキャン）": 1,
+  "既知研究スキャナ（Alpha Strike Labs）": 1,
+  "日本からの報告なし": 4030,
+  "日本報告が走査・総当たりのみで脆弱性カテゴリなし": 2784,
+  "日本報告に脆弱性カテゴリなし": 33
  },
  "config": {
   "DATASET": "GLOBAL_JP_VULN",
