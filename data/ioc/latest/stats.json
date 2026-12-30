@@ -144,7 +144,7 @@
           "APT28",
           "Sandworm Team"
         ],
-        "addresses": 4096,
+        "addresses": 3840,
         "asn": 60602,
         "cc": "MD",
         "hosting_ratio": 1,
@@ -200,7 +200,7 @@
           "Volt Typhoon",
           "Webworm"
         ],
-        "addresses": 1602560,
+        "addresses": 1605120,
         "asn": 20473,
         "cc": "US",
         "name": "The Constant Company, LLC"
@@ -332,7 +332,7 @@
           "Void Balaur",
           "Wizard Spider"
         ],
-        "addresses": 4672000,
+        "addresses": 4673536,
         "asn": 16276,
         "cc": "FR",
         "name": "OVH SAS"
@@ -407,7 +407,7 @@
           "UAT-11988",
           "Void Balaur"
         ],
-        "addresses": 218820096,
+        "addresses": 218832640,
         "asn": 16509,
         "cc": "US",
         "name": "Amazon.com, Inc."
@@ -430,7 +430,7 @@
           "UNC5174",
           "UNC7017"
         ],
-        "addresses": 11609600,
+        "addresses": 11618816,
         "asn": 45102,
         "cc": "US",
         "name": "Alibaba (US) Technology Co., Ltd."
@@ -469,7 +469,7 @@
           "UNC5174",
           "Winnti Group"
         ],
-        "addresses": 1553664,
+        "addresses": 1551872,
         "asn": 13335,
         "cc": "US",
         "name": "Cloudflare, Inc."
@@ -505,7 +505,7 @@
           "UAT-6275",
           "UAT-8302"
         ],
-        "addresses": 105984,
+        "addresses": 106240,
         "asn": 154177,
         "cc": "HK",
         "name": "LIGHT NODE LIMITED"
@@ -523,7 +523,7 @@
           "Storm-0940",
           "The Gentlemen"
         ],
-        "addresses": 1199872,
+        "addresses": 1200640,
         "asn": 212238,
         "cc": "GB",
         "name": "Datacamp Limited"
@@ -557,7 +557,7 @@
           "Patchwork",
           "Pepesoft"
         ],
-        "addresses": 245248,
+        "addresses": 244736,
         "asn": 396356,
         "cc": "US",
         "name": "Latitude.sh"
@@ -573,7 +573,7 @@
           "Qilin",
           "TAG-83"
         ],
-        "addresses": 496896,
+        "addresses": 488960,
         "asn": 29802,
         "cc": "US",
         "name": "HIVELOCITY, Inc."
@@ -589,7 +589,7 @@
           "Nie",
           "UNG0002"
         ],
-        "addresses": 12758784,
+        "addresses": 12757760,
         "asn": 45090,
         "cc": "CN",
         "name": "Tencent Cloud"
@@ -629,7 +629,7 @@
     ],
     "multi_actor": 250,
     "multi_actor_small": 8,
-    "small": 358,
+    "small": 360,
     "top": [
       {
         "actors": [
@@ -754,14 +754,14 @@
         "shared_hosting": false
       }
     ],
-    "total": 1711
+    "total": 1710
   },
   "coverage": {
     "abuseipdb": {
       "by_stage": {
         "1": {
-          "done": 1145,
-          "target": 1145
+          "done": 1146,
+          "target": 1146
         },
         "2": {
           "done": 805,
@@ -772,70 +772,70 @@
           "target": 6312
         }
       },
-      "done": 8263,
+      "done": 8264,
       "ratio": 1,
-      "target": 8262
+      "target": 8263
     },
     "newest_fetch": null,
     "oldest_fetch": null,
     "virustotal": {
       "by_stage": {
         "1": {
-          "done": 8254,
-          "target": 8254
+          "done": 8272,
+          "target": 8272
         },
         "2": {
           "done": 805,
           "target": 805
         },
         "3": {
-          "done": 7086,
-          "target": 7086
+          "done": 7102,
+          "target": 7102
         },
         "4": {
-          "done": 7725,
-          "target": 7725
+          "done": 7729,
+          "target": 7729
         },
         "5": {
-          "done": 8899,
-          "target": 8899
+          "done": 8903,
+          "target": 8903
         },
         "6": {
-          "done": 2849,
-          "target": 2849
+          "done": 2851,
+          "target": 2851
         }
       },
-      "done": 35619,
-      "known": 31004,
+      "done": 35663,
+      "known": 31030,
       "ratio": 1,
-      "target": 35618,
-      "unknown": 4615
+      "target": 35662,
+      "unknown": 4633
     }
   },
   "entities": {
     "actor": 399,
     "campaign": 17,
     "case": 518,
-    "malware": 687
+    "malware": 689
   },
   "from": {
-    "collected_at": "2026-12-28T00:03:45.622Z",
+    "collected_at": "2026-12-30T00:04:13.137Z",
     "week": "2026-W53"
   },
   "iocs": {
     "by_type": {
-      "ioc.domain": 11516,
+      "ioc.domain": 11522,
       "ioc.email": 268,
       "ioc.endpoint": 317,
-      "ioc.ipv4": 8192,
+      "ioc.ipv4": 8193,
       "ioc.ipv6": 79,
       "ioc.md5": 3120,
       "ioc.sha1": 1725,
-      "ioc.sha256": 6305,
+      "ioc.sha256": 6335,
       "ioc.sha512": 16,
-      "ioc.url": 4720
+      "ioc.url": 4727
     },
-    "dated": 20628,
+    "dated": 20672,
     "excluded": {
       "bogon": 3,
       "malformed": 30,
@@ -843,8 +843,8 @@
       "popular": 173,
       "sample_reported": 1
     },
-    "total": 36258,
-    "usable": 36046
+    "total": 36302,
+    "usable": 36090
   },
   "options": {
     "asn_max_addresses": 4096,
@@ -873,7 +873,7 @@
         "imphash": 38,
         "ioc": 75,
         "jarm": 1291,
-        "registered": 1500,
+        "registered": 1502,
         "registrable": 66,
         "resolution": 2,
         "signer": 9,
@@ -881,7 +881,7 @@
         "vhash": 37
       },
       "identical_sets": 5,
-      "pairs": 2692,
+      "pairs": 2694,
       "top": [
         {
           "a": "APT29 sub-cluster",
@@ -1043,7 +1043,8 @@
               "28d28d28d00000000042d42d000000592e3a5efc1c92ee4819fe43787a9444"
             ],
             "registered": [
-              "2025-09-22"
+              "2025-09-22",
+              "2026-08-27"
             ],
             "signer": [
               "Dell Inc.; VeriSign Class 3 Code Signing 2004 CA; VeriSign Class 3 Public Primary CA"
@@ -1052,8 +1053,8 @@
               "014066551d15165e1iz1yz"
             ]
           },
-          "ratio": 0.034,
-          "shared": 38,
+          "ratio": 0.035,
+          "shared": 39,
           "strength": 32,
           "via": [
             "family",
@@ -1447,7 +1448,7 @@
           ]
         }
       ],
-      "weak_only": 2565
+      "weak_only": 2567
     },
     "campaign": {
       "by_via": {
@@ -1987,9 +1988,9 @@
         "family": 225,
         "filename": 54,
         "imphash": 49,
-        "ioc": 103,
-        "jarm": 773,
-        "registered": 1417,
+        "ioc": 104,
+        "jarm": 778,
+        "registered": 1422,
         "registrable": 93,
         "resolution": 1,
         "signer": 6,
@@ -1997,7 +1998,7 @@
         "vhash": 54
       },
       "identical_sets": 10,
-      "pairs": 2435,
+      "pairs": 2446,
       "top": [
         {
           "a": "MiniFast",
@@ -2502,7 +2503,7 @@
           ]
         }
       ],
-      "weak_only": 2263
+      "weak_only": 2273
     }
   },
   "schema": 1,
@@ -2518,7 +2519,7 @@
         ],
         "asns": [
           {
-            "addresses": 105984,
+            "addresses": 106240,
             "asn": 154177,
             "name": "LIGHT NODE LIMITED"
           }
@@ -2556,7 +2557,7 @@
         ],
         "asns": [
           {
-            "addresses": 245248,
+            "addresses": 244736,
             "asn": 396356,
             "name": "Latitude.sh"
           }
@@ -2681,7 +2682,7 @@
         ],
         "asns": [
           {
-            "addresses": 119552,
+            "addresses": 119808,
             "asn": 49981,
             "name": "WorldStream B.V."
           }
@@ -2717,7 +2718,7 @@
         ],
         "asns": [
           {
-            "addresses": 35072,
+            "addresses": 34048,
             "asn": 16125,
             "name": "UAB \"Cherry Servers\""
           }
@@ -2754,7 +2755,7 @@
         ],
         "asns": [
           {
-            "addresses": 71936,
+            "addresses": 72448,
             "asn": 43513,
             "name": "Sia Nano IT"
           }
@@ -2943,12 +2944,12 @@
           "span_days": 6285
         },
         {
-          "dated": 598,
+          "dated": 600,
           "first": "2009-12-15",
-          "iocs": 1237,
-          "last": "2026-10-21",
+          "iocs": 1256,
+          "last": "2026-12-23",
           "name": "Lazarus",
-          "span_days": 6154
+          "span_days": 6217
         },
         {
           "dated": 431,
@@ -3163,13 +3164,13 @@
       ],
       "with_dates": 11
     },
-    "dated": 11377,
+    "dated": 11396,
     "index_lag": {
-      "ahead": 1130,
+      "ahead": 1131,
       "median_days": 36,
       "p25_days": 0,
-      "p75_days": 138,
-      "pairs": 6913
+      "p75_days": 137,
+      "pairs": 6932
     }
   },
   "tool": "tools/ioc/stats.mjs",
@@ -3249,7 +3250,7 @@
         }
       ]
     },
-    "clean": 3946,
+    "clean": 3949,
     "disagreement": {
       "samples": [
         {
@@ -3390,7 +3391,7 @@
       ],
       "total": 889
     },
-    "malicious": 26206,
-    "unknown": 4615
+    "malicious": 26229,
+    "unknown": 4633
   }
 }
