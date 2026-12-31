@@ -555,6 +555,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:APT28",
+      "strength": 3,
+      "target": "actor:Cloverworm",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.063,
       "shared": 4,
       "source": "actor:APT28",
@@ -2230,6 +2242,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:APT29",
+      "strength": 3,
+      "target": "actor:Cloverworm",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.046,
       "shared": 15,
       "source": "actor:APT29",
@@ -2890,7 +2914,7 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.017,
+      "ratio": 0.016,
       "shared": 4,
       "source": "actor:APT29",
       "strength": 6,
@@ -3675,6 +3699,17 @@
         "jarm"
       ],
       "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:APT37",
+      "strength": 5,
+      "target": "actor:Cloverworm",
+      "via": [
+        "asn"
+      ]
     },
     {
       "kind": "actor",
@@ -4576,6 +4611,19 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.25,
+      "shared": 18,
+      "source": "actor:APT38",
+      "strength": 13,
+      "target": "actor:Cloverworm",
+      "via": [
+        "ioc",
+        "registered",
+        "registrable"
+      ]
+    },
+    {
+      "kind": "actor",
       "ratio": 0.009,
       "shared": 3,
       "source": "actor:APT38",
@@ -4583,18 +4631,6 @@
       "target": "actor:Cytrox",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.005,
-      "shared": 1,
-      "source": "actor:APT38",
-      "strength": 2,
-      "target": "actor:DPRK IT Worker Schemes",
-      "via": [
-        "family"
       ],
       "weak_only": true
     },
@@ -4758,8 +4794,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.048,
-      "shared": 7,
+      "ratio": 0.041,
+      "shared": 6,
       "source": "actor:APT38",
       "strength": 6,
       "target": "actor:GreyVibe",
@@ -4857,8 +4893,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.038,
-      "shared": 2,
+      "ratio": 0.019,
+      "shared": 1,
       "source": "actor:APT38",
       "strength": 3,
       "target": "actor:Jewelbug",
@@ -4869,8 +4905,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.1,
-      "shared": 6,
+      "ratio": 0.083,
+      "shared": 5,
       "source": "actor:APT38",
       "strength": 3,
       "target": "actor:KongTuke",
@@ -4906,13 +4942,12 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.006,
-      "shared": 2,
+      "ratio": 0.003,
+      "shared": 1,
       "source": "actor:APT38",
-      "strength": 3,
+      "strength": 1,
       "target": "actor:Lazarus",
       "via": [
-        "family",
         "jarm"
       ],
       "weak_only": true
@@ -5082,18 +5117,6 @@
       "target": "actor:Poisson",
       "via": [
         "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.059,
-      "shared": 1,
-      "source": "actor:APT38",
-      "strength": 2,
-      "target": "actor:PolinRider",
-      "via": [
-        "family"
       ],
       "weak_only": true
     },
@@ -5365,18 +5388,6 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.011,
-      "shared": 1,
-      "source": "actor:APT38",
-      "strength": 3,
-      "target": "actor:TeamPCP",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 0.097,
       "shared": 6,
       "source": "actor:APT38",
@@ -5389,8 +5400,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.023,
-      "shared": 2,
+      "ratio": 0.011,
+      "shared": 1,
       "source": "actor:APT38",
       "strength": 3,
       "target": "actor:The Gentlemen",
@@ -5461,18 +5472,6 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.143,
-      "shared": 1,
-      "source": "actor:APT38",
-      "strength": 3,
-      "target": "actor:UAT-11795",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 0.2,
       "shared": 1,
       "source": "actor:APT38",
@@ -5497,8 +5496,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.048,
-      "shared": 2,
+      "ratio": 0.024,
+      "shared": 1,
       "source": "actor:APT38",
       "strength": 3,
       "target": "actor:UNC4899",
@@ -7002,6 +7001,18 @@
       "shared": 1,
       "source": "actor:APT44 subcluster",
       "strength": 3,
+      "target": "actor:Cloverworm",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.048,
+      "shared": 1,
+      "source": "actor:APT44 subcluster",
+      "strength": 3,
       "target": "actor:GTG-50014",
       "via": [
         "registered"
@@ -7063,6 +7074,18 @@
       "source": "actor:Adception",
       "strength": 3,
       "target": "actor:Chatty Spider",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.091,
+      "shared": 1,
+      "source": "actor:Adception",
+      "strength": 3,
+      "target": "actor:Cloverworm",
       "via": [
         "registered"
       ],
@@ -9372,6 +9395,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:BITTER",
+      "strength": 3,
+      "target": "actor:Cloverworm",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.016,
       "shared": 1,
       "source": "actor:BITTER",
@@ -10374,6 +10409,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:BadMagic",
+      "strength": 3,
+      "target": "actor:Cloverworm",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.003,
       "shared": 1,
       "source": "actor:BadMagic",
@@ -10386,33 +10433,20 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.003,
+      "ratio": 0.02,
       "shared": 1,
       "source": "actor:BadMagic",
-      "strength": 1,
-      "target": "actor:Flax Typhoon",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.041,
-      "shared": 2,
-      "source": "actor:BadMagic",
-      "strength": 4,
+      "strength": 3,
       "target": "actor:GTG-20006",
       "via": [
-        "jarm",
         "registered"
       ],
       "weak_only": true
     },
     {
       "kind": "actor",
-      "ratio": 0.033,
-      "shared": 11,
+      "ratio": 0.03,
+      "shared": 10,
       "source": "actor:BadMagic",
       "strength": 2,
       "target": "actor:Gamaredon",
@@ -10424,13 +10458,12 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.014,
-      "shared": 2,
+      "ratio": 0.007,
+      "shared": 1,
       "source": "actor:BadMagic",
-      "strength": 4,
+      "strength": 3,
       "target": "actor:GreyVibe",
       "via": [
-        "jarm",
         "registered"
       ],
       "weak_only": true
@@ -10456,30 +10489,6 @@
       "target": "actor:Lazarus",
       "via": [
         "filename",
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.016,
-      "shared": 1,
-      "source": "actor:BadMagic",
-      "strength": 1,
-      "target": "actor:Load",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.016,
-      "shared": 1,
-      "source": "actor:BadMagic",
-      "strength": 1,
-      "target": "actor:Mine campaign",
-      "via": [
         "jarm"
       ],
       "weak_only": true
@@ -10530,18 +10539,6 @@
       "target": "actor:SourTrade",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:BadMagic",
-      "strength": 1,
-      "target": "actor:The White Company",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -11161,6 +11158,18 @@
       "target": "actor:Charming Kitten",
       "via": [
         "jarm",
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.028,
+      "shared": 2,
+      "source": "actor:Callisto Group",
+      "strength": 3,
+      "target": "actor:Cloverworm",
+      "via": [
         "registered"
       ],
       "weak_only": true
@@ -13351,6 +13360,18 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.018,
+      "shared": 1,
+      "source": "actor:Chatty Spider",
+      "strength": 3,
+      "target": "actor:Cloverworm",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.036,
       "shared": 2,
       "source": "actor:Chatty Spider",
@@ -13799,6 +13820,477 @@
     },
     {
       "kind": "actor",
+      "ratio": 0.028,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Cytrox",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Darkhotel",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Earth Sirrush",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.04,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Exilware",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.019,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Famous Chollima",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.02,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:FrostyNeighbor",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:GOFFEE",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.02,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:GTG-20006",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.061,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:GTG-50014",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.069,
+      "shared": 5,
+      "source": "actor:Cloverworm",
+      "strength": 4,
+      "target": "actor:Gamaredon",
+      "via": [
+        "jarm",
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.2,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Golden Chickens",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.042,
+      "shared": 3,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:GreyVibe",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.042,
+      "shared": 3,
+      "source": "actor:Cloverworm",
+      "strength": 4,
+      "target": "actor:Inception",
+      "via": [
+        "jarm",
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.019,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 1,
+      "target": "actor:Jewelbug",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.017,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:KongTuke",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Konni",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.042,
+      "shared": 3,
+      "source": "actor:Cloverworm",
+      "strength": 9,
+      "target": "actor:Lazarus",
+      "via": [
+        "asn",
+        "jarm",
+        "registered"
+      ]
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.028,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Myxa VPN",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.2,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:O-UNC-066",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.028,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:PasteSwitch",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.069,
+      "shared": 5,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Patchwork",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.023,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Rognar",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.1,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Shai-Hulud 2.0 operators",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 1,
+      "target": "actor:SideCopy",
+      "via": [
+        "jarm"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:SilkParasite",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.028,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Silver Fox",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.028,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:SourTrade",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:StormBamboo",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.045,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:TA4922",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.026,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:TAG-195",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.016,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:The Com",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.028,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:Transparent Tribe",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.048,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:UAC-0145",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.143,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:UAT-11795",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.015,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:UNC5174",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.014,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:UNC6671",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.038,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:UNK_LateNight",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.042,
+      "shared": 1,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:UNK_QuietRacket",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.111,
+      "shared": 2,
+      "source": "actor:Cloverworm",
+      "strength": 3,
+      "target": "actor:bossai",
+      "via": [
+        "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
       "ratio": 0.032,
       "shared": 2,
       "source": "actor:Confucius",
@@ -14218,8 +14710,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.068,
-      "shared": 22,
+      "ratio": 0.071,
+      "shared": 23,
       "source": "actor:Cytrox",
       "strength": 4,
       "target": "actor:Gamaredon",
@@ -15182,13 +15674,12 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.037,
-      "shared": 7,
+      "ratio": 0.032,
+      "shared": 6,
       "source": "actor:DPRK IT Worker Schemes",
-      "strength": 6,
+      "strength": 4,
       "target": "actor:Lazarus",
       "via": [
-        "family",
         "jarm",
         "registered"
       ],
@@ -15228,18 +15719,6 @@
       "target": "actor:PasteSwitch",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.059,
-      "shared": 1,
-      "source": "actor:DPRK IT Worker Schemes",
-      "strength": 2,
-      "target": "actor:PolinRider",
-      "via": [
-        "family"
       ],
       "weak_only": true
     },
@@ -18020,8 +18499,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.041,
-      "shared": 2,
+      "ratio": 0.02,
+      "shared": 1,
       "source": "actor:Flax Typhoon",
       "strength": 1,
       "target": "actor:GTG-20006",
@@ -18032,8 +18511,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.011,
-      "shared": 9,
+      "ratio": 0.01,
+      "shared": 8,
       "source": "actor:Flax Typhoon",
       "strength": 4,
       "target": "actor:Gamaredon",
@@ -18062,18 +18541,6 @@
       "source": "actor:Flax Typhoon",
       "strength": 1,
       "target": "actor:GhostAction",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.007,
-      "shared": 1,
-      "source": "actor:Flax Typhoon",
-      "strength": 1,
-      "target": "actor:GreyVibe",
       "via": [
         "jarm"
       ],
@@ -18190,8 +18657,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.031,
-      "shared": 2,
+      "ratio": 0.016,
+      "shared": 1,
       "source": "actor:Flax Typhoon",
       "strength": 1,
       "target": "actor:Load",
@@ -18214,8 +18681,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.031,
-      "shared": 2,
+      "ratio": 0.016,
+      "shared": 1,
       "source": "actor:Flax Typhoon",
       "strength": 1,
       "target": "actor:Mine campaign",
@@ -18478,8 +18945,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.048,
-      "shared": 2,
+      "ratio": 0.024,
+      "shared": 1,
       "source": "actor:Flax Typhoon",
       "strength": 1,
       "target": "actor:The White Company",
@@ -19530,8 +19997,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.041,
-      "shared": 2,
+      "ratio": 0.02,
+      "shared": 1,
       "source": "actor:GTG-20006",
       "strength": 1,
       "target": "actor:Gamaredon",
@@ -19542,13 +20009,12 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.041,
-      "shared": 2,
+      "ratio": 0.02,
+      "shared": 1,
       "source": "actor:GTG-20006",
-      "strength": 4,
+      "strength": 3,
       "target": "actor:GreyVibe",
       "via": [
-        "jarm",
         "registered"
       ],
       "weak_only": true
@@ -19574,30 +20040,6 @@
       "target": "actor:KongTuke",
       "via": [
         "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.02,
-      "shared": 1,
-      "source": "actor:GTG-20006",
-      "strength": 1,
-      "target": "actor:Load",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.02,
-      "shared": 1,
-      "source": "actor:GTG-20006",
-      "strength": 1,
-      "target": "actor:Mine campaign",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -19776,18 +20218,6 @@
       "source": "actor:GTG-20006",
       "strength": 1,
       "target": "actor:TAG-195",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:GTG-20006",
-      "strength": 1,
-      "target": "actor:The White Company",
       "via": [
         "jarm"
       ],
@@ -20420,13 +20850,12 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.014,
-      "shared": 2,
+      "ratio": 0.007,
+      "shared": 1,
       "source": "actor:Gamaredon",
-      "strength": 4,
+      "strength": 3,
       "target": "actor:GreyVibe",
       "via": [
-        "jarm",
         "registered"
       ],
       "weak_only": true
@@ -20585,8 +21014,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.031,
-      "shared": 2,
+      "ratio": 0.016,
+      "shared": 1,
       "source": "actor:Gamaredon",
       "strength": 1,
       "target": "actor:Load",
@@ -20644,8 +21073,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.031,
-      "shared": 2,
+      "ratio": 0.016,
+      "shared": 1,
       "source": "actor:Gamaredon",
       "strength": 1,
       "target": "actor:Mine campaign",
@@ -20952,7 +21381,7 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.017,
+      "ratio": 0.016,
       "shared": 4,
       "source": "actor:Gamaredon",
       "strength": 6,
@@ -21053,8 +21482,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.095,
-      "shared": 4,
+      "ratio": 0.071,
+      "shared": 3,
       "source": "actor:Gamaredon",
       "strength": 1,
       "target": "actor:The White Company",
@@ -22126,8 +22555,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.038,
-      "shared": 2,
+      "ratio": 0.019,
+      "shared": 1,
       "source": "actor:GreyVibe",
       "strength": 3,
       "target": "actor:Jewelbug",
@@ -22138,8 +22567,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.033,
-      "shared": 2,
+      "ratio": 0.017,
+      "shared": 1,
       "source": "actor:GreyVibe",
       "strength": 3,
       "target": "actor:KongTuke",
@@ -22159,30 +22588,6 @@
         "family",
         "registered",
         "registrable"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.016,
-      "shared": 1,
-      "source": "actor:GreyVibe",
-      "strength": 1,
-      "target": "actor:Load",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.016,
-      "shared": 1,
-      "source": "actor:GreyVibe",
-      "strength": 1,
-      "target": "actor:Mine campaign",
-      "via": [
-        "jarm"
       ],
       "weak_only": true
     },
@@ -22423,42 +22828,6 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.011,
-      "shared": 1,
-      "source": "actor:GreyVibe",
-      "strength": 3,
-      "target": "actor:TeamPCP",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.011,
-      "shared": 1,
-      "source": "actor:GreyVibe",
-      "strength": 3,
-      "target": "actor:The Gentlemen",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:GreyVibe",
-      "strength": 1,
-      "target": "actor:The White Company",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 0.007,
       "shared": 1,
       "source": "actor:GreyVibe",
@@ -22509,8 +22878,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.286,
-      "shared": 2,
+      "ratio": 0.143,
+      "shared": 1,
       "source": "actor:GreyVibe",
       "strength": 3,
       "target": "actor:UAT-11795",
@@ -22557,8 +22926,8 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.048,
-      "shared": 2,
+      "ratio": 0.024,
+      "shared": 1,
       "source": "actor:GreyVibe",
       "strength": 3,
       "target": "actor:UNC4899",
@@ -22781,6 +23150,18 @@
       "target": "actor:Rognar",
       "via": [
         "registered"
+      ],
+      "weak_only": true
+    },
+    {
+      "kind": "actor",
+      "ratio": 0.029,
+      "shared": 1,
+      "source": "actor:Head Mare",
+      "strength": 2,
+      "target": "actor:Silver Fox",
+      "via": [
+        "family"
       ],
       "weak_only": true
     },
@@ -24067,14 +24448,13 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.038,
-      "shared": 2,
+      "ratio": 0.019,
+      "shared": 1,
       "source": "actor:Jewelbug",
-      "strength": 4,
+      "strength": 1,
       "target": "actor:KongTuke",
       "via": [
-        "jarm",
-        "registered"
+        "jarm"
       ],
       "weak_only": true
     },
@@ -24166,30 +24546,6 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.019,
-      "shared": 1,
-      "source": "actor:Jewelbug",
-      "strength": 3,
-      "target": "actor:TeamPCP",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.019,
-      "shared": 1,
-      "source": "actor:Jewelbug",
-      "strength": 3,
-      "target": "actor:The Gentlemen",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 1,
       "shared": 1,
       "source": "actor:Jewelbug",
@@ -24219,18 +24575,6 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.143,
-      "shared": 1,
-      "source": "actor:Jewelbug",
-      "strength": 3,
-      "target": "actor:UAT-11795",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 0.056,
       "shared": 1,
       "source": "actor:Jewelbug",
@@ -24238,18 +24582,6 @@
       "target": "actor:UAT-8302",
       "via": [
         "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:Jewelbug",
-      "strength": 3,
-      "target": "actor:UNC4899",
-      "via": [
-        "registered"
       ],
       "weak_only": true
     },
@@ -24524,30 +24856,6 @@
       "shared": 1,
       "source": "actor:KongTuke",
       "strength": 3,
-      "target": "actor:TeamPCP",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.017,
-      "shared": 1,
-      "source": "actor:KongTuke",
-      "strength": 3,
-      "target": "actor:The Gentlemen",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.017,
-      "shared": 1,
-      "source": "actor:KongTuke",
-      "strength": 3,
       "target": "actor:Tortoiseshell",
       "via": [
         "registered"
@@ -24568,35 +24876,11 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.143,
-      "shared": 1,
-      "source": "actor:KongTuke",
-      "strength": 3,
-      "target": "actor:UAT-11795",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 0.036,
       "shared": 1,
       "source": "actor:KongTuke",
       "strength": 3,
       "target": "actor:UNC1151",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:KongTuke",
-      "strength": 3,
-      "target": "actor:UNC4899",
       "via": [
         "registered"
       ],
@@ -24853,7 +25137,7 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.013,
+      "ratio": 0.012,
       "shared": 3,
       "source": "actor:Konni",
       "strength": 4,
@@ -25380,18 +25664,6 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.059,
-      "shared": 1,
-      "source": "actor:Lazarus",
-      "strength": 2,
-      "target": "actor:PolinRider",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 0.063,
       "shared": 1,
       "source": "actor:Lazarus",
@@ -25490,7 +25762,7 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.013,
+      "ratio": 0.012,
       "shared": 3,
       "source": "actor:Lazarus",
       "strength": 4,
@@ -26090,18 +26362,6 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:Load",
-      "strength": 1,
-      "target": "actor:The White Company",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
       "ratio": 0.016,
       "shared": 1,
       "source": "actor:Load",
@@ -26275,18 +26535,6 @@
       "source": "actor:Mine campaign",
       "strength": 1,
       "target": "actor:Sandworm Team",
-      "via": [
-        "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:Mine campaign",
-      "strength": 1,
-      "target": "actor:The White Company",
       "via": [
         "jarm"
       ],
@@ -31439,18 +31687,6 @@
       "shared": 1,
       "source": "actor:TeamPCP",
       "strength": 3,
-      "target": "actor:The Gentlemen",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.011,
-      "shared": 1,
-      "source": "actor:TeamPCP",
-      "strength": 3,
       "target": "actor:Tortoiseshell",
       "via": [
         "registered"
@@ -31459,26 +31695,13 @@
     },
     {
       "kind": "actor",
-      "ratio": 0.286,
-      "shared": 2,
-      "source": "actor:TeamPCP",
-      "strength": 4,
-      "target": "actor:UAT-11795",
-      "via": [
-        "jarm",
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
+      "ratio": 0.143,
       "shared": 1,
       "source": "actor:TeamPCP",
-      "strength": 3,
-      "target": "actor:UNC4899",
+      "strength": 1,
+      "target": "actor:UAT-11795",
       "via": [
-        "registered"
+        "jarm"
       ],
       "weak_only": true
     },
@@ -31659,30 +31882,6 @@
       "source": "actor:The Com",
       "strength": 3,
       "target": "actor:terminalfix",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.143,
-      "shared": 1,
-      "source": "actor:The Gentlemen",
-      "strength": 3,
-      "target": "actor:UAT-11795",
-      "via": [
-        "registered"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.024,
-      "shared": 1,
-      "source": "actor:The Gentlemen",
-      "strength": 3,
-      "target": "actor:UNC4899",
       "via": [
         "registered"
       ],
@@ -32078,18 +32277,6 @@
       "target": "actor:UNK_QuietRacket",
       "via": [
         "jarm"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "actor",
-      "ratio": 0.143,
-      "shared": 1,
-      "source": "actor:UAT-11795",
-      "strength": 3,
-      "target": "actor:UNC4899",
-      "via": [
-        "registered"
       ],
       "weak_only": true
     },
@@ -47381,30 +47568,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:ClientHub",
-      "strength": 2,
-      "target": "malware:NukeSped",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.25,
-      "shared": 1,
-      "source": "malware:ClientHub",
-      "strength": 2,
-      "target": "malware:PolinRider",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.091,
       "shared": 1,
       "source": "malware:ClipBanker",
@@ -53415,17 +53578,6 @@
         "jarm"
       ],
       "weak_only": true
-    },
-    {
-      "kind": "malware",
-      "ratio": 0.071,
-      "shared": 1,
-      "source": "malware:FlyLegit",
-      "strength": 5,
-      "target": "malware:xlabs_v1",
-      "via": [
-        "subnet"
-      ]
     },
     {
       "kind": "malware",
@@ -60404,18 +60556,6 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.059,
-      "shared": 1,
-      "source": "malware:NukeSped",
-      "strength": 2,
-      "target": "malware:PolinRider",
-      "via": [
-        "family"
-      ],
-      "weak_only": true
-    },
-    {
-      "kind": "malware",
       "ratio": 0.077,
       "shared": 2,
       "source": "malware:NukeSped",
@@ -61658,7 +61798,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.5,
+      "ratio": 0.1,
       "shared": 1,
       "source": "malware:PavokwiLoader HVNC",
       "strength": 3,
@@ -64783,7 +64923,7 @@
     },
     {
       "kind": "malware",
-      "ratio": 0.96,
+      "ratio": 0.774,
       "shared": 24,
       "source": "malware:SparkRAT",
       "strength": 19,
@@ -64811,15 +64951,18 @@
     },
     {
       "kind": "malware",
-      "ratio": 1.5,
-      "shared": 3,
+      "ratio": 1.7,
+      "shared": 17,
       "source": "malware:SparkRAT",
-      "strength": 13,
+      "strength": 24,
       "target": "malware:WarmCookie",
       "via": [
+        "filename",
+        "imphash",
         "ioc",
         "registered",
-        "registrable"
+        "registrable",
+        "vhash"
       ]
     },
     {
@@ -65651,7 +65794,7 @@
       "weak_only": true
     }
   ],
-  "generated_from": "2026-12-30T00:04:13.137Z",
+  "generated_from": "2026-12-31T00:03:17.542Z",
   "nodes": [
     {
       "id": "actor:3AM ransomware affiliate",
@@ -65946,6 +66089,12 @@
       "ioc_count": 14,
       "kind": "actor",
       "name": "Clop"
+    },
+    {
+      "id": "actor:Cloverworm",
+      "ioc_count": 72,
+      "kind": "actor",
+      "name": "Cloverworm"
     },
     {
       "id": "actor:Confucius",
@@ -66578,12 +66727,6 @@
       "name": "Poisson"
     },
     {
-      "id": "actor:PolinRider",
-      "ioc_count": 17,
-      "kind": "actor",
-      "name": "PolinRider"
-    },
-    {
       "id": "actor:Poseidon",
       "ioc_count": 2,
       "kind": "actor",
@@ -66711,7 +66854,7 @@
     },
     {
       "id": "actor:Silver Fox",
-      "ioc_count": 238,
+      "ioc_count": 258,
       "kind": "actor",
       "name": "Silver Fox"
     },
@@ -68654,12 +68797,6 @@
       "name": "ClickFix"
     },
     {
-      "id": "malware:ClientHub",
-      "ioc_count": 4,
-      "kind": "malware",
-      "name": "ClientHub"
-    },
-    {
       "id": "malware:ClipBanker",
       "ioc_count": 11,
       "kind": "malware",
@@ -69932,12 +70069,6 @@
       "name": "PoisonX RAT"
     },
     {
-      "id": "malware:PolinRider",
-      "ioc_count": 17,
-      "kind": "malware",
-      "name": "PolinRider"
-    },
-    {
       "id": "malware:PollCat",
       "ioc_count": 51,
       "kind": "malware",
@@ -70365,7 +70496,7 @@
     },
     {
       "id": "malware:SparkRAT",
-      "ioc_count": 25,
+      "ioc_count": 31,
       "kind": "malware",
       "name": "SparkRAT"
     },
@@ -70617,7 +70748,7 @@
     },
     {
       "id": "malware:ValleyRAT",
-      "ioc_count": 450,
+      "ioc_count": 470,
       "kind": "malware",
       "name": "ValleyRAT"
     },
@@ -70671,7 +70802,7 @@
     },
     {
       "id": "malware:WarmCookie",
-      "ioc_count": 2,
+      "ioc_count": 10,
       "kind": "malware",
       "name": "WarmCookie"
     },

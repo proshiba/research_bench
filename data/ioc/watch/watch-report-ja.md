@@ -1,4 +1,4 @@
-# 監視クラスタの現況 — 2026-12-30
+# 監視クラスタの現況 — 2026-12-31
 
 > **この文書は Claude（AI）が自動生成したものです。人の確認を前提としてください。**
 
@@ -6,7 +6,7 @@
 
 ## 今日の変化
 
-**変化はありません。** 監視は動いており、255 IP ぶんの観測を取っています（2026-12-30）。
+**変化はありません。** 監視は動いており、255 IP ぶんの観測を取っています（2026-12-31）。
 
 ## クラスタの現況
 
@@ -52,14 +52,14 @@
 | `38.11.173.21` | artex;sub2api | 2026-11-06 | 1 / 2 | 2 | IN | Exploited Host;Web App Attack | 6 |
 | `38.11.173.22` | artex;sub2api | 2026-11-06 | 1 / 1 | 1 | IN | Web App Attack | 0 |
 | `38.11.173.107` | artex;sub2api | 2026-11-06 | 1 / 2 | 2 | IN | Exploited Host;Web App Attack | 0 |
-| `38.11.173.110` | artex;sub2api | 2026-12-28 | 1 / 1 | 1 | FR | Web App Attack | 4 |
+| `38.11.173.110` | artex;sub2api | 2026-12-28 | 1 / 1 | 1 | FR | Web App Attack | 3 |
 | `38.11.173.122` | artex;sub2api | 2026-11-06 | 1 / 1 | 1 | IN | Web App Attack | 0 |
 | `38.11.221.61` | artex;sub2api | 2026-11-06 | 1 / 2 | 2 | IN | Exploited Host;Web App Attack | 6 |
 | `38.11.221.65` | artex;sub2api | 2026-11-06 | 1 / 1 | 1 | IN | Web App Attack | 0 |
 | `38.11.221.104` | artex;sub2api | 2026-11-06 | 1 / 1 | 1 | IN | Web App Attack | 0 |
 | `38.11.221.111` | artex;sub2api | 2026-11-06 | 1 / 1 | 1 | IN | Web App Attack | 0 |
 | `198.200.59.85` | artex;recharge_host;sub2api | 2026-10-30 | 2 / 3 | 3 | MY;NL | Port Scan;Hacking;Exploited Ho | 0 |
-| `198.200.59.88` | artex;sub2api | 2026-12-05 | 1 / 1 | 1 | BR | Web App Attack | 1 |
+| `198.200.59.88` | artex;sub2api | 2026-12-05 | 1 / 1 | 1 | BR | Web App Attack | 0 |
 
 ## 本文の形（一括登録の印）
 
@@ -138,6 +138,7 @@ ARTEX では被害者側の通報が 8 IP で、閾値 10 を
 | 2026-12-28 | 255 |
 | 2026-12-29 | 255 |
 | 2026-12-30 | 255 |
+| 2026-12-31 | 255 |
 
 連日とは限りません。変化の行の「前回の観測」が、その変化をどれだけの
 間隔で見たかを示します。

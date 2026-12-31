@@ -129,6 +129,18 @@
       },
       {
         "actors": [
+          "APT38",
+          "Cloverworm"
+        ],
+        "addresses": 3328,
+        "asn": 400897,
+        "cc": "US",
+        "hosting_ratio": 1,
+        "hosting_seen": 6,
+        "name": "PETROSKY CLOUD LLC"
+      },
+      {
+        "actors": [
           "DPRK IT Worker Schemes",
           "Lazarus"
         ],
@@ -200,7 +212,7 @@
           "Volt Typhoon",
           "Webworm"
         ],
-        "addresses": 1605120,
+        "addresses": 1608960,
         "asn": 20473,
         "cc": "US",
         "name": "The Constant Company, LLC"
@@ -272,7 +284,7 @@
           "Wizard Spider",
           "XaocMail ClickFix campaign"
         ],
-        "addresses": 1643008,
+        "addresses": 1643520,
         "asn": 9009,
         "cc": "RO",
         "name": "M247 Europe SRL"
@@ -332,7 +344,7 @@
           "Void Balaur",
           "Wizard Spider"
         ],
-        "addresses": 4673536,
+        "addresses": 4673280,
         "asn": 16276,
         "cc": "FR",
         "name": "OVH SAS"
@@ -407,7 +419,7 @@
           "UAT-11988",
           "Void Balaur"
         ],
-        "addresses": 218832640,
+        "addresses": 218836736,
         "asn": 16509,
         "cc": "US",
         "name": "Amazon.com, Inc."
@@ -430,7 +442,7 @@
           "UNC5174",
           "UNC7017"
         ],
-        "addresses": 11618816,
+        "addresses": 11618560,
         "asn": 45102,
         "cc": "US",
         "name": "Alibaba (US) Technology Co., Ltd."
@@ -487,7 +499,7 @@
           "UAT-6275",
           "Videostrong Technology Co."
         ],
-        "addresses": 1108480,
+        "addresses": 1108736,
         "asn": 36352,
         "cc": "US",
         "name": "HostPapa"
@@ -523,7 +535,7 @@
           "Storm-0940",
           "The Gentlemen"
         ],
-        "addresses": 1200640,
+        "addresses": 1201152,
         "asn": 212238,
         "cc": "GB",
         "name": "Datacamp Limited"
@@ -557,7 +569,7 @@
           "Patchwork",
           "Pepesoft"
         ],
-        "addresses": 244736,
+        "addresses": 244992,
         "asn": 396356,
         "cc": "US",
         "name": "Latitude.sh"
@@ -573,7 +585,7 @@
           "Qilin",
           "TAG-83"
         ],
-        "addresses": 488960,
+        "addresses": 487168,
         "asn": 29802,
         "cc": "US",
         "name": "HIVELOCITY, Inc."
@@ -589,7 +601,7 @@
           "Nie",
           "UNG0002"
         ],
-        "addresses": 12757760,
+        "addresses": 12758784,
         "asn": 45090,
         "cc": "CN",
         "name": "Tencent Cloud"
@@ -629,8 +641,24 @@
     ],
     "multi_actor": 250,
     "multi_actor_small": 8,
-    "small": 360,
+    "small": 362,
     "top": [
+      {
+        "actors": [
+          "APT37",
+          "Cloverworm",
+          "Lazarus"
+        ],
+        "addresses": 1024,
+        "asn": 131279,
+        "cc": "KP",
+        "hosting_ratio": 0.091,
+        "hosting_seen": 11,
+        "ips": 11,
+        "malware": [],
+        "name": "Star Joint Venture Co. Ltd. (DPRK)",
+        "shared_hosting": false
+      },
       {
         "actors": [
           "FortiBleed",
@@ -646,21 +674,6 @@
           "Amatera"
         ],
         "name": "AO ALMAZ",
-        "shared_hosting": false
-      },
-      {
-        "actors": [
-          "APT37",
-          "Lazarus"
-        ],
-        "addresses": 1024,
-        "asn": 131279,
-        "cc": "KP",
-        "hosting_ratio": 0,
-        "hosting_seen": 10,
-        "ips": 10,
-        "malware": [],
-        "name": "Star Joint Venture Co. Ltd. (DPRK)",
         "shared_hosting": false
       },
       {
@@ -754,88 +767,88 @@
         "shared_hosting": false
       }
     ],
-    "total": 1710
+    "total": 1714
   },
   "coverage": {
     "abuseipdb": {
       "by_stage": {
         "1": {
-          "done": 1146,
-          "target": 1146
+          "done": 1153,
+          "target": 1153
         },
         "2": {
-          "done": 805,
-          "target": 805
+          "done": 825,
+          "target": 825
         },
         "5": {
-          "done": 6312,
-          "target": 6312
+          "done": 6296,
+          "target": 6296
         }
       },
-      "done": 8264,
+      "done": 8275,
       "ratio": 1,
-      "target": 8263
+      "target": 8274
     },
-    "newest_fetch": null,
-    "oldest_fetch": null,
+    "newest_fetch": "2026-12-31",
+    "oldest_fetch": "2026-12-31",
     "virustotal": {
       "by_stage": {
         "1": {
-          "done": 8272,
-          "target": 8272
+          "done": 8305,
+          "target": 8305
         },
         "2": {
-          "done": 805,
-          "target": 805
+          "done": 825,
+          "target": 825
         },
         "3": {
-          "done": 7102,
-          "target": 7102
+          "done": 7119,
+          "target": 7119
         },
         "4": {
-          "done": 7729,
-          "target": 7729
+          "done": 7751,
+          "target": 7751
         },
         "5": {
-          "done": 8903,
-          "target": 8903
+          "done": 8907,
+          "target": 8907
         },
         "6": {
           "done": 2851,
           "target": 2851
         }
       },
-      "done": 35663,
-      "known": 31030,
+      "done": 35759,
+      "known": 31120,
       "ratio": 1,
-      "target": 35662,
-      "unknown": 4633
+      "target": 35758,
+      "unknown": 4639
     }
   },
   "entities": {
-    "actor": 399,
+    "actor": 400,
     "campaign": 17,
     "case": 518,
     "malware": 689
   },
   "from": {
-    "collected_at": "2026-12-30T00:04:13.137Z",
+    "collected_at": "2026-12-31T00:03:17.542Z",
     "week": "2026-W53"
   },
   "iocs": {
     "by_type": {
-      "ioc.domain": 11522,
+      "ioc.domain": 11547,
       "ioc.email": 268,
       "ioc.endpoint": 317,
-      "ioc.ipv4": 8193,
+      "ioc.ipv4": 8204,
       "ioc.ipv6": 79,
-      "ioc.md5": 3120,
+      "ioc.md5": 3135,
       "ioc.sha1": 1725,
-      "ioc.sha256": 6335,
+      "ioc.sha256": 6356,
       "ioc.sha512": 16,
-      "ioc.url": 4727
+      "ioc.url": 4751
     },
-    "dated": 20672,
+    "dated": 20768,
     "excluded": {
       "bogon": 3,
       "malformed": 30,
@@ -843,8 +856,8 @@
       "popular": 173,
       "sample_reported": 1
     },
-    "total": 36302,
-    "usable": 36090
+    "total": 36398,
+    "usable": 36186
   },
   "options": {
     "asn_max_addresses": 4096,
@@ -866,22 +879,22 @@
   "overlaps": {
     "actor": {
       "by_via": {
-        "asn": 6,
+        "asn": 8,
         "certificate": 11,
-        "family": 212,
+        "family": 207,
         "filename": 56,
         "imphash": 38,
-        "ioc": 75,
-        "jarm": 1291,
-        "registered": 1502,
-        "registrable": 66,
+        "ioc": 76,
+        "jarm": 1279,
+        "registered": 1529,
+        "registrable": 67,
         "resolution": 2,
         "signer": 9,
         "subnet": 19,
         "vhash": 37
       },
       "identical_sets": 5,
-      "pairs": 2694,
+      "pairs": 2710,
       "top": [
         {
           "a": "APT29 sub-cluster",
@@ -1448,7 +1461,7 @@
           ]
         }
       ],
-      "weak_only": 2567
+      "weak_only": 2580
     },
     "campaign": {
       "by_via": {
@@ -1985,20 +1998,20 @@
       "by_via": {
         "asn": 8,
         "certificate": 6,
-        "family": 225,
-        "filename": 54,
-        "imphash": 49,
+        "family": 222,
+        "filename": 55,
+        "imphash": 50,
         "ioc": 104,
         "jarm": 778,
         "registered": 1422,
         "registrable": 93,
         "resolution": 1,
         "signer": 6,
-        "subnet": 25,
-        "vhash": 54
+        "subnet": 24,
+        "vhash": 55
       },
       "identical_sets": 10,
-      "pairs": 2446,
+      "pairs": 2442,
       "top": [
         {
           "a": "MiniFast",
@@ -2503,12 +2516,12 @@
           ]
         }
       ],
-      "weak_only": 2273
+      "weak_only": 2270
     }
   },
   "schema": 1,
   "subnets": {
-    "multi_actor": 147,
+    "multi_actor": 149,
     "top": [
       {
         "actors": [
@@ -2557,7 +2570,7 @@
         ],
         "asns": [
           {
-            "addresses": 244736,
+            "addresses": 244992,
             "asn": 396356,
             "name": "Latitude.sh"
           }
@@ -2682,7 +2695,7 @@
         ],
         "asns": [
           {
-            "addresses": 119808,
+            "addresses": 121856,
             "asn": 49981,
             "name": "WorldStream B.V."
           }
@@ -2769,26 +2782,23 @@
       },
       {
         "actors": [
-          "APT29",
-          "APT29 sub-cluster",
-          "UNC7005"
+          "APT38",
+          "Cloverworm",
+          "GTG-20006"
         ],
         "asns": [
           {
-            "addresses": 59904,
-            "asn": 14956,
-            "name": "RouterHosting LLC"
+            "addresses": 6144,
+            "asn": 398256,
+            "name": "Ultahost, Inc."
           }
         ],
         "ips": 2,
-        "malware": [
-          "ChocoShell",
-          "SectopRAT"
-        ],
-        "subnet": "107.189.26.0/24"
+        "malware": [],
+        "subnet": "104.145.210.0/24"
       }
     ],
-    "total": 839
+    "total": 844
   },
   "targets": {
     "abuse": 7,
@@ -2819,7 +2829,7 @@
       },
       {
         "abuse": 0,
-        "impersonation": 21,
+        "impersonation": 23,
         "rank": 458,
         "target": "zoom.com"
       },
@@ -2914,7 +2924,7 @@
         "target": "onedrive.com"
       }
     ],
-    "impersonation": 373
+    "impersonation": 375
   },
   "timeline": {
     "actors": {
@@ -3000,7 +3010,7 @@
           "span_days": 5666
         }
       ],
-      "with_dates": 269
+      "with_dates": 270
     },
     "campaigns": {
       "spans": [
@@ -3164,19 +3174,19 @@
       ],
       "with_dates": 11
     },
-    "dated": 11396,
+    "dated": 11450,
     "index_lag": {
-      "ahead": 1131,
+      "ahead": 1151,
       "median_days": 36,
       "p25_days": 0,
-      "p75_days": 137,
-      "pairs": 6932
+      "p75_days": 138,
+      "pairs": 6986
     }
   },
   "tool": "tools/ioc/stats.mjs",
   "verdicts": {
     "by_actor": {
-      "checked": 358,
+      "checked": 359,
       "lowest": [
         {
           "checked": 4,
@@ -3250,7 +3260,7 @@
         }
       ]
     },
-    "clean": 3949,
+    "clean": 3950,
     "disagreement": {
       "samples": [
         {
@@ -3391,7 +3401,7 @@
       ],
       "total": 889
     },
-    "malicious": 26229,
-    "unknown": 4633
+    "malicious": 26318,
+    "unknown": 4639
   }
 }
